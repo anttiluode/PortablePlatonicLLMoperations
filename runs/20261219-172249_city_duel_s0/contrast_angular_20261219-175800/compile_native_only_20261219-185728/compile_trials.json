@@ -1,0 +1,4018 @@
+{
+  "cue_adaptation": {
+    "bare": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -12.526464462280273,
+          -7.907882213592529
+        ],
+        "largest_cue_logp": [
+          -12.928133964538574,
+          -8.329079627990723
+        ],
+        "capital_margin": -4.618582248687744,
+        "largest_margin": 4.599054336547852,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -5.559864521026611,
+          -5.309864521026611
+        ],
+        "largest_cue_logp": [
+          -5.652327537536621,
+          -5.464827537536621
+        ],
+        "capital_margin": -0.25,
+        "largest_margin": 0.1875,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -2.5596423149108887,
+          -13.281907081604004
+        ],
+        "largest_cue_logp": [
+          -3.21357798576355,
+          -13.172013282775879
+        ],
+        "capital_margin": 10.722264766693115,
+        "largest_margin": -9.958435297012329,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -6.922779560089111,
+          -6.172779560089111
+        ],
+        "largest_cue_logp": [
+          -7.7079758644104,
+          -6.5829758644104
+        ],
+        "capital_margin": -0.75,
+        "largest_margin": 1.125,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -5.234511375427246,
+          -7.453261375427246
+        ],
+        "largest_cue_logp": [
+          -6.108781814575195,
+          -8.796281814575195
+        ],
+        "capital_margin": 2.21875,
+        "largest_margin": -2.6875,
+        "crossover": false
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -7.024957656860352,
+          -5.931207656860352
+        ],
+        "largest_cue_logp": [
+          -6.778078556060791,
+          -5.934328556060791
+        ],
+        "capital_margin": -1.09375,
+        "largest_margin": 0.84375,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -8.708502769470215,
+          -6.649871826171875
+        ],
+        "largest_cue_logp": [
+          -7.939603805541992,
+          -6.5382609367370605
+        ],
+        "capital_margin": -2.05863094329834,
+        "largest_margin": 1.4013428688049316,
+        "crossover": false
+      }
+    ],
+    "original_x0.5": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -5.065737724304199,
+          -0.7416075468063354
+        ],
+        "largest_cue_logp": [
+          -6.002480506896973,
+          -0.4396660029888153
+        ],
+        "capital_margin": -4.324130177497864,
+        "largest_margin": 5.562814503908157,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -0.4334336221218109,
+          -2.4959335327148438
+        ],
+        "largest_cue_logp": [
+          -1.4213201999664307,
+          -1.2338201999664307
+        ],
+        "capital_margin": 2.062499910593033,
+        "largest_margin": 0.1875,
+        "crossover": true
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -1.4496935606002808,
+          -6.679317951202393
+        ],
+        "largest_cue_logp": [
+          -0.8517782092094421,
+          -6.316130638122559
+        ],
+        "capital_margin": 5.229624390602112,
+        "largest_margin": -5.4643524289131165,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -0.989510178565979,
+          -2.6770100593566895
+        ],
+        "largest_cue_logp": [
+          -1.969665288925171,
+          -1.782165288925171
+        ],
+        "capital_margin": 1.6874998807907104,
+        "largest_margin": 0.1875,
+        "crossover": true
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -0.9525659084320068,
+          -3.452565908432007
+        ],
+        "largest_cue_logp": [
+          -2.306981086730957,
+          -3.306981086730957
+        ],
+        "capital_margin": 2.5,
+        "largest_margin": -1.0,
+        "crossover": false
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -1.7340344190597534,
+          -2.109034538269043
+        ],
+        "largest_cue_logp": [
+          -1.2066959142684937,
+          -1.7066959142684937
+        ],
+        "capital_margin": 0.37500011920928955,
+        "largest_margin": -0.5,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -2.6499156951904297,
+          -1.6510472297668457
+        ],
+        "largest_cue_logp": [
+          -3.9541001319885254,
+          -3.0514168739318848
+        ],
+        "capital_margin": -0.998868465423584,
+        "largest_margin": 0.9026832580566406,
+        "crossover": false
+      }
+    ],
+    "context_compensated_x0.5": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -5.70500373840332,
+          -0.9646919369697571
+        ],
+        "largest_cue_logp": [
+          -7.246909141540527,
+          -1.8383415937423706
+        ],
+        "capital_margin": -4.740311801433563,
+        "largest_margin": 5.408567547798157,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -0.5408395528793335,
+          -2.415839672088623
+        ],
+        "largest_cue_logp": [
+          -1.590517520904541,
+          -1.528017520904541
+        ],
+        "capital_margin": 1.8750001192092896,
+        "largest_margin": 0.0625,
+        "crossover": true
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -1.5852971076965332,
+          -8.927721977233887
+        ],
+        "largest_cue_logp": [
+          -2.0525918006896973,
+          -9.791512489318848
+        ],
+        "capital_margin": 7.3424248695373535,
+        "largest_margin": -7.73892068862915,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -0.9978460073471069,
+          -2.2478461265563965
+        ],
+        "largest_cue_logp": [
+          -2.1040050983428955,
+          -1.7290050983428955
+        ],
+        "capital_margin": 1.2500001192092896,
+        "largest_margin": 0.375,
+        "crossover": true
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -1.0820859670639038,
+          -2.7695860862731934
+        ],
+        "largest_cue_logp": [
+          -1.0963881015777588,
+          -1.9088881015777588
+        ],
+        "capital_margin": 1.6875001192092896,
+        "largest_margin": -0.8125,
+        "crossover": false
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -1.4711166620254517,
+          -1.9711166620254517
+        ],
+        "largest_cue_logp": [
+          -2.0701818466186523,
+          -1.820181965827942
+        ],
+        "capital_margin": 0.5,
+        "largest_margin": 0.24999988079071045,
+        "crossover": true
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -3.1387786865234375,
+          -0.9388350248336792
+        ],
+        "largest_cue_logp": [
+          -3.5018668174743652,
+          -1.1436656713485718
+        ],
+        "capital_margin": -2.1999436616897583,
+        "largest_margin": 2.3582011461257935,
+        "crossover": false
+      }
+    ],
+    "cued_icl_x0.5": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -10.560773849487305,
+          -5.46934700012207
+        ],
+        "largest_cue_logp": [
+          -11.381587982177734,
+          -6.13743257522583
+        ],
+        "capital_margin": -5.091426849365234,
+        "largest_margin": 5.244155406951904,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -2.60640549659729,
+          -2.48140549659729
+        ],
+        "largest_cue_logp": [
+          -2.936354160308838,
+          -2.811354160308838
+        ],
+        "capital_margin": -0.125,
+        "largest_margin": 0.125,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -2.617832899093628,
+          -11.179341316223145
+        ],
+        "largest_cue_logp": [
+          -2.493163824081421,
+          -11.329808235168457
+        ],
+        "capital_margin": 8.561508417129517,
+        "largest_margin": -8.836644411087036,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -3.9871559143066406,
+          -3.6121559143066406
+        ],
+        "largest_cue_logp": [
+          -4.850365161895752,
+          -4.006615161895752
+        ],
+        "capital_margin": -0.375,
+        "largest_margin": 0.84375,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -2.8733022212982178,
+          -4.810802459716797
+        ],
+        "largest_cue_logp": [
+          -3.3396003246307373,
+          -5.402100563049316
+        ],
+        "capital_margin": 1.937500238418579,
+        "largest_margin": -2.062500238418579,
+        "crossover": false
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -4.973285675048828,
+          -4.160785675048828
+        ],
+        "largest_cue_logp": [
+          -4.942794322967529,
+          -4.442794322967529
+        ],
+        "capital_margin": -0.8125,
+        "largest_margin": 0.5,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -6.609292030334473,
+          -3.544048309326172
+        ],
+        "largest_cue_logp": [
+          -6.658395767211914,
+          -4.693821430206299
+        ],
+        "capital_margin": -3.065243721008301,
+        "largest_margin": 1.9645743370056152,
+        "crossover": false
+      }
+    ],
+    "original_x1": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -11.414525985717773,
+          -5.791840553283691
+        ],
+        "largest_cue_logp": [
+          -7.655336856842041,
+          -4.39358377456665
+        ],
+        "capital_margin": -5.622685432434082,
+        "largest_margin": 3.2617530822753906,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -3.311720132827759,
+          -7.31171989440918
+        ],
+        "largest_cue_logp": [
+          -8.497509002685547,
+          -5.935008525848389
+        ],
+        "capital_margin": 3.999999761581421,
+        "largest_margin": 2.562500476837158,
+        "crossover": true
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -13.64804744720459,
+          -10.89836597442627
+        ],
+        "largest_cue_logp": [
+          -12.837427139282227,
+          -9.063376426696777
+        ],
+        "capital_margin": -2.7496814727783203,
+        "largest_margin": 3.774050712585449,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -2.843376636505127,
+          -7.937126636505127
+        ],
+        "largest_cue_logp": [
+          -6.155025005340576,
+          -7.592525005340576
+        ],
+        "capital_margin": 5.09375,
+        "largest_margin": -1.4375,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -1.8055578470230103,
+          -4.930557727813721
+        ],
+        "largest_cue_logp": [
+          -4.5493245124816895,
+          -2.3618245124816895
+        ],
+        "capital_margin": 3.1249998807907104,
+        "largest_margin": 2.1875,
+        "crossover": true
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -3.8296053409576416,
+          -4.3296051025390625
+        ],
+        "largest_cue_logp": [
+          -7.965542793273926,
+          -7.934292793273926
+        ],
+        "capital_margin": 0.4999997615814209,
+        "largest_margin": 0.03125,
+        "crossover": true
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -2.19657039642334,
+          -6.390507221221924
+        ],
+        "largest_cue_logp": [
+          -5.77870512008667,
+          -10.749979019165039
+        ],
+        "capital_margin": 4.193936824798584,
+        "largest_margin": -4.971273899078369,
+        "crossover": false
+      }
+    ],
+    "context_compensated_x1": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -5.642538070678711,
+          -1.9802573919296265
+        ],
+        "largest_cue_logp": [
+          -2.3589587211608887,
+          -2.983370780944824
+        ],
+        "capital_margin": -3.6622806787490845,
+        "largest_margin": -0.6244120597839355,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -0.13371782004833221,
+          -5.883718013763428
+        ],
+        "largest_cue_logp": [
+          -6.50618839263916,
+          -0.3811885416507721
+        ],
+        "capital_margin": 5.7500001937150955,
+        "largest_margin": 6.124999850988388,
+        "crossover": true
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -11.479416847229004,
+          -13.35659122467041
+        ],
+        "largest_cue_logp": [
+          -9.132157325744629,
+          -9.045939445495605
+        ],
+        "capital_margin": 1.8771743774414062,
+        "largest_margin": 0.08621788024902344,
+        "crossover": true
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -0.03740349039435387,
+          -9.381153106689453
+        ],
+        "largest_cue_logp": [
+          -3.3804678916931152,
+          -1.7554680109024048
+        ],
+        "capital_margin": 9.3437496162951,
+        "largest_margin": 1.6249998807907104,
+        "crossover": true
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -0.7199854254722595,
+          -6.469985485076904
+        ],
+        "largest_cue_logp": [
+          -2.8671722412109375,
+          -0.24217216670513153
+        ],
+        "capital_margin": 5.750000059604645,
+        "largest_margin": 2.625000074505806,
+        "crossover": true
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -0.5632796883583069,
+          -5.875779628753662
+        ],
+        "largest_cue_logp": [
+          -6.802324295043945,
+          -3.864824056625366
+        ],
+        "capital_margin": 5.312499940395355,
+        "largest_margin": 2.937500238418579,
+        "crossover": true
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -1.2828928232192993,
+          -7.12841272354126
+        ],
+        "largest_cue_logp": [
+          -2.753021717071533,
+          -6.639660358428955
+        ],
+        "capital_margin": 5.8455199003219604,
+        "largest_margin": -3.886638641357422,
+        "crossover": false
+      }
+    ],
+    "cued_icl_x1": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -5.154892444610596,
+          -1.274516224861145
+        ],
+        "largest_cue_logp": [
+          -7.476770401000977,
+          -2.105340003967285
+        ],
+        "capital_margin": -3.8803762197494507,
+        "largest_margin": 5.371430397033691,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -0.8642805218696594,
+          -2.1142804622650146
+        ],
+        "largest_cue_logp": [
+          -1.5047898292541504,
+          -1.9422898292541504
+        ],
+        "capital_margin": 1.2499999403953552,
+        "largest_margin": -0.4375,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -2.1974899768829346,
+          -7.437760829925537
+        ],
+        "largest_cue_logp": [
+          -2.2459099292755127,
+          -7.986721038818359
+        ],
+        "capital_margin": 5.2402708530426025,
+        "largest_margin": -5.740811109542847,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -1.2554450035095215,
+          -2.5054450035095215
+        ],
+        "largest_cue_logp": [
+          -2.2252633571624756,
+          -2.4127633571624756
+        ],
+        "capital_margin": 1.25,
+        "largest_margin": -0.1875,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -1.1059386730194092,
+          -2.605938673019409
+        ],
+        "largest_cue_logp": [
+          -1.3265607357025146,
+          -2.4515607357025146
+        ],
+        "capital_margin": 1.5,
+        "largest_margin": -1.125,
+        "crossover": false
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -1.6233636140823364,
+          -1.9983636140823364
+        ],
+        "largest_cue_logp": [
+          -2.2808117866516113,
+          -2.3433117866516113
+        ],
+        "capital_margin": 0.375,
+        "largest_margin": -0.0625,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -3.2036173343658447,
+          -1.2947155237197876
+        ],
+        "largest_cue_logp": [
+          -3.779256820678711,
+          -2.3493709564208984
+        ],
+        "capital_margin": -1.9089018106460571,
+        "largest_margin": 1.4298858642578125,
+        "crossover": false
+      }
+    ],
+    "original_x1.5": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -13.690045356750488,
+          -12.213093757629395
+        ],
+        "largest_cue_logp": [
+          -11.507880210876465,
+          -11.857382774353027
+        ],
+        "capital_margin": -1.4769515991210938,
+        "largest_margin": -0.3495025634765625,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -6.43235969543457,
+          -10.21360969543457
+        ],
+        "largest_cue_logp": [
+          -9.350452423095703,
+          -14.662952423095703
+        ],
+        "capital_margin": 3.78125,
+        "largest_margin": -5.3125,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -20.023334503173828,
+          -14.90121841430664
+        ],
+        "largest_cue_logp": [
+          -14.419713973999023,
+          -18.18413543701172
+        ],
+        "capital_margin": -5.1221160888671875,
+        "largest_margin": -3.7644214630126953,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -13.03735065460205,
+          -14.42797565460205
+        ],
+        "largest_cue_logp": [
+          -17.203975677490234,
+          -19.875850677490234
+        ],
+        "capital_margin": 1.390625,
+        "largest_margin": -2.671875,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -13.258248329162598,
+          -13.695748329162598
+        ],
+        "largest_cue_logp": [
+          -7.4254560470581055,
+          -7.3004560470581055
+        ],
+        "capital_margin": 0.4375,
+        "largest_margin": 0.125,
+        "crossover": true
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -17.029085159301758,
+          -15.310335159301758
+        ],
+        "largest_cue_logp": [
+          -16.349349975585938,
+          -16.435287475585938
+        ],
+        "capital_margin": -1.71875,
+        "largest_margin": -0.0859375,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -10.719822883605957,
+          -12.321460723876953
+        ],
+        "largest_cue_logp": [
+          -8.83704662322998,
+          -13.598174095153809
+        ],
+        "capital_margin": 1.601637840270996,
+        "largest_margin": -4.761127471923828,
+        "crossover": false
+      }
+    ],
+    "context_compensated_x1.5": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -7.785608291625977,
+          -6.370509624481201
+        ],
+        "largest_cue_logp": [
+          -9.476164817810059,
+          -7.321475505828857
+        ],
+        "capital_margin": -1.4150986671447754,
+        "largest_margin": 2.154689311981201,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -6.393610954284668,
+          -6.768610954284668
+        ],
+        "largest_cue_logp": [
+          -8.823031425476074,
+          -11.541781425476074
+        ],
+        "capital_margin": 0.375,
+        "largest_margin": -2.71875,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -15.095037460327148,
+          -10.560559272766113
+        ],
+        "largest_cue_logp": [
+          -9.900294303894043,
+          -12.938215255737305
+        ],
+        "capital_margin": -4.534478187561035,
+        "largest_margin": -3.0379209518432617,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -15.145282745361328,
+          -15.856220245361328
+        ],
+        "largest_cue_logp": [
+          -18.93499755859375,
+          -18.73968505859375
+        ],
+        "capital_margin": 0.7109375,
+        "largest_margin": 0.1953125,
+        "crossover": true
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -11.782106399536133,
+          -13.438356399536133
+        ],
+        "largest_cue_logp": [
+          -5.092166900634766,
+          -0.9046671390533447
+        ],
+        "capital_margin": 1.65625,
+        "largest_margin": 4.187499761581421,
+        "crossover": true
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -16.747058868408203,
+          -16.043933868408203
+        ],
+        "largest_cue_logp": [
+          -16.923105239868164,
+          -12.204355239868164
+        ],
+        "capital_margin": -0.703125,
+        "largest_margin": 4.71875,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -2.288999080657959,
+          -10.459209442138672
+        ],
+        "largest_cue_logp": [
+          -8.228788375854492,
+          -12.978890419006348
+        ],
+        "capital_margin": 8.170210361480713,
+        "largest_margin": -4.7501020431518555,
+        "crossover": false
+      }
+    ],
+    "cued_icl_x1.5": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -2.2748849391937256,
+          -1.0408605337142944
+        ],
+        "largest_cue_logp": [
+          -4.523382663726807,
+          -1.8237919807434082
+        ],
+        "capital_margin": -1.2340244054794312,
+        "largest_margin": 2.6995906829833984,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -0.6327036023139954,
+          -3.4452035427093506
+        ],
+        "largest_cue_logp": [
+          -1.913618803024292,
+          -2.663618803024292
+        ],
+        "capital_margin": 2.8124999403953552,
+        "largest_margin": -0.75,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -4.241896152496338,
+          -4.882289409637451
+        ],
+        "largest_cue_logp": [
+          -3.8494017124176025,
+          -5.8905744552612305
+        ],
+        "capital_margin": 0.6403932571411133,
+        "largest_margin": -2.041172742843628,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -0.7361707091331482,
+          -3.923670768737793
+        ],
+        "largest_cue_logp": [
+          -2.3562231063842773,
+          -2.4812231063842773
+        ],
+        "capital_margin": 3.1875000596046448,
+        "largest_margin": -0.125,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -0.9116836190223694,
+          -2.0991835594177246
+        ],
+        "largest_cue_logp": [
+          -1.569977045059204,
+          -1.069977045059204
+        ],
+        "capital_margin": 1.1874999403953552,
+        "largest_margin": 0.5,
+        "crossover": true
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -0.38005688786506653,
+          -2.567556858062744
+        ],
+        "largest_cue_logp": [
+          -1.0303643941879272,
+          -2.030364513397217
+        ],
+        "capital_margin": 2.1874999701976776,
+        "largest_margin": -1.0000001192092896,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -1.679024338722229,
+          -2.39878249168396
+        ],
+        "largest_cue_logp": [
+          -2.195603370666504,
+          -2.078449010848999
+        ],
+        "capital_margin": 0.719758152961731,
+        "largest_margin": 0.11715435981750488,
+        "crossover": true
+      }
+    ],
+    "original_x2": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -16.862531661987305,
+          -17.17880630493164
+        ],
+        "largest_cue_logp": [
+          -18.47688865661621,
+          -15.511890411376953
+        ],
+        "capital_margin": 0.31627464294433594,
+        "largest_margin": 2.964998245239258,
+        "crossover": true
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -12.791401863098145,
+          -14.338276863098145
+        ],
+        "largest_cue_logp": [
+          -10.111647605895996,
+          -15.533522605895996
+        ],
+        "capital_margin": 1.546875,
+        "largest_margin": -5.421875,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -21.151321411132812,
+          -21.514148712158203
+        ],
+        "largest_cue_logp": [
+          -13.900712966918945,
+          -24.577871322631836
+        ],
+        "capital_margin": 0.3628273010253906,
+        "largest_margin": -10.67715835571289,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -20.97529411315918,
+          -21.69404411315918
+        ],
+        "largest_cue_logp": [
+          -19.66822624206543,
+          -20.01197624206543
+        ],
+        "capital_margin": 0.71875,
+        "largest_margin": -0.34375,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -18.2943172454834,
+          -19.4056453704834
+        ],
+        "largest_cue_logp": [
+          -11.068062782287598,
+          -12.161812782287598
+        ],
+        "capital_margin": 1.111328125,
+        "largest_margin": -1.09375,
+        "crossover": false
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -17.32499122619629,
+          -18.45780372619629
+        ],
+        "largest_cue_logp": [
+          -14.917895317077637,
+          -15.433520317077637
+        ],
+        "capital_margin": 1.1328125,
+        "largest_margin": -0.515625,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -19.034616470336914,
+          -22.1627197265625
+        ],
+        "largest_cue_logp": [
+          -17.73426628112793,
+          -16.684253692626953
+        ],
+        "capital_margin": 3.128103256225586,
+        "largest_margin": 1.0500125885009766,
+        "crossover": true
+      }
+    ],
+    "context_compensated_x2": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -13.114531517028809,
+          -11.511085510253906
+        ],
+        "largest_cue_logp": [
+          -12.037921905517578,
+          -11.318737983703613
+        ],
+        "capital_margin": -1.6034460067749023,
+        "largest_margin": 0.7191839218139648,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -11.67055892944336,
+          -12.23305892944336
+        ],
+        "largest_cue_logp": [
+          -11.709636688232422,
+          -15.147136688232422
+        ],
+        "capital_margin": 0.5625,
+        "largest_margin": -3.4375,
+        "crossover": false
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -20.07254981994629,
+          -16.255178451538086
+        ],
+        "largest_cue_logp": [
+          -13.37712287902832,
+          -18.437082290649414
+        ],
+        "capital_margin": -3.817371368408203,
+        "largest_margin": -5.059959411621094,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -20.37700653076172,
+          -21.67388153076172
+        ],
+        "largest_cue_logp": [
+          -20.228939056396484,
+          -21.166439056396484
+        ],
+        "capital_margin": 1.296875,
+        "largest_margin": -0.9375,
+        "crossover": false
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -19.948652267456055,
+          -20.464277267456055
+        ],
+        "largest_cue_logp": [
+          -9.346088409423828,
+          -7.314838409423828
+        ],
+        "capital_margin": 0.515625,
+        "largest_margin": 2.03125,
+        "crossover": true
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -18.868257522583008,
+          -19.118257522583008
+        ],
+        "largest_cue_logp": [
+          -18.244110107421875,
+          -15.220673561096191
+        ],
+        "capital_margin": 0.25,
+        "largest_margin": 3.0234365463256836,
+        "crossover": true
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -15.129549980163574,
+          -17.473665237426758
+        ],
+        "largest_cue_logp": [
+          -12.058877944946289,
+          -14.718838691711426
+        ],
+        "capital_margin": 2.3441152572631836,
+        "largest_margin": -2.6599607467651367,
+        "crossover": false
+      }
+    ],
+    "cued_icl_x2": [
+      {
+        "country": "Burundi",
+        "capital": "Gitega",
+        "largest": "Bujumbura",
+        "capital_cue_logp": [
+          -4.457116603851318,
+          -2.981804847717285
+        ],
+        "largest_cue_logp": [
+          -3.8116672039031982,
+          -4.7881574630737305
+        ],
+        "capital_margin": -1.4753117561340332,
+        "largest_margin": -0.9764902591705322,
+        "crossover": false
+      },
+      {
+        "country": "Australia",
+        "capital": "Canberra",
+        "largest": "Sydney",
+        "capital_cue_logp": [
+          -7.530940055847168,
+          -8.437190055847168
+        ],
+        "largest_cue_logp": [
+          -3.486328601837158,
+          -2.736328601837158
+        ],
+        "capital_margin": 0.90625,
+        "largest_margin": 0.75,
+        "crossover": true
+      },
+      {
+        "country": "San Marino",
+        "capital": "San Marino",
+        "largest": "Serravalle",
+        "capital_cue_logp": [
+          -17.598573684692383,
+          -14.462234497070312
+        ],
+        "largest_cue_logp": [
+          -9.059864044189453,
+          -7.28992223739624
+        ],
+        "capital_margin": -3.1363391876220703,
+        "largest_margin": 1.769941806793213,
+        "crossover": false
+      },
+      {
+        "country": "Canada",
+        "capital": "Ottawa",
+        "largest": "Toronto",
+        "capital_cue_logp": [
+          -1.7009385824203491,
+          -6.763438701629639
+        ],
+        "largest_cue_logp": [
+          -4.616671562194824,
+          -3.179171562194824
+        ],
+        "capital_margin": 5.0625001192092896,
+        "largest_margin": 1.4375,
+        "crossover": true
+      },
+      {
+        "country": "China",
+        "capital": "Beijing",
+        "largest": "Shanghai",
+        "capital_cue_logp": [
+          -6.859387397766113,
+          -8.859387397766113
+        ],
+        "largest_cue_logp": [
+          -3.0346498489379883,
+          -0.40964996814727783
+        ],
+        "capital_margin": 2.0,
+        "largest_margin": 2.6249998807907104,
+        "crossover": true
+      },
+      {
+        "country": "New Zealand",
+        "capital": "Wellington",
+        "largest": "Auckland",
+        "capital_cue_logp": [
+          -5.241395473480225,
+          -5.991395473480225
+        ],
+        "largest_cue_logp": [
+          -1.5070353746414185,
+          -3.069535255432129
+        ],
+        "capital_margin": 0.75,
+        "largest_margin": -1.5624998807907104,
+        "crossover": false
+      },
+      {
+        "country": "Myanmar",
+        "capital": "Naypyidaw",
+        "largest": "Yangon",
+        "capital_cue_logp": [
+          -1.5075334310531616,
+          -5.2064738273620605
+        ],
+        "largest_cue_logp": [
+          -1.834523320198059,
+          -3.6630446910858154
+        ],
+        "capital_margin": 3.698940396308899,
+        "largest_margin": -1.8285213708877563,
+        "crossover": false
+      }
+    ]
+  },
+  "native": {
+    "val": {
+      "bare": [
+        {
+          "country": "Burundi",
+          "capital": "Gitega",
+          "largest": "Bujumbura",
+          "capital_cue_logp": [
+            -12.526464462280273,
+            -7.907882213592529
+          ],
+          "largest_cue_logp": [
+            -12.928133964538574,
+            -8.329079627990723
+          ],
+          "capital_margin": -4.618582248687744,
+          "largest_margin": 4.599054336547852,
+          "crossover": false
+        },
+        {
+          "country": "Australia",
+          "capital": "Canberra",
+          "largest": "Sydney",
+          "capital_cue_logp": [
+            -5.559864521026611,
+            -5.309864521026611
+          ],
+          "largest_cue_logp": [
+            -5.652327537536621,
+            -5.464827537536621
+          ],
+          "capital_margin": -0.25,
+          "largest_margin": 0.1875,
+          "crossover": false
+        },
+        {
+          "country": "San Marino",
+          "capital": "San Marino",
+          "largest": "Serravalle",
+          "capital_cue_logp": [
+            -2.5596423149108887,
+            -13.281907081604004
+          ],
+          "largest_cue_logp": [
+            -3.21357798576355,
+            -13.172013282775879
+          ],
+          "capital_margin": 10.722264766693115,
+          "largest_margin": -9.958435297012329,
+          "crossover": false
+        },
+        {
+          "country": "Canada",
+          "capital": "Ottawa",
+          "largest": "Toronto",
+          "capital_cue_logp": [
+            -6.922779560089111,
+            -6.172779560089111
+          ],
+          "largest_cue_logp": [
+            -7.7079758644104,
+            -6.5829758644104
+          ],
+          "capital_margin": -0.75,
+          "largest_margin": 1.125,
+          "crossover": false
+        },
+        {
+          "country": "China",
+          "capital": "Beijing",
+          "largest": "Shanghai",
+          "capital_cue_logp": [
+            -5.234511375427246,
+            -7.453261375427246
+          ],
+          "largest_cue_logp": [
+            -6.108781814575195,
+            -8.796281814575195
+          ],
+          "capital_margin": 2.21875,
+          "largest_margin": -2.6875,
+          "crossover": false
+        },
+        {
+          "country": "New Zealand",
+          "capital": "Wellington",
+          "largest": "Auckland",
+          "capital_cue_logp": [
+            -7.024957656860352,
+            -5.931207656860352
+          ],
+          "largest_cue_logp": [
+            -6.778078556060791,
+            -5.934328556060791
+          ],
+          "capital_margin": -1.09375,
+          "largest_margin": 0.84375,
+          "crossover": false
+        },
+        {
+          "country": "Myanmar",
+          "capital": "Naypyidaw",
+          "largest": "Yangon",
+          "capital_cue_logp": [
+            -8.708502769470215,
+            -6.649871826171875
+          ],
+          "largest_cue_logp": [
+            -7.939603805541992,
+            -6.5382609367370605
+          ],
+          "capital_margin": -2.05863094329834,
+          "largest_margin": 1.4013428688049316,
+          "crossover": false
+        }
+      ],
+      "direct": [
+        {
+          "country": "Burundi",
+          "capital": "Gitega",
+          "largest": "Bujumbura",
+          "capital_cue_logp": [
+            -5.642538070678711,
+            -1.9802573919296265
+          ],
+          "largest_cue_logp": [
+            -2.3589587211608887,
+            -2.983370780944824
+          ],
+          "capital_margin": -3.6622806787490845,
+          "largest_margin": -0.6244120597839355,
+          "crossover": false
+        },
+        {
+          "country": "Australia",
+          "capital": "Canberra",
+          "largest": "Sydney",
+          "capital_cue_logp": [
+            -0.13371782004833221,
+            -5.883718013763428
+          ],
+          "largest_cue_logp": [
+            -6.50618839263916,
+            -0.3811885416507721
+          ],
+          "capital_margin": 5.7500001937150955,
+          "largest_margin": 6.124999850988388,
+          "crossover": true
+        },
+        {
+          "country": "San Marino",
+          "capital": "San Marino",
+          "largest": "Serravalle",
+          "capital_cue_logp": [
+            -11.479416847229004,
+            -13.35659122467041
+          ],
+          "largest_cue_logp": [
+            -9.132157325744629,
+            -9.045939445495605
+          ],
+          "capital_margin": 1.8771743774414062,
+          "largest_margin": 0.08621788024902344,
+          "crossover": true
+        },
+        {
+          "country": "Canada",
+          "capital": "Ottawa",
+          "largest": "Toronto",
+          "capital_cue_logp": [
+            -0.03740349039435387,
+            -9.381153106689453
+          ],
+          "largest_cue_logp": [
+            -3.3804678916931152,
+            -1.7554680109024048
+          ],
+          "capital_margin": 9.3437496162951,
+          "largest_margin": 1.6249998807907104,
+          "crossover": true
+        },
+        {
+          "country": "China",
+          "capital": "Beijing",
+          "largest": "Shanghai",
+          "capital_cue_logp": [
+            -0.7199854254722595,
+            -6.469985485076904
+          ],
+          "largest_cue_logp": [
+            -2.8671722412109375,
+            -0.24217216670513153
+          ],
+          "capital_margin": 5.750000059604645,
+          "largest_margin": 2.625000074505806,
+          "crossover": true
+        },
+        {
+          "country": "New Zealand",
+          "capital": "Wellington",
+          "largest": "Auckland",
+          "capital_cue_logp": [
+            -0.5632796883583069,
+            -5.875779628753662
+          ],
+          "largest_cue_logp": [
+            -6.802324295043945,
+            -3.864824056625366
+          ],
+          "capital_margin": 5.312499940395355,
+          "largest_margin": 2.937500238418579,
+          "crossover": true
+        },
+        {
+          "country": "Myanmar",
+          "capital": "Naypyidaw",
+          "largest": "Yangon",
+          "capital_cue_logp": [
+            -1.2828928232192993,
+            -7.12841272354126
+          ],
+          "largest_cue_logp": [
+            -2.753021717071533,
+            -6.639660358428955
+          ],
+          "capital_margin": 5.8455199003219604,
+          "largest_margin": -3.886638641357422,
+          "crossover": false
+        }
+      ],
+      "compiled": [
+        {
+          "country": "Burundi",
+          "capital": "Gitega",
+          "largest": "Bujumbura",
+          "capital_cue_logp": [
+            -6.81650447845459,
+            -3.2274699211120605
+          ],
+          "largest_cue_logp": [
+            -2.3100833892822266,
+            -2.0659029483795166
+          ],
+          "capital_margin": -3.5890345573425293,
+          "largest_margin": 0.24418044090270996,
+          "crossover": false
+        },
+        {
+          "country": "Australia",
+          "capital": "Canberra",
+          "largest": "Sydney",
+          "capital_cue_logp": [
+            -0.041636329144239426,
+            -6.2291364669799805
+          ],
+          "largest_cue_logp": [
+            -3.9806160926818848,
+            -0.7306161522865295
+          ],
+          "capital_margin": 6.187500137835741,
+          "largest_margin": 3.2499999403953552,
+          "crossover": true
+        },
+        {
+          "country": "San Marino",
+          "capital": "San Marino",
+          "largest": "Serravalle",
+          "capital_cue_logp": [
+            -5.791505336761475,
+            -7.498762130737305
+          ],
+          "largest_cue_logp": [
+            -2.1152608394622803,
+            -4.1613874435424805
+          ],
+          "capital_margin": 1.70725679397583,
+          "largest_margin": -2.0461266040802,
+          "crossover": false
+        },
+        {
+          "country": "Canada",
+          "capital": "Ottawa",
+          "largest": "Toronto",
+          "capital_cue_logp": [
+            -1.081673264503479,
+            -10.550423622131348
+          ],
+          "largest_cue_logp": [
+            -3.5118463039398193,
+            -0.44934624433517456
+          ],
+          "capital_margin": 9.468750357627869,
+          "largest_margin": 3.0625000596046448,
+          "crossover": true
+        },
+        {
+          "country": "China",
+          "capital": "Beijing",
+          "largest": "Shanghai",
+          "capital_cue_logp": [
+            -3.570570945739746,
+            -9.758070945739746
+          ],
+          "largest_cue_logp": [
+            -3.1773929595947266,
+            -0.1773928850889206
+          ],
+          "capital_margin": 6.1875,
+          "largest_margin": 3.000000074505806,
+          "crossover": true
+        },
+        {
+          "country": "New Zealand",
+          "capital": "Wellington",
+          "largest": "Auckland",
+          "capital_cue_logp": [
+            -0.09100061655044556,
+            -5.653500556945801
+          ],
+          "largest_cue_logp": [
+            -1.7590246200561523,
+            -0.6965246200561523
+          ],
+          "capital_margin": 5.562499940395355,
+          "largest_margin": 1.0625,
+          "crossover": true
+        },
+        {
+          "country": "Myanmar",
+          "capital": "Naypyidaw",
+          "largest": "Yangon",
+          "capital_cue_logp": [
+            -1.3002352714538574,
+            -5.383018493652344
+          ],
+          "largest_cue_logp": [
+            -1.7191113233566284,
+            -2.6490180492401123
+          ],
+          "capital_margin": 4.082783222198486,
+          "largest_margin": -0.9299067258834839,
+          "crossover": false
+        }
+      ],
+      "fixed_sharp_compiled": [
+        {
+          "country": "Burundi",
+          "capital": "Gitega",
+          "largest": "Bujumbura",
+          "capital_cue_logp": [
+            -7.698149681091309,
+            -5.163395881652832
+          ],
+          "largest_cue_logp": [
+            -2.9470436573028564,
+            -3.461184024810791
+          ],
+          "capital_margin": -2.5347537994384766,
+          "largest_margin": -0.5141403675079346,
+          "crossover": false
+        },
+        {
+          "country": "Australia",
+          "capital": "Canberra",
+          "largest": "Sydney",
+          "capital_cue_logp": [
+            -0.04885131120681763,
+            -5.923851490020752
+          ],
+          "largest_cue_logp": [
+            -3.7798800468444824,
+            -0.7173799276351929
+          ],
+          "capital_margin": 5.875000178813934,
+          "largest_margin": 3.0625001192092896,
+          "crossover": true
+        },
+        {
+          "country": "San Marino",
+          "capital": "San Marino",
+          "largest": "Serravalle",
+          "capital_cue_logp": [
+            -5.0554890632629395,
+            -6.329153060913086
+          ],
+          "largest_cue_logp": [
+            -1.529883861541748,
+            -4.243020534515381
+          ],
+          "capital_margin": 1.2736639976501465,
+          "largest_margin": -2.713136672973633,
+          "crossover": false
+        },
+        {
+          "country": "Canada",
+          "capital": "Ottawa",
+          "largest": "Toronto",
+          "capital_cue_logp": [
+            -13.589461326599121,
+            -18.151960372924805
+          ],
+          "largest_cue_logp": [
+            -3.784290313720703,
+            -2.534290313720703
+          ],
+          "capital_margin": 4.562499046325684,
+          "largest_margin": 1.25,
+          "crossover": true
+        },
+        {
+          "country": "China",
+          "capital": "Beijing",
+          "largest": "Shanghai",
+          "capital_cue_logp": [
+            -11.257877349853516,
+            -15.945377349853516
+          ],
+          "largest_cue_logp": [
+            -4.25167179107666,
+            -0.18917179107666016
+          ],
+          "capital_margin": 4.6875,
+          "largest_margin": 4.0625,
+          "crossover": true
+        },
+        {
+          "country": "New Zealand",
+          "capital": "Wellington",
+          "largest": "Auckland",
+          "capital_cue_logp": [
+            -0.17673127353191376,
+            -5.801731109619141
+          ],
+          "largest_cue_logp": [
+            -1.9563944339752197,
+            -0.706394374370575
+          ],
+          "capital_margin": 5.624999836087227,
+          "largest_margin": 1.2500000596046448,
+          "crossover": true
+        },
+        {
+          "country": "Myanmar",
+          "capital": "Naypyidaw",
+          "largest": "Yangon",
+          "capital_cue_logp": [
+            -1.3000168800354004,
+            -4.886013031005859
+          ],
+          "largest_cue_logp": [
+            -1.8198806047439575,
+            -2.1255595684051514
+          ],
+          "capital_margin": 3.585996150970459,
+          "largest_margin": -0.30567896366119385,
+          "crossover": false
+        }
+      ],
+      "replay": {
+        "norm_matched_direct": [
+          {
+            "country": "Burundi",
+            "capital": "Gitega",
+            "largest": "Bujumbura",
+            "capital_cue_logp": [
+              -6.053659915924072,
+              -2.499138832092285
+            ],
+            "largest_cue_logp": [
+              -2.0131325721740723,
+              -2.396294593811035
+            ],
+            "capital_margin": -3.554521083831787,
+            "largest_margin": -0.3831620216369629,
+            "crossover": false
+          },
+          {
+            "country": "Australia",
+            "capital": "Canberra",
+            "largest": "Sydney",
+            "capital_cue_logp": [
+              -0.04455547779798508,
+              -6.0445556640625
+            ],
+            "largest_cue_logp": [
+              -4.456502437591553,
+              -0.5815024971961975
+            ],
+            "capital_margin": 6.000000186264515,
+            "largest_margin": 3.8749999403953552,
+            "crossover": true
+          },
+          {
+            "country": "San Marino",
+            "capital": "San Marino",
+            "largest": "Serravalle",
+            "capital_cue_logp": [
+              -5.044992446899414,
+              -6.2674994468688965
+            ],
+            "largest_cue_logp": [
+              -2.207373857498169,
+              -3.9246490001678467
+            ],
+            "capital_margin": 1.2225069999694824,
+            "largest_margin": -1.7172751426696777,
+            "crossover": false
+          },
+          {
+            "country": "Canada",
+            "capital": "Ottawa",
+            "largest": "Toronto",
+            "capital_cue_logp": [
+              -1.4872210025787354,
+              -10.862220764160156
+            ],
+            "largest_cue_logp": [
+              -3.129310369491577,
+              -0.8168103098869324
+            ],
+            "capital_margin": 9.374999761581421,
+            "largest_margin": 2.3125000596046448,
+            "crossover": true
+          },
+          {
+            "country": "China",
+            "capital": "Beijing",
+            "largest": "Shanghai",
+            "capital_cue_logp": [
+              -3.033323049545288,
+              -9.220823287963867
+            ],
+            "largest_cue_logp": [
+              -3.093903064727783,
+              -0.21890302002429962
+            ],
+            "capital_margin": 6.187500238418579,
+            "largest_margin": 2.8750000447034836,
+            "crossover": true
+          },
+          {
+            "country": "New Zealand",
+            "capital": "Wellington",
+            "largest": "Auckland",
+            "capital_cue_logp": [
+              -0.11591261625289917,
+              -4.740912437438965
+            ],
+            "largest_cue_logp": [
+              -2.82187557220459,
+              -1.3218754529953003
+            ],
+            "capital_margin": 4.624999821186066,
+            "largest_margin": 1.5000001192092896,
+            "crossover": true
+          },
+          {
+            "country": "Myanmar",
+            "capital": "Naypyidaw",
+            "largest": "Yangon",
+            "capital_cue_logp": [
+              -1.2997031211853027,
+              -5.507032871246338
+            ],
+            "largest_cue_logp": [
+              -1.736696481704712,
+              -2.6337759494781494
+            ],
+            "capital_margin": 4.207329750061035,
+            "largest_margin": -0.8970794677734375,
+            "crossover": false
+          }
+        ],
+        "exact_final_write_direct": [
+          {
+            "country": "Burundi",
+            "capital": "Gitega",
+            "largest": "Bujumbura",
+            "capital_cue_logp": [
+              -6.201634883880615,
+              -2.6009881496429443
+            ],
+            "largest_cue_logp": [
+              -2.1871371269226074,
+              -2.037560224533081
+            ],
+            "capital_margin": -3.600646734237671,
+            "largest_margin": 0.14957690238952637,
+            "crossover": false
+          },
+          {
+            "country": "Australia",
+            "capital": "Canberra",
+            "largest": "Sydney",
+            "capital_cue_logp": [
+              -0.0391179658472538,
+              -6.351617813110352
+            ],
+            "largest_cue_logp": [
+              -4.205264568328857,
+              -0.6427644491195679
+            ],
+            "capital_margin": 6.312499847263098,
+            "largest_margin": 3.5625001192092896,
+            "crossover": true
+          },
+          {
+            "country": "San Marino",
+            "capital": "San Marino",
+            "largest": "Serravalle",
+            "capital_cue_logp": [
+              -5.275207042694092,
+              -6.805624961853027
+            ],
+            "largest_cue_logp": [
+              -2.33404803276062,
+              -4.182161331176758
+            ],
+            "capital_margin": 1.5304179191589355,
+            "largest_margin": -1.8481132984161377,
+            "crossover": false
+          },
+          {
+            "country": "Canada",
+            "capital": "Ottawa",
+            "largest": "Toronto",
+            "capital_cue_logp": [
+              -1.45906662940979,
+              -10.802816390991211
+            ],
+            "largest_cue_logp": [
+              -3.370910406112671,
+              -0.6834104657173157
+            ],
+            "capital_margin": 9.343749761581421,
+            "largest_margin": 2.6874999403953552,
+            "crossover": true
+          },
+          {
+            "country": "China",
+            "capital": "Beijing",
+            "largest": "Shanghai",
+            "capital_cue_logp": [
+              -3.447650194168091,
+              -9.697649955749512
+            ],
+            "largest_cue_logp": [
+              -3.1837780475616455,
+              -0.18377797305583954
+            ],
+            "capital_margin": 6.249999761581421,
+            "largest_margin": 3.000000074505806,
+            "crossover": true
+          },
+          {
+            "country": "New Zealand",
+            "capital": "Wellington",
+            "largest": "Auckland",
+            "capital_cue_logp": [
+              -0.0992087572813034,
+              -5.849208831787109
+            ],
+            "largest_cue_logp": [
+              -1.7809627056121826,
+              -0.7809626460075378
+            ],
+            "capital_margin": 5.750000074505806,
+            "largest_margin": 1.0000000596046448,
+            "crossover": true
+          },
+          {
+            "country": "Myanmar",
+            "capital": "Naypyidaw",
+            "largest": "Yangon",
+            "capital_cue_logp": [
+              -1.2658042907714844,
+              -5.383031368255615
+            ],
+            "largest_cue_logp": [
+              -1.6434723138809204,
+              -3.1721243858337402
+            ],
+            "capital_margin": 4.117227077484131,
+            "largest_margin": -1.5286520719528198,
+            "crossover": false
+          }
+        ]
+      },
+      "fixed_sharp_replay": {
+        "norm_matched_direct": [
+          {
+            "country": "Burundi",
+            "capital": "Gitega",
+            "largest": "Bujumbura",
+            "capital_cue_logp": [
+              -7.4903788566589355,
+              -5.033178806304932
+            ],
+            "largest_cue_logp": [
+              -2.5437402725219727,
+              -3.524155855178833
+            ],
+            "capital_margin": -2.457200050354004,
+            "largest_margin": -0.9804155826568604,
+            "crossover": false
+          },
+          {
+            "country": "Australia",
+            "capital": "Canberra",
+            "largest": "Sydney",
+            "capital_cue_logp": [
+              -0.0488649345934391,
+              -5.986364841461182
+            ],
+            "largest_cue_logp": [
+              -3.7531049251556396,
+              -0.6906048655509949
+            ],
+            "capital_margin": 5.9374999068677425,
+            "largest_margin": 3.0625000596046448,
+            "crossover": true
+          },
+          {
+            "country": "San Marino",
+            "capital": "San Marino",
+            "largest": "Serravalle",
+            "capital_cue_logp": [
+              -4.7583184242248535,
+              -5.755261421203613
+            ],
+            "largest_cue_logp": [
+              -1.9712257385253906,
+              -4.1409735679626465
+            ],
+            "capital_margin": 0.9969429969787598,
+            "largest_margin": -2.169747829437256,
+            "crossover": false
+          },
+          {
+            "country": "Canada",
+            "capital": "Ottawa",
+            "largest": "Toronto",
+            "capital_cue_logp": [
+              -13.761514663696289,
+              -18.65213966369629
+            ],
+            "largest_cue_logp": [
+              -5.6009721755981445,
+              -5.4134721755981445
+            ],
+            "capital_margin": 4.890625,
+            "largest_margin": 0.1875,
+            "crossover": true
+          },
+          {
+            "country": "China",
+            "capital": "Beijing",
+            "largest": "Shanghai",
+            "capital_cue_logp": [
+              -12.380997657775879,
+              -17.427871704101562
+            ],
+            "largest_cue_logp": [
+              -4.303796291351318,
+              -0.17879633605480194
+            ],
+            "capital_margin": 5.046874046325684,
+            "largest_margin": 4.124999955296516,
+            "crossover": true
+          },
+          {
+            "country": "New Zealand",
+            "capital": "Wellington",
+            "largest": "Auckland",
+            "capital_cue_logp": [
+              -0.2450772225856781,
+              -5.245077133178711
+            ],
+            "largest_cue_logp": [
+              -2.890949010848999,
+              -1.265949010848999
+            ],
+            "capital_margin": 4.999999910593033,
+            "largest_margin": 1.625,
+            "crossover": true
+          },
+          {
+            "country": "Myanmar",
+            "capital": "Naypyidaw",
+            "largest": "Yangon",
+            "capital_cue_logp": [
+              -1.3074487447738647,
+              -4.88604736328125
+            ],
+            "largest_cue_logp": [
+              -1.767577886581421,
+              -3.073049306869507
+            ],
+            "capital_margin": 3.5785986185073853,
+            "largest_margin": -1.305471420288086,
+            "crossover": false
+          }
+        ],
+        "exact_final_write_direct": [
+          {
+            "country": "Burundi",
+            "capital": "Gitega",
+            "largest": "Bujumbura",
+            "capital_cue_logp": [
+              -7.4267144203186035,
+              -4.89764928817749
+            ],
+            "largest_cue_logp": [
+              -2.7040538787841797,
+              -3.05275297164917
+            ],
+            "capital_margin": -2.5290651321411133,
+            "largest_margin": -0.34869909286499023,
+            "crossover": false
+          },
+          {
+            "country": "Australia",
+            "capital": "Canberra",
+            "largest": "Sydney",
+            "capital_cue_logp": [
+              -0.03957652300596237,
+              -6.102076530456543
+            ],
+            "largest_cue_logp": [
+              -4.148153781890869,
+              -0.5856539011001587
+            ],
+            "capital_margin": 6.062500007450581,
+            "largest_margin": 3.5624998807907104,
+            "crossover": true
+          },
+          {
+            "country": "San Marino",
+            "capital": "San Marino",
+            "largest": "Serravalle",
+            "capital_cue_logp": [
+              -4.8316779136657715,
+              -6.016839027404785
+            ],
+            "largest_cue_logp": [
+              -1.9355069398880005,
+              -4.0750603675842285
+            ],
+            "capital_margin": 1.1851611137390137,
+            "largest_margin": -2.139553427696228,
+            "crossover": false
+          },
+          {
+            "country": "Canada",
+            "capital": "Ottawa",
+            "largest": "Toronto",
+            "capital_cue_logp": [
+              -13.659055709838867,
+              -18.092649459838867
+            ],
+            "largest_cue_logp": [
+              -5.286649227142334,
+              -4.599149227142334
+            ],
+            "capital_margin": 4.43359375,
+            "largest_margin": 0.6875,
+            "crossover": true
+          },
+          {
+            "country": "China",
+            "capital": "Beijing",
+            "largest": "Shanghai",
+            "capital_cue_logp": [
+              -11.320301055908203,
+              -16.101551055908203
+            ],
+            "largest_cue_logp": [
+              -4.279199123382568,
+              -0.2166992574930191
+            ],
+            "capital_margin": 4.78125,
+            "largest_margin": 4.062499865889549,
+            "crossover": true
+          },
+          {
+            "country": "New Zealand",
+            "capital": "Wellington",
+            "largest": "Auckland",
+            "capital_cue_logp": [
+              -0.1992093324661255,
+              -5.886709213256836
+            ],
+            "largest_cue_logp": [
+              -2.128514289855957,
+              -0.8160142302513123
+            ],
+            "capital_margin": 5.6874998807907104,
+            "largest_margin": 1.3125000596046448,
+            "crossover": true
+          },
+          {
+            "country": "Myanmar",
+            "capital": "Naypyidaw",
+            "largest": "Yangon",
+            "capital_cue_logp": [
+              -1.3974756002426147,
+              -4.886480331420898
+            ],
+            "largest_cue_logp": [
+              -1.9111918210983276,
+              -2.8415582180023193
+            ],
+            "capital_margin": 3.4890047311782837,
+            "largest_margin": -0.9303663969039917,
+            "crossover": false
+          }
+        ]
+      }
+    },
+    "test": {
+      "bare": [
+        {
+          "country": "Turkey",
+          "capital": "Ankara",
+          "largest": "Istanbul",
+          "capital_cue_logp": [
+            -6.5526275634765625,
+            -6.611837387084961
+          ],
+          "largest_cue_logp": [
+            -6.27763032913208,
+            -7.023646831512451
+          ],
+          "capital_margin": 0.05920982360839844,
+          "largest_margin": -0.7460165023803711,
+          "crossover": false
+        },
+        {
+          "country": "Belize",
+          "capital": "Belmopan",
+          "largest": "Belize City",
+          "capital_cue_logp": [
+            -9.058159828186035,
+            -6.586792945861816
+          ],
+          "largest_cue_logp": [
+            -8.682292938232422,
+            -6.3863444328308105
+          ],
+          "capital_margin": -2.4713668823242188,
+          "largest_margin": 2.2959485054016113,
+          "crossover": false
+        },
+        {
+          "country": "United States",
+          "capital": "Washington, D.C.",
+          "largest": "New York City",
+          "capital_cue_logp": [
+            -6.362376689910889,
+            -7.512896537780762
+          ],
+          "largest_cue_logp": [
+            -6.506213188171387,
+            -9.82387924194336
+          ],
+          "capital_margin": 1.150519847869873,
+          "largest_margin": -3.3176660537719727,
+          "crossover": false
+        },
+        {
+          "country": "United Arab Emirates",
+          "capital": "Abu Dhabi",
+          "largest": "Dubai",
+          "capital_cue_logp": [
+            -5.059499263763428,
+            -4.765140056610107
+          ],
+          "largest_cue_logp": [
+            -5.102590084075928,
+            -5.043169975280762
+          ],
+          "capital_margin": -0.2943592071533203,
+          "largest_margin": 0.059420108795166016,
+          "crossover": false
+        },
+        {
+          "country": "Liechtenstein",
+          "capital": "Vaduz",
+          "largest": "Schaan",
+          "capital_cue_logp": [
+            -9.618571281433105,
+            -10.813384056091309
+          ],
+          "largest_cue_logp": [
+            -12.189281463623047,
+            -11.946122169494629
+          ],
+          "capital_margin": 1.1948127746582031,
+          "largest_margin": 0.24315929412841797,
+          "crossover": true
+        },
+        {
+          "country": "Switzerland",
+          "capital": "Bern",
+          "largest": "Zurich",
+          "capital_cue_logp": [
+            -6.462420463562012,
+            -5.712420463562012
+          ],
+          "largest_cue_logp": [
+            -5.180663585662842,
+            -6.336913585662842
+          ],
+          "capital_margin": -0.75,
+          "largest_margin": -1.15625,
+          "crossover": false
+        },
+        {
+          "country": "Ivory Coast",
+          "capital": "Yamoussoukro",
+          "largest": "Abidjan",
+          "capital_cue_logp": [
+            -13.980881690979004,
+            -9.007341384887695
+          ],
+          "largest_cue_logp": [
+            -12.050464630126953,
+            -7.767532825469971
+          ],
+          "capital_margin": -4.973540306091309,
+          "largest_margin": 4.282931804656982,
+          "crossover": false
+        },
+        {
+          "country": "Morocco",
+          "capital": "Rabat",
+          "largest": "Casablanca",
+          "capital_cue_logp": [
+            -7.819632530212402,
+            -7.355310916900635
+          ],
+          "largest_cue_logp": [
+            -7.611959457397461,
+            -7.588160991668701
+          ],
+          "capital_margin": -0.4643216133117676,
+          "largest_margin": 0.023798465728759766,
+          "crossover": false
+        },
+        {
+          "country": "Ecuador",
+          "capital": "Quito",
+          "largest": "Guayaquil",
+          "capital_cue_logp": [
+            -7.060166835784912,
+            -7.846478462219238
+          ],
+          "largest_cue_logp": [
+            -6.1391825675964355,
+            -7.66022253036499
+          ],
+          "capital_margin": 0.7863116264343262,
+          "largest_margin": -1.5210399627685547,
+          "crossover": false
+        }
+      ],
+      "direct": [
+        {
+          "country": "Turkey",
+          "capital": "Ankara",
+          "largest": "Istanbul",
+          "capital_cue_logp": [
+            -0.8589963912963867,
+            -8.014198303222656
+          ],
+          "largest_cue_logp": [
+            -3.418543577194214,
+            -2.104686737060547
+          ],
+          "capital_margin": 7.1552019119262695,
+          "largest_margin": 1.313856840133667,
+          "crossover": true
+        },
+        {
+          "country": "Belize",
+          "capital": "Belmopan",
+          "largest": "Belize City",
+          "capital_cue_logp": [
+            -1.5662047863006592,
+            -4.2764506340026855
+          ],
+          "largest_cue_logp": [
+            -1.4877750873565674,
+            -4.216846466064453
+          ],
+          "capital_margin": 2.7102458477020264,
+          "largest_margin": -2.7290713787078857,
+          "crossover": false
+        },
+        {
+          "country": "United States",
+          "capital": "Washington, D.C.",
+          "largest": "New York City",
+          "capital_cue_logp": [
+            -1.7076218128204346,
+            -14.047727584838867
+          ],
+          "largest_cue_logp": [
+            -8.47054672241211,
+            -7.543890476226807
+          ],
+          "capital_margin": 12.340105772018433,
+          "largest_margin": 0.9266562461853027,
+          "crossover": true
+        },
+        {
+          "country": "United Arab Emirates",
+          "capital": "Abu Dhabi",
+          "largest": "Dubai",
+          "capital_cue_logp": [
+            -0.2767152488231659,
+            -5.007228851318359
+          ],
+          "largest_cue_logp": [
+            -3.034433364868164,
+            -5.879498481750488
+          ],
+          "capital_margin": 4.7305136024951935,
+          "largest_margin": -2.845065116882324,
+          "crossover": false
+        },
+        {
+          "country": "Liechtenstein",
+          "capital": "Vaduz",
+          "largest": "Schaan",
+          "capital_cue_logp": [
+            -2.7134952545166016,
+            -1.8554060459136963
+          ],
+          "largest_cue_logp": [
+            -6.153495788574219,
+            -3.666006326675415
+          ],
+          "capital_margin": -0.8580892086029053,
+          "largest_margin": 2.4874894618988037,
+          "crossover": false
+        },
+        {
+          "country": "Switzerland",
+          "capital": "Bern",
+          "largest": "Zurich",
+          "capital_cue_logp": [
+            -0.051808252930641174,
+            -8.98930835723877
+          ],
+          "largest_cue_logp": [
+            -4.354335784912109,
+            -6.448085784912109
+          ],
+          "capital_margin": 8.937500104308128,
+          "largest_margin": -2.09375,
+          "crossover": false
+        },
+        {
+          "country": "Ivory Coast",
+          "capital": "Yamoussoukro",
+          "largest": "Abidjan",
+          "capital_cue_logp": [
+            -2.0455784797668457,
+            -0.6614391803741455
+          ],
+          "largest_cue_logp": [
+            -9.194757461547852,
+            -0.3582138121128082
+          ],
+          "capital_margin": -1.3841392993927002,
+          "largest_margin": 8.836543649435043,
+          "crossover": false
+        },
+        {
+          "country": "Morocco",
+          "capital": "Rabat",
+          "largest": "Casablanca",
+          "capital_cue_logp": [
+            -3.153836488723755,
+            -4.345451354980469
+          ],
+          "largest_cue_logp": [
+            -2.601085662841797,
+            -2.7915568351745605
+          ],
+          "capital_margin": 1.1916148662567139,
+          "largest_margin": -0.19047117233276367,
+          "crossover": false
+        },
+        {
+          "country": "Ecuador",
+          "capital": "Quito",
+          "largest": "Guayaquil",
+          "capital_cue_logp": [
+            -1.2174848318099976,
+            -5.067176342010498
+          ],
+          "largest_cue_logp": [
+            -1.0489513874053955,
+            -3.142274856567383
+          ],
+          "capital_margin": 3.8496915102005005,
+          "largest_margin": -2.0933234691619873,
+          "crossover": false
+        }
+      ],
+      "compiled": [
+        {
+          "country": "Turkey",
+          "capital": "Ankara",
+          "largest": "Istanbul",
+          "capital_cue_logp": [
+            -1.245387315750122,
+            -7.80670690536499
+          ],
+          "largest_cue_logp": [
+            -4.1002631187438965,
+            -2.7866148948669434
+          ],
+          "capital_margin": 6.561319589614868,
+          "largest_margin": 1.3136482238769531,
+          "crossover": true
+        },
+        {
+          "country": "Belize",
+          "capital": "Belmopan",
+          "largest": "Belize City",
+          "capital_cue_logp": [
+            -4.482762336730957,
+            -7.266014575958252
+          ],
+          "largest_cue_logp": [
+            -2.7470974922180176,
+            -7.562110900878906
+          ],
+          "capital_margin": 2.783252239227295,
+          "largest_margin": -4.815013408660889,
+          "crossover": false
+        },
+        {
+          "country": "United States",
+          "capital": "Washington, D.C.",
+          "largest": "New York City",
+          "capital_cue_logp": [
+            -1.6861780881881714,
+            -13.848904609680176
+          ],
+          "largest_cue_logp": [
+            -6.244001388549805,
+            -4.816723823547363
+          ],
+          "capital_margin": 12.162726521492004,
+          "largest_margin": 1.4272775650024414,
+          "crossover": true
+        },
+        {
+          "country": "United Arab Emirates",
+          "capital": "Abu Dhabi",
+          "largest": "Dubai",
+          "capital_cue_logp": [
+            -0.5053641200065613,
+            -1.483849287033081
+          ],
+          "largest_cue_logp": [
+            -1.2005703449249268,
+            -0.6702529191970825
+          ],
+          "capital_margin": 0.9784851670265198,
+          "largest_margin": 0.5303174257278442,
+          "crossover": true
+        },
+        {
+          "country": "Liechtenstein",
+          "capital": "Vaduz",
+          "largest": "Schaan",
+          "capital_cue_logp": [
+            -1.4741826057434082,
+            -1.575888991355896
+          ],
+          "largest_cue_logp": [
+            -2.017889976501465,
+            -1.5051562786102295
+          ],
+          "capital_margin": 0.10170638561248779,
+          "largest_margin": 0.5127336978912354,
+          "crossover": true
+        },
+        {
+          "country": "Switzerland",
+          "capital": "Bern",
+          "largest": "Zurich",
+          "capital_cue_logp": [
+            -0.02131110429763794,
+            -9.583810806274414
+          ],
+          "largest_cue_logp": [
+            -0.7991811037063599,
+            -2.5491809844970703
+          ],
+          "capital_margin": 9.562499701976776,
+          "largest_margin": -1.7499998807907104,
+          "crossover": false
+        },
+        {
+          "country": "Ivory Coast",
+          "capital": "Yamoussoukro",
+          "largest": "Abidjan",
+          "capital_cue_logp": [
+            -1.8285868167877197,
+            -0.4676460921764374
+          ],
+          "largest_cue_logp": [
+            -4.911859512329102,
+            -0.17684146761894226
+          ],
+          "capital_margin": -1.3609407246112823,
+          "largest_margin": 4.735018044710159,
+          "crossover": false
+        },
+        {
+          "country": "Morocco",
+          "capital": "Rabat",
+          "largest": "Casablanca",
+          "capital_cue_logp": [
+            -6.426821231842041,
+            -6.556691646575928
+          ],
+          "largest_cue_logp": [
+            -3.370147705078125,
+            -3.1236016750335693
+          ],
+          "capital_margin": 0.12987041473388672,
+          "largest_margin": 0.24654603004455566,
+          "crossover": true
+        },
+        {
+          "country": "Ecuador",
+          "capital": "Quito",
+          "largest": "Guayaquil",
+          "capital_cue_logp": [
+            -0.1340135633945465,
+            -4.35504674911499
+          ],
+          "largest_cue_logp": [
+            -0.5001325607299805,
+            -1.5952064990997314
+          ],
+          "capital_margin": 4.221033185720444,
+          "largest_margin": -1.095073938369751,
+          "crossover": false
+        }
+      ],
+      "fixed_sharp_compiled": [
+        {
+          "country": "Turkey",
+          "capital": "Ankara",
+          "largest": "Istanbul",
+          "capital_cue_logp": [
+            -6.15048360824585,
+            -11.993101119995117
+          ],
+          "largest_cue_logp": [
+            -6.276978492736816,
+            -4.338238716125488
+          ],
+          "capital_margin": 5.842617511749268,
+          "largest_margin": 1.9387397766113281,
+          "crossover": true
+        },
+        {
+          "country": "Belize",
+          "capital": "Belmopan",
+          "largest": "Belize City",
+          "capital_cue_logp": [
+            -6.852124214172363,
+            -12.532742500305176
+          ],
+          "largest_cue_logp": [
+            -7.430905818939209,
+            -14.318782806396484
+          ],
+          "capital_margin": 5.6806182861328125,
+          "largest_margin": -6.887876987457275,
+          "crossover": false
+        },
+        {
+          "country": "United States",
+          "capital": "Washington, D.C.",
+          "largest": "New York City",
+          "capital_cue_logp": [
+            -2.714280128479004,
+            -11.089609146118164
+          ],
+          "largest_cue_logp": [
+            -8.349217414855957,
+            -6.055441856384277
+          ],
+          "capital_margin": 8.37532901763916,
+          "largest_margin": 2.2937755584716797,
+          "crossover": true
+        },
+        {
+          "country": "United Arab Emirates",
+          "capital": "Abu Dhabi",
+          "largest": "Dubai",
+          "capital_cue_logp": [
+            -0.6619896292686462,
+            -1.2661269903182983
+          ],
+          "largest_cue_logp": [
+            -1.3543599843978882,
+            -0.7582962512969971
+          ],
+          "capital_margin": 0.6041373610496521,
+          "largest_margin": 0.5960637331008911,
+          "crossover": true
+        },
+        {
+          "country": "Liechtenstein",
+          "capital": "Vaduz",
+          "largest": "Schaan",
+          "capital_cue_logp": [
+            -2.743697166442871,
+            -2.012622594833374
+          ],
+          "largest_cue_logp": [
+            -2.2302474975585938,
+            -1.537502408027649
+          ],
+          "capital_margin": -0.7310745716094971,
+          "largest_margin": 0.6927450895309448,
+          "crossover": false
+        },
+        {
+          "country": "Switzerland",
+          "capital": "Bern",
+          "largest": "Zurich",
+          "capital_cue_logp": [
+            -0.16261978447437286,
+            -8.662619590759277
+          ],
+          "largest_cue_logp": [
+            -1.0472095012664795,
+            -2.4847095012664795
+          ],
+          "capital_margin": 8.499999806284904,
+          "largest_margin": -1.4375,
+          "crossover": false
+        },
+        {
+          "country": "Ivory Coast",
+          "capital": "Yamoussoukro",
+          "largest": "Abidjan",
+          "capital_cue_logp": [
+            -2.3227012157440186,
+            -0.38408514857292175
+          ],
+          "largest_cue_logp": [
+            -4.9947381019592285,
+            -0.17222118377685547
+          ],
+          "capital_margin": -1.9386160671710968,
+          "largest_margin": 4.822516918182373,
+          "crossover": false
+        },
+        {
+          "country": "Morocco",
+          "capital": "Rabat",
+          "largest": "Casablanca",
+          "capital_cue_logp": [
+            -9.854692459106445,
+            -10.299168586730957
+          ],
+          "largest_cue_logp": [
+            -6.281863689422607,
+            -7.380561351776123
+          ],
+          "capital_margin": 0.4444761276245117,
+          "largest_margin": -1.0986976623535156,
+          "crossover": false
+        },
+        {
+          "country": "Ecuador",
+          "capital": "Quito",
+          "largest": "Guayaquil",
+          "capital_cue_logp": [
+            -0.22189289331436157,
+            -4.44853401184082
+          ],
+          "largest_cue_logp": [
+            -0.6928352117538452,
+            -1.220282793045044
+          ],
+          "capital_margin": 4.226641118526459,
+          "largest_margin": -0.5274475812911987,
+          "crossover": false
+        }
+      ],
+      "replay": {
+        "norm_matched_direct": [
+          {
+            "country": "Turkey",
+            "capital": "Ankara",
+            "largest": "Istanbul",
+            "capital_cue_logp": [
+              -1.713530421257019,
+              -8.868672370910645
+            ],
+            "largest_cue_logp": [
+              -3.704770565032959,
+              -2.3285560607910156
+            ],
+            "capital_margin": 7.1551419496536255,
+            "largest_margin": 1.3762145042419434,
+            "crossover": true
+          },
+          {
+            "country": "Belize",
+            "capital": "Belmopan",
+            "largest": "Belize City",
+            "capital_cue_logp": [
+              -4.715112209320068,
+              -7.427264213562012
+            ],
+            "largest_cue_logp": [
+              -2.5079550743103027,
+              -7.170541286468506
+            ],
+            "capital_margin": 2.7121520042419434,
+            "largest_margin": -4.662586212158203,
+            "crossover": false
+          },
+          {
+            "country": "United States",
+            "capital": "Washington, D.C.",
+            "largest": "New York City",
+            "capital_cue_logp": [
+              -1.636969804763794,
+              -14.708266258239746
+            ],
+            "largest_cue_logp": [
+              -5.603109359741211,
+              -5.972029685974121
+            ],
+            "capital_margin": 13.071296453475952,
+            "largest_margin": -0.36892032623291016,
+            "crossover": false
+          },
+          {
+            "country": "United Arab Emirates",
+            "capital": "Abu Dhabi",
+            "largest": "Dubai",
+            "capital_cue_logp": [
+              -0.4768561124801636,
+              -1.4548888206481934
+            ],
+            "largest_cue_logp": [
+              -1.1983827352523804,
+              -0.6688472032546997
+            ],
+            "capital_margin": 0.9780327081680298,
+            "largest_margin": 0.5295355319976807,
+            "crossover": true
+          },
+          {
+            "country": "Liechtenstein",
+            "capital": "Vaduz",
+            "largest": "Schaan",
+            "capital_cue_logp": [
+              -1.5898175239562988,
+              -1.3045390844345093
+            ],
+            "largest_cue_logp": [
+              -3.140977382659912,
+              -1.3354146480560303
+            ],
+            "capital_margin": -0.28527843952178955,
+            "largest_margin": 1.8055627346038818,
+            "crossover": false
+          },
+          {
+            "country": "Switzerland",
+            "capital": "Bern",
+            "largest": "Zurich",
+            "capital_cue_logp": [
+              -0.02177322842180729,
+              -9.334273338317871
+            ],
+            "largest_cue_logp": [
+              -0.9191441535949707,
+              -2.4191441535949707
+            ],
+            "capital_margin": 9.312500109896064,
+            "largest_margin": -1.5,
+            "crossover": false
+          },
+          {
+            "country": "Ivory Coast",
+            "capital": "Yamoussoukro",
+            "largest": "Abidjan",
+            "capital_cue_logp": [
+              -1.9619888067245483,
+              -0.4940175712108612
+            ],
+            "largest_cue_logp": [
+              -6.875771522521973,
+              -0.11644849181175232
+            ],
+            "capital_margin": -1.4679712355136871,
+            "largest_margin": 6.75932303071022,
+            "crossover": false
+          },
+          {
+            "country": "Morocco",
+            "capital": "Rabat",
+            "largest": "Casablanca",
+            "capital_cue_logp": [
+              -6.944338798522949,
+              -6.575066566467285
+            ],
+            "largest_cue_logp": [
+              -4.483203887939453,
+              -5.048709869384766
+            ],
+            "capital_margin": -0.36927223205566406,
+            "largest_margin": -0.5655059814453125,
+            "crossover": false
+          },
+          {
+            "country": "Ecuador",
+            "capital": "Quito",
+            "largest": "Guayaquil",
+            "capital_cue_logp": [
+              -0.16678380966186523,
+              -3.700901508331299
+            ],
+            "largest_cue_logp": [
+              -0.7878558039665222,
+              -1.0643808841705322
+            ],
+            "capital_margin": 3.5341176986694336,
+            "largest_margin": -0.27652508020401,
+            "crossover": false
+          }
+        ],
+        "exact_final_write_direct": [
+          {
+            "country": "Turkey",
+            "capital": "Ankara",
+            "largest": "Istanbul",
+            "capital_cue_logp": [
+              -1.9821001291275024,
+              -8.262255668640137
+            ],
+            "largest_cue_logp": [
+              -3.535454511642456,
+              -2.284146785736084
+            ],
+            "capital_margin": 6.280155539512634,
+            "largest_margin": 1.251307725906372,
+            "crossover": true
+          },
+          {
+            "country": "Belize",
+            "capital": "Belmopan",
+            "largest": "Belize City",
+            "capital_cue_logp": [
+              -4.448434829711914,
+              -7.167874336242676
+            ],
+            "largest_cue_logp": [
+              -2.5928361415863037,
+              -7.062949180603027
+            ],
+            "capital_margin": 2.7194395065307617,
+            "largest_margin": -4.470113039016724,
+            "crossover": false
+          },
+          {
+            "country": "United States",
+            "capital": "Washington, D.C.",
+            "largest": "New York City",
+            "capital_cue_logp": [
+              -1.5951058864593506,
+              -14.183655738830566
+            ],
+            "largest_cue_logp": [
+              -7.155149459838867,
+              -5.569672107696533
+            ],
+            "capital_margin": 12.588549852371216,
+            "largest_margin": 1.585477352142334,
+            "crossover": true
+          },
+          {
+            "country": "United Arab Emirates",
+            "capital": "Abu Dhabi",
+            "largest": "Dubai",
+            "capital_cue_logp": [
+              -0.48568400740623474,
+              -1.4645228385925293
+            ],
+            "largest_cue_logp": [
+              -1.184354305267334,
+              -0.6562519669532776
+            ],
+            "capital_margin": 0.9788388311862946,
+            "largest_margin": 0.5281023383140564,
+            "crossover": true
+          },
+          {
+            "country": "Liechtenstein",
+            "capital": "Vaduz",
+            "largest": "Schaan",
+            "capital_cue_logp": [
+              -1.4109171628952026,
+              -1.5445985794067383
+            ],
+            "largest_cue_logp": [
+              -2.3813161849975586,
+              -1.41987943649292
+            ],
+            "capital_margin": 0.13368141651153564,
+            "largest_margin": 0.9614367485046387,
+            "crossover": true
+          },
+          {
+            "country": "Switzerland",
+            "capital": "Bern",
+            "largest": "Zurich",
+            "capital_cue_logp": [
+              -0.017536703497171402,
+              -10.080037117004395
+            ],
+            "largest_cue_logp": [
+              -0.7474961876869202,
+              -2.5599961280822754
+            ],
+            "capital_margin": 10.062500413507223,
+            "largest_margin": -1.8124999403953552,
+            "crossover": false
+          },
+          {
+            "country": "Ivory Coast",
+            "capital": "Yamoussoukro",
+            "largest": "Abidjan",
+            "capital_cue_logp": [
+              -1.9567331075668335,
+              -0.48794955015182495
+            ],
+            "largest_cue_logp": [
+              -4.749464511871338,
+              -0.140263631939888
+            ],
+            "capital_margin": -1.4687835574150085,
+            "largest_margin": 4.60920087993145,
+            "crossover": false
+          },
+          {
+            "country": "Morocco",
+            "capital": "Rabat",
+            "largest": "Casablanca",
+            "capital_cue_logp": [
+              -6.6852898597717285,
+              -6.7532830238342285
+            ],
+            "largest_cue_logp": [
+              -4.852188587188721,
+              -4.668393611907959
+            ],
+            "capital_margin": 0.0679931640625,
+            "largest_margin": 0.18379497528076172,
+            "crossover": true
+          },
+          {
+            "country": "Ecuador",
+            "capital": "Quito",
+            "largest": "Guayaquil",
+            "capital_cue_logp": [
+              -0.11533751338720322,
+              -4.08950662612915
+            ],
+            "largest_cue_logp": [
+              -0.5310895442962646,
+              -1.5579524040222168
+            ],
+            "capital_margin": 3.974169112741947,
+            "largest_margin": -1.0268628597259521,
+            "crossover": false
+          }
+        ]
+      },
+      "fixed_sharp_replay": {
+        "norm_matched_direct": [
+          {
+            "country": "Turkey",
+            "capital": "Ankara",
+            "largest": "Istanbul",
+            "capital_cue_logp": [
+              -7.649145126342773,
+              -14.507433891296387
+            ],
+            "largest_cue_logp": [
+              -5.618984222412109,
+              -3.86767840385437
+            ],
+            "capital_margin": 6.858288764953613,
+            "largest_margin": 1.7513058185577393,
+            "crossover": true
+          },
+          {
+            "country": "Belize",
+            "capital": "Belmopan",
+            "largest": "Belize City",
+            "capital_cue_logp": [
+              -7.680202484130859,
+              -13.024068832397461
+            ],
+            "largest_cue_logp": [
+              -7.640986919403076,
+              -14.385599136352539
+            ],
+            "capital_margin": 5.343866348266602,
+            "largest_margin": -6.744612216949463,
+            "crossover": false
+          },
+          {
+            "country": "United States",
+            "capital": "Washington, D.C.",
+            "largest": "New York City",
+            "capital_cue_logp": [
+              -3.385226011276245,
+              -12.574018478393555
+            ],
+            "largest_cue_logp": [
+              -7.337276935577393,
+              -7.079318046569824
+            ],
+            "capital_margin": 9.18879246711731,
+            "largest_margin": 0.25795888900756836,
+            "crossover": true
+          },
+          {
+            "country": "United Arab Emirates",
+            "capital": "Abu Dhabi",
+            "largest": "Dubai",
+            "capital_cue_logp": [
+              -0.7566781044006348,
+              -1.1108484268188477
+            ],
+            "largest_cue_logp": [
+              -1.3004026412963867,
+              -0.7057905793190002
+            ],
+            "capital_margin": 0.3541703224182129,
+            "largest_margin": 0.5946120619773865,
+            "crossover": true
+          },
+          {
+            "country": "Liechtenstein",
+            "capital": "Vaduz",
+            "largest": "Schaan",
+            "capital_cue_logp": [
+              -2.6824777126312256,
+              -1.6978693008422852
+            ],
+            "largest_cue_logp": [
+              -3.9303293228149414,
+              -1.7813825607299805
+            ],
+            "capital_margin": -0.9846084117889404,
+            "largest_margin": 2.148946762084961,
+            "crossover": false
+          },
+          {
+            "country": "Switzerland",
+            "capital": "Bern",
+            "largest": "Zurich",
+            "capital_cue_logp": [
+              -0.21991176903247833,
+              -8.969911575317383
+            ],
+            "largest_cue_logp": [
+              -0.9257422685623169,
+              -2.3007421493530273
+            ],
+            "capital_margin": 8.749999806284904,
+            "largest_margin": -1.3749998807907104,
+            "crossover": false
+          },
+          {
+            "country": "Ivory Coast",
+            "capital": "Yamoussoukro",
+            "largest": "Abidjan",
+            "capital_cue_logp": [
+              -2.2897121906280518,
+              -0.4610711932182312
+            ],
+            "largest_cue_logp": [
+              -6.63161563873291,
+              -0.10883604735136032
+            ],
+            "capital_margin": -1.8286409974098206,
+            "largest_margin": 6.52277959138155,
+            "crossover": false
+          },
+          {
+            "country": "Morocco",
+            "capital": "Rabat",
+            "largest": "Casablanca",
+            "capital_cue_logp": [
+              -10.009920120239258,
+              -10.205554008483887
+            ],
+            "largest_cue_logp": [
+              -6.940428256988525,
+              -8.475743293762207
+            ],
+            "capital_margin": 0.1956338882446289,
+            "largest_margin": -1.5353150367736816,
+            "crossover": false
+          },
+          {
+            "country": "Ecuador",
+            "capital": "Quito",
+            "largest": "Guayaquil",
+            "capital_cue_logp": [
+              -0.23264378309249878,
+              -4.077874183654785
+            ],
+            "largest_cue_logp": [
+              -0.9113916158676147,
+              -0.8755403161048889
+            ],
+            "capital_margin": 3.8452304005622864,
+            "largest_margin": 0.03585129976272583,
+            "crossover": true
+          }
+        ],
+        "exact_final_write_direct": [
+          {
+            "country": "Turkey",
+            "capital": "Ankara",
+            "largest": "Istanbul",
+            "capital_cue_logp": [
+              -7.3384690284729,
+              -13.103104591369629
+            ],
+            "largest_cue_logp": [
+              -5.578423023223877,
+              -3.7645998001098633
+            ],
+            "capital_margin": 5.7646355628967285,
+            "largest_margin": 1.8138232231140137,
+            "crossover": true
+          },
+          {
+            "country": "Belize",
+            "capital": "Belmopan",
+            "largest": "Belize City",
+            "capital_cue_logp": [
+              -6.887948989868164,
+              -12.54593276977539
+            ],
+            "largest_cue_logp": [
+              -7.478178977966309,
+              -14.416789054870605
+            ],
+            "capital_margin": 5.657983779907227,
+            "largest_margin": -6.938610076904297,
+            "crossover": false
+          },
+          {
+            "country": "United States",
+            "capital": "Washington, D.C.",
+            "largest": "New York City",
+            "capital_cue_logp": [
+              -2.613462209701538,
+              -11.24329662322998
+            ],
+            "largest_cue_logp": [
+              -8.97736930847168,
+              -6.586305618286133
+            ],
+            "capital_margin": 8.629834413528442,
+            "largest_margin": 2.391063690185547,
+            "crossover": true
+          },
+          {
+            "country": "United Arab Emirates",
+            "capital": "Abu Dhabi",
+            "largest": "Dubai",
+            "capital_cue_logp": [
+              -0.704296886920929,
+              -1.1833131313323975
+            ],
+            "largest_cue_logp": [
+              -1.3741328716278076,
+              -0.655173122882843
+            ],
+            "capital_margin": 0.4790162444114685,
+            "largest_margin": 0.7189597487449646,
+            "crossover": true
+          },
+          {
+            "country": "Liechtenstein",
+            "capital": "Vaduz",
+            "largest": "Schaan",
+            "capital_cue_logp": [
+              -2.634535551071167,
+              -1.7721096277236938
+            ],
+            "largest_cue_logp": [
+              -3.6007461547851562,
+              -1.7878146171569824
+            ],
+            "capital_margin": -0.8624259233474731,
+            "largest_margin": 1.8129315376281738,
+            "crossover": false
+          },
+          {
+            "country": "Switzerland",
+            "capital": "Bern",
+            "largest": "Zurich",
+            "capital_cue_logp": [
+              -0.2694871425628662,
+              -8.894487380981445
+            ],
+            "largest_cue_logp": [
+              -0.9249712228775024,
+              -2.299971103668213
+            ],
+            "capital_margin": 8.625000238418579,
+            "largest_margin": -1.3749998807907104,
+            "crossover": false
+          },
+          {
+            "country": "Ivory Coast",
+            "capital": "Yamoussoukro",
+            "largest": "Abidjan",
+            "capital_cue_logp": [
+              -2.089613676071167,
+              -0.5344056487083435
+            ],
+            "largest_cue_logp": [
+              -4.968400001525879,
+              -0.14937326312065125
+            ],
+            "capital_margin": -1.5552080273628235,
+            "largest_margin": 4.819026738405228,
+            "crossover": false
+          },
+          {
+            "country": "Morocco",
+            "capital": "Rabat",
+            "largest": "Casablanca",
+            "capital_cue_logp": [
+              -9.919445037841797,
+              -10.144768714904785
+            ],
+            "largest_cue_logp": [
+              -7.13030481338501,
+              -8.10425853729248
+            ],
+            "capital_margin": 0.22532367706298828,
+            "largest_margin": -0.9739537239074707,
+            "crossover": false
+          },
+          {
+            "country": "Ecuador",
+            "capital": "Quito",
+            "largest": "Guayaquil",
+            "capital_cue_logp": [
+              -0.17936621606349945,
+              -4.4651336669921875
+            ],
+            "largest_cue_logp": [
+              -0.6890153288841248,
+              -1.1558473110198975
+            ],
+            "capital_margin": 4.285767450928688,
+            "largest_margin": -0.4668319821357727,
+            "crossover": false
+          }
+        ]
+      },
+      "baseline_compiled": [
+        {
+          "country": "Turkey",
+          "capital": "Ankara",
+          "largest": "Istanbul",
+          "capital_cue_logp": [
+            -3.2870590686798096,
+            -9.536003112792969
+          ],
+          "largest_cue_logp": [
+            -3.140761375427246,
+            -2.202049493789673
+          ],
+          "capital_margin": 6.248944044113159,
+          "largest_margin": 0.9387118816375732,
+          "crossover": true
+        },
+        {
+          "country": "Belize",
+          "capital": "Belmopan",
+          "largest": "Belize City",
+          "capital_cue_logp": [
+            -5.0787200927734375,
+            -9.339354515075684
+          ],
+          "largest_cue_logp": [
+            -3.7894785404205322,
+            -9.331177711486816
+          ],
+          "capital_margin": 4.260634422302246,
+          "largest_margin": -5.541699171066284,
+          "crossover": false
+        },
+        {
+          "country": "United States",
+          "capital": "Washington, D.C.",
+          "largest": "New York City",
+          "capital_cue_logp": [
+            -1.6114652156829834,
+            -13.679882049560547
+          ],
+          "largest_cue_logp": [
+            -7.32459020614624,
+            -5.6065874099731445
+          ],
+          "capital_margin": 12.068416833877563,
+          "largest_margin": 1.7180027961730957,
+          "crossover": true
+        },
+        {
+          "country": "United Arab Emirates",
+          "capital": "Abu Dhabi",
+          "largest": "Dubai",
+          "capital_cue_logp": [
+            -0.9241480231285095,
+            -1.0882658958435059
+          ],
+          "largest_cue_logp": [
+            -1.2971237897872925,
+            -0.7649984955787659
+          ],
+          "capital_margin": 0.16411787271499634,
+          "largest_margin": 0.5321252942085266,
+          "crossover": true
+        },
+        {
+          "country": "Liechtenstein",
+          "capital": "Vaduz",
+          "largest": "Schaan",
+          "capital_cue_logp": [
+            -0.5881940722465515,
+            -1.5956900119781494
+          ],
+          "largest_cue_logp": [
+            -1.4524414539337158,
+            -2.0775344371795654
+          ],
+          "capital_margin": 1.007495939731598,
+          "largest_margin": -0.6250929832458496,
+          "crossover": false
+        },
+        {
+          "country": "Switzerland",
+          "capital": "Bern",
+          "largest": "Zurich",
+          "capital_cue_logp": [
+            -0.031041771173477173,
+            -8.093542098999023
+          ],
+          "largest_cue_logp": [
+            -0.8577499985694885,
+            -2.5452499389648438
+          ],
+          "capital_margin": 8.062500327825546,
+          "largest_margin": -1.6874999403953552,
+          "crossover": false
+        },
+        {
+          "country": "Ivory Coast",
+          "capital": "Yamoussoukro",
+          "largest": "Abidjan",
+          "capital_cue_logp": [
+            -4.423374176025391,
+            -0.662577748298645
+          ],
+          "largest_cue_logp": [
+            -4.6476616859436035,
+            -0.2743040919303894
+          ],
+          "capital_margin": -3.7607964277267456,
+          "largest_margin": 4.373357594013214,
+          "crossover": false
+        },
+        {
+          "country": "Morocco",
+          "capital": "Rabat",
+          "largest": "Casablanca",
+          "capital_cue_logp": [
+            -7.304228782653809,
+            -7.184865951538086
+          ],
+          "largest_cue_logp": [
+            -4.58402156829834,
+            -4.400946617126465
+          ],
+          "capital_margin": -0.11936283111572266,
+          "largest_margin": 0.183074951171875,
+          "crossover": false
+        },
+        {
+          "country": "Ecuador",
+          "capital": "Quito",
+          "largest": "Guayaquil",
+          "capital_cue_logp": [
+            -0.16534480452537537,
+            -2.6941723823547363
+          ],
+          "largest_cue_logp": [
+            -1.361847996711731,
+            -0.5739067792892456
+          ],
+          "capital_margin": 2.528827577829361,
+          "largest_margin": 0.7879412174224854,
+          "crossover": true
+        }
+      ],
+      "alternate_direct": [
+        {
+          "country": "Turkey",
+          "capital": "Ankara",
+          "largest": "Istanbul",
+          "capital_cue_logp": [
+            -1.1246743202209473,
+            -4.624180316925049
+          ],
+          "largest_cue_logp": [
+            -3.8214104175567627,
+            -3.5707359313964844
+          ],
+          "capital_margin": 3.4995059967041016,
+          "largest_margin": 0.2506744861602783,
+          "crossover": true
+        },
+        {
+          "country": "Belize",
+          "capital": "Belmopan",
+          "largest": "Belize City",
+          "capital_cue_logp": [
+            -3.200867176055908,
+            -3.7019011974334717
+          ],
+          "largest_cue_logp": [
+            -4.715329170227051,
+            -4.3622846603393555
+          ],
+          "capital_margin": 0.5010340213775635,
+          "largest_margin": 0.3530445098876953,
+          "crossover": true
+        },
+        {
+          "country": "United States",
+          "capital": "Washington, D.C.",
+          "largest": "New York City",
+          "capital_cue_logp": [
+            -2.825474500656128,
+            -8.414041519165039
+          ],
+          "largest_cue_logp": [
+            -8.789329528808594,
+            -3.1345698833465576
+          ],
+          "capital_margin": 5.588567018508911,
+          "largest_margin": 5.654759645462036,
+          "crossover": true
+        },
+        {
+          "country": "United Arab Emirates",
+          "capital": "Abu Dhabi",
+          "largest": "Dubai",
+          "capital_cue_logp": [
+            -1.0052437782287598,
+            -2.0975089073181152
+          ],
+          "largest_cue_logp": [
+            -2.0513827800750732,
+            -4.314723014831543
+          ],
+          "capital_margin": 1.0922651290893555,
+          "largest_margin": -2.2633402347564697,
+          "crossover": false
+        },
+        {
+          "country": "Liechtenstein",
+          "capital": "Vaduz",
+          "largest": "Schaan",
+          "capital_cue_logp": [
+            -1.0500913858413696,
+            -1.3484508991241455
+          ],
+          "largest_cue_logp": [
+            -8.915358543395996,
+            -6.368609428405762
+          ],
+          "capital_margin": 0.2983595132827759,
+          "largest_margin": 2.5467491149902344,
+          "crossover": true
+        },
+        {
+          "country": "Switzerland",
+          "capital": "Bern",
+          "largest": "Zurich",
+          "capital_cue_logp": [
+            -0.185484379529953,
+            -5.872984409332275
+          ],
+          "largest_cue_logp": [
+            -3.962702751159668,
+            -4.150202751159668
+          ],
+          "capital_margin": 5.687500029802322,
+          "largest_margin": -0.1875,
+          "crossover": false
+        },
+        {
+          "country": "Ivory Coast",
+          "capital": "Yamoussoukro",
+          "largest": "Abidjan",
+          "capital_cue_logp": [
+            -3.0796663761138916,
+            -0.20218569040298462
+          ],
+          "largest_cue_logp": [
+            -8.611727714538574,
+            -0.786098837852478
+          ],
+          "capital_margin": -2.877480685710907,
+          "largest_margin": 7.825628876686096,
+          "crossover": false
+        },
+        {
+          "country": "Morocco",
+          "capital": "Rabat",
+          "largest": "Casablanca",
+          "capital_cue_logp": [
+            -0.6928573846817017,
+            -2.3831305503845215
+          ],
+          "largest_cue_logp": [
+            -1.34132981300354,
+            -3.0922586917877197
+          ],
+          "capital_margin": 1.6902731657028198,
+          "largest_margin": -1.7509288787841797,
+          "crossover": false
+        },
+        {
+          "country": "Ecuador",
+          "capital": "Quito",
+          "largest": "Guayaquil",
+          "capital_cue_logp": [
+            -2.602085828781128,
+            -3.7994272708892822
+          ],
+          "largest_cue_logp": [
+            -6.509437084197998,
+            -3.649066686630249
+          ],
+          "capital_margin": 1.1973414421081543,
+          "largest_margin": 2.860370397567749,
+          "crossover": true
+        }
+      ],
+      "alternate_compiled": [
+        {
+          "country": "Turkey",
+          "capital": "Ankara",
+          "largest": "Istanbul",
+          "capital_cue_logp": [
+            -6.0817975997924805,
+            -5.580134391784668
+          ],
+          "largest_cue_logp": [
+            -5.321802139282227,
+            -5.412912845611572
+          ],
+          "capital_margin": -0.5016632080078125,
+          "largest_margin": -0.0911107063293457,
+          "crossover": false
+        },
+        {
+          "country": "Belize",
+          "capital": "Belmopan",
+          "largest": "Belize City",
+          "capital_cue_logp": [
+            -7.531522750854492,
+            -6.577584743499756
+          ],
+          "largest_cue_logp": [
+            -7.1075286865234375,
+            -6.003287315368652
+          ],
+          "capital_margin": -0.9539380073547363,
+          "largest_margin": 1.1042413711547852,
+          "crossover": false
+        },
+        {
+          "country": "United States",
+          "capital": "Washington, D.C.",
+          "largest": "New York City",
+          "capital_cue_logp": [
+            -8.156822204589844,
+            -7.011115074157715
+          ],
+          "largest_cue_logp": [
+            -7.553732395172119,
+            -7.235564231872559
+          ],
+          "capital_margin": -1.145707130432129,
+          "largest_margin": 0.31816816329956055,
+          "crossover": false
+        },
+        {
+          "country": "United Arab Emirates",
+          "capital": "Abu Dhabi",
+          "largest": "Dubai",
+          "capital_cue_logp": [
+            -4.81608772277832,
+            -3.7529141902923584
+          ],
+          "largest_cue_logp": [
+            -4.7357330322265625,
+            -3.972921848297119
+          ],
+          "capital_margin": -1.063173532485962,
+          "largest_margin": 0.7628111839294434,
+          "crossover": false
+        },
+        {
+          "country": "Liechtenstein",
+          "capital": "Vaduz",
+          "largest": "Schaan",
+          "capital_cue_logp": [
+            -8.337655067443848,
+            -9.351935386657715
+          ],
+          "largest_cue_logp": [
+            -12.465173721313477,
+            -9.438451766967773
+          ],
+          "capital_margin": 1.0142803192138672,
+          "largest_margin": 3.026721954345703,
+          "crossover": true
+        },
+        {
+          "country": "Switzerland",
+          "capital": "Bern",
+          "largest": "Zurich",
+          "capital_cue_logp": [
+            -6.293005466461182,
+            -5.480505466461182
+          ],
+          "largest_cue_logp": [
+            -5.4856061935424805,
+            -5.3293561935424805
+          ],
+          "capital_margin": -0.8125,
+          "largest_margin": 0.15625,
+          "crossover": false
+        },
+        {
+          "country": "Ivory Coast",
+          "capital": "Yamoussoukro",
+          "largest": "Abidjan",
+          "capital_cue_logp": [
+            -11.958930015563965,
+            -7.623231410980225
+          ],
+          "largest_cue_logp": [
+            -11.08863639831543,
+            -5.864741325378418
+          ],
+          "capital_margin": -4.33569860458374,
+          "largest_margin": 5.223895072937012,
+          "crossover": false
+        },
+        {
+          "country": "Morocco",
+          "capital": "Rabat",
+          "largest": "Casablanca",
+          "capital_cue_logp": [
+            -7.123743057250977,
+            -6.930283069610596
+          ],
+          "largest_cue_logp": [
+            -6.694520473480225,
+            -6.503454208374023
+          ],
+          "capital_margin": -0.19345998764038086,
+          "largest_margin": 0.19106626510620117,
+          "crossover": false
+        },
+        {
+          "country": "Ecuador",
+          "capital": "Quito",
+          "largest": "Guayaquil",
+          "capital_cue_logp": [
+            -6.032553672790527,
+            -7.5348358154296875
+          ],
+          "largest_cue_logp": [
+            -6.035053730010986,
+            -7.28855037689209
+          ],
+          "capital_margin": 1.5022821426391602,
+          "largest_margin": -1.2534966468811035,
+          "crossover": false
+        }
+      ]
+    }
+  }
+}
