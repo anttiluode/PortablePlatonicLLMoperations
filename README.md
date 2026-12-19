@@ -1,5 +1,15 @@
 # Portable Platonic LLM Operations
 
+## New: contrast survival diagnostic (no recalibration)
+
+```bat
+python3.13 contrast_duel.py "runs\20261219-172249_city_duel_s0"
+```
+
+Tests whether the operation-specific difference survives today's saved residual
+bridge, using the SemanticControlKnob angle sweep, matched-angle controls, and
+reconstructed native directions. No weight edits. See [CONTRAST.md](CONTRAST.md).
+
 ## New: the capital vs largest-city duel
 
 The first real skills run produced an encouraging **+2.89 nats on all seven held-out
