@@ -1,0 +1,117 @@
+{
+  "config": {
+    "calib_file": "D:\\anttiluode\\NotARepo\\calib.txt",
+    "out": "runs",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "donor": "Qwen/Qwen3-1.7B",
+    "recipient": "HuggingFaceTB/SmolLM2-1.7B",
+    "rank": 256,
+    "fit_anchors": 16384,
+    "held_anchors": 4096,
+    "batch": 4,
+    "device": "auto",
+    "dtype": "auto",
+    "random_draws": 3,
+    "toy": false
+  },
+  "entries": [
+    {
+      "seed": 0,
+      "status": "complete",
+      "duel_path": "runs\\20261219-172249_city_duel_s0",
+      "contrast_path": "runs\\20261219-172249_city_duel_s0\\contrast_angular_20261219-175800",
+      "clean": true,
+      "all_flags": true,
+      "contrast_report_sha256": "a856f320dd1eea76b039ed4f17c865927f314014b32bb2b3db7af293d9b68443",
+      "duel_report_sha256": "529a292510946d1e2f39c2dfa975f082bcf223cec738b1c044ee18b2c69a9127",
+      "contrast_trials_sha256": "e498150bf8701ef36fc24b6dcdbac1b71fd83f802eac99ec92a44c479cdba9a5",
+      "native_library_sha256": "bd150ce9d9b965a81d583595ae566390749417412a13374165ce7d69b3b2c5e5",
+      "diagnostic_flags": {
+        "positive_directional_alignment_above_null": true,
+        "validation_chose_sharpening": true,
+        "heldout_selectivity_lift_ge_0_5": true,
+        "beats_all_angle_controls": true,
+        "joint_crossover_improved": true,
+        "equal_norm_selectivity_improved": true
+      },
+      "beta": "8",
+      "selectivity_before": 0.17884588241577148,
+      "selectivity_after": 0.8962356266048219,
+      "selectivity_gain": 0.7173897441890504,
+      "joint_before": 0.1111111111111111,
+      "joint_after": 0.2222222222222222,
+      "capital_margin": 0.33260345624552834,
+      "largest_margin": 0.5636321703592936,
+      "capital_lift": 4.911255781849225,
+      "largest_lift": -0.5666959550645616,
+      "native_selectivity": 4.10208656721645,
+      "alignment_d": 0.26373234391212463,
+      "contrast_gain_ratio": 0.9437714048017042,
+      "gates": []
+    },
+    {
+      "seed": 1,
+      "status": "native_gate_failed",
+      "duel_path": "runs\\20261219-181455_city_duel_s1",
+      "gates": [
+        "source native validation failed",
+        "recipient native validation failed"
+      ]
+    },
+    {
+      "seed": 2,
+      "status": "native_gate_failed",
+      "duel_path": "runs\\20261219-181552_city_duel_s2",
+      "gates": [
+        "source native validation failed"
+      ]
+    },
+    {
+      "seed": 3,
+      "status": "native_gate_failed",
+      "duel_path": "runs\\20261219-181629_city_duel_s3",
+      "gates": [
+        "source native validation failed",
+        "recipient native validation failed"
+      ]
+    },
+    {
+      "seed": 4,
+      "status": "native_gate_failed",
+      "duel_path": "runs\\20261219-181707_city_duel_s4",
+      "gates": [
+        "source native validation failed"
+      ]
+    }
+  ],
+  "summary": {
+    "planned": 5,
+    "completed": 1,
+    "clean_completed": 1,
+    "new_clean": 0,
+    "new_all_flags": 0,
+    "new_mean_gain": null,
+    "new_median_gain": null,
+    "distinct_new_countries": 0,
+    "new_country_macro_gain": null,
+    "new_country_mean_gains": {},
+    "gate_flags": {
+      "fixed_five_seed_protocol": true,
+      "pilot_all_flags": true,
+      "at_least_three_new_clean": false,
+      "at_least_two_new_all_flags": false,
+      "new_median_gain_at_least_half_nat": false,
+      "new_country_macro_gain_positive": false,
+      "all_planned_attempts_recorded": true,
+      "real_not_synthetic": true
+    },
+    "can_attempt_compiler": false,
+    "note": "Exploratory replication using overlapping countries; gate authorizes a compiler experiment, not a confirmed discovery."
+  }
+}

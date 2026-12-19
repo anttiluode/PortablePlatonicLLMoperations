@@ -1,0 +1,707 @@
+{
+  "status": "native_gate_failed",
+  "synthetic": false,
+  "config": {
+    "donor": "Qwen/Qwen3-1.7B",
+    "recipient": "HuggingFaceTB/SmolLM2-1.7B",
+    "calib_file": "D:\\anttiluode\\NotARepo\\calib.txt",
+    "out": "runs",
+    "seed": 3,
+    "batch": 4,
+    "source_blocks": null,
+    "recipient_blocks": null,
+    "doses": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "rank": 256,
+    "ridge": 0.05,
+    "fit_anchors": 16384,
+    "held_anchors": 4096,
+    "max_lines": 20000,
+    "map_gate": 0.1,
+    "min_val": 5,
+    "joint_gate": 0.5,
+    "arm_gate": 0.65,
+    "device": "auto",
+    "dtype": "auto",
+    "centered": false,
+    "diagnostic": false,
+    "toy": false
+  },
+  "splits": {
+    "fit": [
+      [
+        "Australia",
+        "Canberra",
+        "Sydney"
+      ],
+      [
+        "Turkey",
+        "Ankara",
+        "Istanbul"
+      ],
+      [
+        "Morocco",
+        "Rabat",
+        "Casablanca"
+      ],
+      [
+        "Ecuador",
+        "Quito",
+        "Guayaquil"
+      ],
+      [
+        "United States",
+        "Washington, D.C.",
+        "New York City"
+      ],
+      [
+        "Pakistan",
+        "Islamabad",
+        "Karachi"
+      ],
+      [
+        "China",
+        "Beijing",
+        "Shanghai"
+      ],
+      [
+        "Tanzania",
+        "Dodoma",
+        "Dar es Salaam"
+      ]
+    ],
+    "val": [
+      [
+        "Brazil",
+        "Brasilia",
+        "Sao Paulo"
+      ],
+      [
+        "Myanmar",
+        "Naypyidaw",
+        "Yangon"
+      ],
+      [
+        "Gambia",
+        "Banjul",
+        "Serrekunda"
+      ],
+      [
+        "San Marino",
+        "San Marino",
+        "Serravalle"
+      ],
+      [
+        "Ivory Coast",
+        "Yamoussoukro",
+        "Abidjan"
+      ],
+      [
+        "Belize",
+        "Belmopan",
+        "Belize City"
+      ],
+      [
+        "Switzerland",
+        "Bern",
+        "Zurich"
+      ]
+    ],
+    "test": [
+      [
+        "United Arab Emirates",
+        "Abu Dhabi",
+        "Dubai"
+      ],
+      [
+        "Burundi",
+        "Gitega",
+        "Bujumbura"
+      ],
+      [
+        "Kazakhstan",
+        "Astana",
+        "Almaty"
+      ],
+      [
+        "Cameroon",
+        "Yaounde",
+        "Douala"
+      ],
+      [
+        "New Zealand",
+        "Wellington",
+        "Auckland"
+      ],
+      [
+        "Canada",
+        "Ottawa",
+        "Toronto"
+      ],
+      [
+        "Vietnam",
+        "Hanoi",
+        "Ho Chi Minh City"
+      ],
+      [
+        "Liechtenstein",
+        "Vaduz",
+        "Schaan"
+      ],
+      [
+        "Nigeria",
+        "Abuja",
+        "Lagos"
+      ]
+    ]
+  },
+  "calibration": {
+    "available_fit_lines": 15000,
+    "available_held_lines": 5000,
+    "available_fit_anchors": 374316,
+    "available_held_anchors": 125016,
+    "fit_lines": 667,
+    "held_lines": 172,
+    "grid_lines": 0,
+    "anchors": 16384,
+    "held_anchors": 4096,
+    "grid_anchors": 0,
+    "clean_lines": 51927,
+    "fit_sha256": "2c0e22dba5e4663723cc2fcda839ece40bbe17e05167fc4aaac6216c76502ff9",
+    "held_sha256": "8e73e566d4d2d3f7a7f4391bf4a90bbe0581b5d67f9768cdd2d53118b92e013b"
+  },
+  "gates": [
+    "source native validation failed",
+    "recipient native validation failed"
+  ],
+  "phase": "stopped_before_transfer",
+  "source": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": null,
+    "validation": {
+      "gate": false,
+      "eligible_val": 7,
+      "val_countries": [
+        "Brazil",
+        "Myanmar",
+        "Gambia",
+        "San Marino",
+        "Ivory Coast",
+        "Belize",
+        "Switzerland"
+      ],
+      "bare": {
+        "n": 7,
+        "capital": 0.42857142857142855,
+        "largest": 0.5714285714285714,
+        "both": 0.0,
+        "capital_margin": 1.23825284412929,
+        "largest_margin": -1.23825284412929,
+        "selectivity": 0.0
+      },
+      "icl": {
+        "n": 7,
+        "capital": 0.8571428571428571,
+        "largest": 0.7142857142857143,
+        "both": 0.5714285714285714,
+        "capital_margin": 8.221392812473434,
+        "largest_margin": -2.8716823096786226,
+        "selectivity": 5.349710502794811
+      },
+      "selected": {
+        "block": 17,
+        "dose": 1.0,
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.7142857142857143,
+        "both": 0.42857142857142855,
+        "capital_margin": 6.993140467575619,
+        "largest_margin": -2.007750019431114,
+        "selectivity": 4.985390448144504
+      },
+      "grid": [
+        {
+          "block": 12,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 0.8510335683822632,
+          "largest_margin": -0.7258053081376212,
+          "selectivity": 0.12522826024464198
+        },
+        {
+          "block": 12,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.5714285714285714,
+          "both": 0.14285714285714285,
+          "capital_margin": 2.726478016802243,
+          "largest_margin": -1.0377423635550909,
+          "selectivity": 1.688735653247152
+        },
+        {
+          "block": 12,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.7142857142857143,
+          "both": 0.14285714285714285,
+          "capital_margin": 2.5015831355537688,
+          "largest_margin": -0.9505829832383564,
+          "selectivity": 1.5510001523154122
+        },
+        {
+          "block": 14,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.42857142857142855,
+          "both": 0.0,
+          "capital_margin": 1.3956309344087328,
+          "largest_margin": -1.2061318925448827,
+          "selectivity": 0.1894990418638502
+        },
+        {
+          "block": 14,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 2.585994651275022,
+          "largest_margin": -1.9807822448866708,
+          "selectivity": 0.6052124063883509
+        },
+        {
+          "block": 14,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.7142857142857143,
+          "both": 0.14285714285714285,
+          "capital_margin": 1.5364674159458704,
+          "largest_margin": -0.9161211763109479,
+          "selectivity": 0.6203462396349225
+        },
+        {
+          "block": 16,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 1.9496345253927367,
+          "largest_margin": -1.5596519538334437,
+          "selectivity": 0.38998257155929295
+        },
+        {
+          "block": 16,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 4.906910937412509,
+          "largest_margin": -1.8968563163653016,
+          "selectivity": 3.0100546210472072
+        },
+        {
+          "block": 16,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.7142857142857143,
+          "both": 0.14285714285714285,
+          "capital_margin": 3.97140485899789,
+          "largest_margin": 0.37856156485421316,
+          "selectivity": 4.349966423852103
+        },
+        {
+          "block": 17,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.5714285714285714,
+          "both": 0.14285714285714285,
+          "capital_margin": 4.077006916116391,
+          "largest_margin": -2.957266879933221,
+          "selectivity": 1.11974003618317
+        },
+        {
+          "block": 17,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.7142857142857143,
+          "largest": 0.7142857142857143,
+          "both": 0.42857142857142855,
+          "capital_margin": 6.993140467575619,
+          "largest_margin": -2.007750019431114,
+          "selectivity": 4.985390448144504
+        },
+        {
+          "block": 17,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.7142857142857143,
+          "both": 0.14285714285714285,
+          "capital_margin": 5.302014563764844,
+          "largest_margin": 0.9616105167993477,
+          "selectivity": 6.263625080564192
+        },
+        {
+          "block": 18,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.5714285714285714,
+          "both": 0.14285714285714285,
+          "capital_margin": 4.106312228100641,
+          "largest_margin": -2.573038492883955,
+          "selectivity": 1.5332737352166856
+        },
+        {
+          "block": 18,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 6.887052306107113,
+          "largest_margin": -0.6208128899868045,
+          "selectivity": 6.266239416120308
+        },
+        {
+          "block": 18,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 5.781493706362588,
+          "largest_margin": 1.576517557459218,
+          "selectivity": 7.3580112638218065
+        },
+        {
+          "block": 19,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.5714285714285714,
+          "both": 0.14285714285714285,
+          "capital_margin": 2.737282663051571,
+          "largest_margin": -1.7360106706619263,
+          "selectivity": 1.001271992389645
+        },
+        {
+          "block": 19,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 6.531189343758991,
+          "largest_margin": -0.4585974259035928,
+          "selectivity": 6.072591917855399
+        },
+        {
+          "block": 19,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 6.139579487698419,
+          "largest_margin": 0.8607236359800611,
+          "selectivity": 7.00030312367848
+        },
+        {
+          "block": 20,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 2.563755179090159,
+          "largest_margin": -1.4100688600114413,
+          "selectivity": 1.1536863190787179
+        },
+        {
+          "block": 20,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 5.6748619973659515,
+          "largest_margin": -0.09804749488830566,
+          "selectivity": 5.576814502477646
+        },
+        {
+          "block": 20,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.7142857142857143,
+          "both": 0.2857142857142857,
+          "capital_margin": 6.534586838313511,
+          "largest_margin": -0.3039922033037458,
+          "selectivity": 6.230594635009766
+        }
+      ]
+    }
+  },
+  "recipient": {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "revision": null,
+    "validation": {
+      "gate": false,
+      "eligible_val": 7,
+      "val_countries": [
+        "Brazil",
+        "Myanmar",
+        "Gambia",
+        "San Marino",
+        "Ivory Coast",
+        "Belize",
+        "Switzerland"
+      ],
+      "bare": {
+        "n": 7,
+        "capital": 0.5714285714285714,
+        "largest": 0.42857142857142855,
+        "both": 0.0,
+        "capital_margin": 2.1909360885620117,
+        "largest_margin": -2.1909360885620117,
+        "selectivity": 0.0
+      },
+      "icl": {
+        "n": 7,
+        "capital": 1.0,
+        "largest": 0.5714285714285714,
+        "both": 0.5714285714285714,
+        "capital_margin": 5.064429684675166,
+        "largest_margin": -1.4590730954493796,
+        "selectivity": 3.605356589225786
+      },
+      "selected": {
+        "block": 15,
+        "dose": 1.5,
+        "n": 7,
+        "capital": 0.8571428571428571,
+        "largest": 0.7142857142857143,
+        "both": 0.5714285714285714,
+        "capital_margin": 5.982996402441391,
+        "largest_margin": 1.1628413924149104,
+        "selectivity": 7.145837794856301
+      },
+      "grid": [
+        {
+          "block": 10,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 2.288846288408552,
+          "largest_margin": -2.2944380215236118,
+          "selectivity": -0.005591733115059989
+        },
+        {
+          "block": 10,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 2.2992992401123047,
+          "largest_margin": -2.2147299221583774,
+          "selectivity": 0.08456931795392718
+        },
+        {
+          "block": 10,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.2857142857142857,
+          "largest": 0.7142857142857143,
+          "both": 0.0,
+          "capital_margin": 2.191618340356009,
+          "largest_margin": -2.3286215918404713,
+          "selectivity": -0.13700325148446219
+        },
+        {
+          "block": 12,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 2.4183212688991,
+          "largest_margin": -2.2187394414629256,
+          "selectivity": 0.19958182743617467
+        },
+        {
+          "block": 12,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.7142857142857143,
+          "both": 0.14285714285714285,
+          "capital_margin": 2.778838191713606,
+          "largest_margin": -2.3153692313602994,
+          "selectivity": 0.46346896035330637
+        },
+        {
+          "block": 12,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 2.5035017899104526,
+          "largest_margin": -2.307261977876936,
+          "selectivity": 0.196239812033517
+        },
+        {
+          "block": 13,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 2.5023791108812605,
+          "largest_margin": -2.4236882414136613,
+          "selectivity": 0.07869086946759905
+        },
+        {
+          "block": 13,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.42857142857142855,
+          "both": 0.0,
+          "capital_margin": 2.462402514048985,
+          "largest_margin": -2.307372876576015,
+          "selectivity": 0.15502963747297013
+        },
+        {
+          "block": 13,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.7142857142857143,
+          "largest": 0.2857142857142857,
+          "both": 0.0,
+          "capital_margin": 3.538138121366501,
+          "largest_margin": -2.8058008466448103,
+          "selectivity": 0.7323372747216906
+        },
+        {
+          "block": 15,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.42857142857142855,
+          "largest": 0.5714285714285714,
+          "both": 0.0,
+          "capital_margin": 2.6024237871170044,
+          "largest_margin": -2.252932207924979,
+          "selectivity": 0.34949157919202534
+        },
+        {
+          "block": 15,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.8571428571428571,
+          "largest": 0.42857142857142855,
+          "both": 0.2857142857142857,
+          "capital_margin": 4.846926478669047,
+          "largest_margin": -2.6859861253095523,
+          "selectivity": 2.160940353359495
+        },
+        {
+          "block": 15,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.8571428571428571,
+          "largest": 0.7142857142857143,
+          "both": 0.5714285714285714,
+          "capital_margin": 5.982996402441391,
+          "largest_margin": 1.1628413924149104,
+          "selectivity": 7.145837794856301
+        },
+        {
+          "block": 16,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.5714285714285714,
+          "largest": 0.5714285714285714,
+          "both": 0.14285714285714285,
+          "capital_margin": 2.994984405381339,
+          "largest_margin": -2.4096286467143466,
+          "selectivity": 0.5853557586669922
+        },
+        {
+          "block": 16,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.8571428571428571,
+          "largest": 0.5714285714285714,
+          "both": 0.42857142857142855,
+          "capital_margin": 4.731150771890368,
+          "largest_margin": -0.04645849125725882,
+          "selectivity": 4.684692280633109
+        },
+        {
+          "block": 16,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.8571428571428571,
+          "largest": 0.5714285714285714,
+          "both": 0.42857142857142855,
+          "capital_margin": 2.00319082396371,
+          "largest_margin": 0.708883387701852,
+          "selectivity": 2.7120742116655623
+        },
+        {
+          "block": 17,
+          "dose": 0.5,
+          "n": 7,
+          "capital": 0.7142857142857143,
+          "largest": 0.7142857142857143,
+          "both": 0.42857142857142855,
+          "capital_margin": 3.101796167237418,
+          "largest_margin": -1.9947874886648995,
+          "selectivity": 1.1070086785725184
+        },
+        {
+          "block": 17,
+          "dose": 1.0,
+          "n": 7,
+          "capital": 0.7142857142857143,
+          "largest": 0.7142857142857143,
+          "both": 0.42857142857142855,
+          "capital_margin": 3.474709723676954,
+          "largest_margin": 1.0673814756529671,
+          "selectivity": 4.542091199329922
+        },
+        {
+          "block": 17,
+          "dose": 1.5,
+          "n": 7,
+          "capital": 0.8571428571428571,
+          "largest": 0.42857142857142855,
+          "both": 0.2857142857142857,
+          "capital_margin": 3.058241810117449,
+          "largest_margin": 3.005651165332113,
+          "selectivity": 6.063892975449562
+        }
+      ]
+    }
+  },
+  "interpretation": "no_reading"
+}
