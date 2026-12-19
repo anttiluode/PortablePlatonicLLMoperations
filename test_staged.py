@@ -8,6 +8,10 @@ from unittest.mock import patch
 from contrast_duel import file_hash
 from contextlib import redirect_stdout
 from frozen_state_eval import STATES,load_frozen,evaluate as frozen_evaluate
+from pulse_bridge_study import raw_procrustes,map_quality,pulse_pass,per_map
+from bridge import delta
+from duel_toy import DuelToy
+from duel_data import ROWS,split
 from gated_math import silu
 from io import StringIO
 
@@ -109,6 +113,25 @@ class StagedTests(unittest.TestCase):
         self.assertEqual(r["capital_first_token_top1"],1.)
         self.assertEqual(r["largest_first_token_top1"],0.)
         self.assertEqual(len(t),1)
+    def test_raw_procrustes_preserves_geometry_and_heldout_mapping(self):
+        rng=np.random.default_rng(59);q=np.linalg.qr(rng.normal(size=(8,8)))[0]
+        x=rng.normal(size=(128,8))*np.arange(1,9);y=1.7*x@q+np.arange(8)
+        m=raw_procrustes(x,y)
+        np.testing.assert_allclose(delta(m,x[:5]-x[5:10]),1.7*(x[:5]-x[5:10])@q,rtol=1e-4,atol=1e-4)
+        self.assertGreater(map_quality(m,x[::2],y[::2],y)["raw_r2"],.9999)
+        self.assertTrue(pulse_pass({"selected":{"n":7,"both":4/7,"capital":5/7,"largest":6/7}},{"min_val":5,"joint_gate":.5,"arm_gate":.65}))
+        self.assertFalse(pulse_pass({"selected":{"n":7,"both":3/7,"capital":5/7,"largest":6/7}},{"min_val":5,"joint_gate":.5,"arm_gate":.65}))
+    def test_pulse_bridge_per_map_constructed_controls(self):
+        a=DuelToy("A",1,ROWS);b=DuelToy("B",1,ROWS);rng=np.random.default_rng(3);z=rng.normal(size=(100,a.h)).astype(np.float32)
+        x=z@a.rot;y=z@b.rot;m=raw_procrustes(x,y)
+        v=np.zeros(a.h,np.float32);v[0]=1;v[1]=1;w=v.copy();w[0]=-1
+        A={"capital":v@a.rot,"largest":w@a.rot};B={"capital":v@b.rot,"largest":w@b.rot}
+        splits=split(1);r={"config":{"seed":1},"source":{"model":a.name},"splits":splits,"recipient":{"validation":{"val_countries":[v[0] for v in splits["val"]]}},"synthetic":True}
+        with tempfile.TemporaryDirectory() as d,redirect_stdout(StringIO()):
+            info,trials=per_map(b,r,m,"raw_scaled_procrustes",A,B,np.empty((0,a.h)),[],x,y,y,4,4,Path(d))
+        self.assertGreater(info["test"]["selected"]["both"],.9)
+        self.assertEqual(len(trials["test"]["selected"]),9)
+        self.assertIn("foreign_compensated",info["cued_socket"]["test"])
     def test_gate_fit(self):
         rng=np.random.default_rng(42)
         y=np.concatenate([np.tile([1.,1.],(16,1)),np.tile([1.,-1.],(16,1)),np.zeros((128,2))])

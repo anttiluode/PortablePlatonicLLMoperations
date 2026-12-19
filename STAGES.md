@@ -111,6 +111,32 @@ python3.13 frozen_state_eval.py "runs\20261219-172249_city_duel_s0\contrast_angu
 
 This test is native-only and uses a different operand family, so neither its success nor failure decides cross-model operation transport. Keep the saved native patch local. After recording this fixed evaluation, revisit the earlier cross-model diagnostic candidates (seeds 1 and 4) without silently reclassifying the failed original replication as a pass.
 
+### Frozen state test: native operation generalizes, dispatch does not
+
+`runs/20261219-190835_frozen_states` evaluated all 33 new US state operands with the previously saved country patch, no refitting or weight selection. No tokenization exclusions. Keep both operand forms; they were specified in advance.
+
+| Condition | Natural-language paired | Cued bare paired | Direct paired | Frozen patch paired | Direct selectivity | Frozen patch selectivity |
+|---|---:|---:|---:|---:|---:|---:|
+| Plain state name | 16/33 | 2/33 | 24/33 | 19/33 | +7.297 | +6.492 |
+| `US state of …` | 7/33 | 2/33 | 29/33 | 27/33 | +9.298 | +6.295 |
+
+Typed operands: desired first token ranks top-1 for 31/33 capitals and 27/33 largest cities, versus 19/33 and 20/33 with direct injection; both first tokens correct for 26/33. Mean log-probability of the full correct typed capital name is −0.198 nats compiled versus −1.332 direct (largest −0.820 vs −1.466). Plain operands are substantially less useful in absolute terms: compiled capital mean log-probability −8.453 nats, worse than cued bare −7.377, despite positive pair selectivity. Typed and plain conditions must not be pooled or selected retrospectively. First-token top-1 does not establish exact free generation of multi-token names.
+
+Actual residual write cosines 0.99959 plain and 0.99978 typed. Mean positive norm ratios 1.073 and 0.748. Norm underfill on typed inputs coexists with useful behavior. **Dispatch remains unresolved:** known wrong-cue maximum relative write 0.416 plain and 0.166 typed; novel wrong-cue maximum 0.685 plain and 0.428 typed. These are off-target residual-write magnitudes, not wrong-cue answer accuracies. Fresh prose KL 0.000975 nats/token (1,743 tokens), perplexity 35.1197 → 35.1211. This is evidence for out-of-family reuse of a native geographic relation control, not a fully general, silent or cue-robust adapter, and not proof of a shared cross-model computation.
+
+### Next: pulse-gated bridge comparison (separate exploratory track)
+
+```bat
+python3.13 pulse_bridge_study.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+This does NOT alter or overwrite the original five-seed replication manifest. Seed 0 remains the observed pilot by default; seeds 2 and 3 record their original failed native pulse gates; seeds 1 and 4 had both extracted native pulses competent despite ICL gate failures. Reconstruct the original validation-selected blocks and doses (no new socket search), verify native validation replay and hash-identical neutral prose, and capture the fit/held-out anchors only once per eligible seed. The two maps are:
+
+- Original rank-256 standardized reduced-rank ridge, fit without geography.
+- Full-width **scaled raw orthogonal Procrustes** (when hidden widths match), fit on centered neutral residuals. A single global scalar times an orthogonal matrix preserves raw angles and relative norms; per-coordinate standardization would not. Compare held-out R² on a common raw and target-standardized basis.
+
+Record raw geometry and norm-matched geometry separately. The raw Procrustes angle must be preserved by construction, which is not evidence that the mapped contrast aligns with the native one. Score neutral noun controls and the signed-permutation contrast-alignment null. Compare raw pulses and native-reference-norm-matched pulses, select angular beta on validation only by the original joint criterion, then measure unsharpened, selected, matched-angle random, wrong-operation, shuffled and identical-common controls on the original test countries. In a separate direct-injection test apply the recipient-only fit-context offset to the frozen selected foreign pulse on the `blick`/`vurn` prompts and report whether it is competent at that cued socket; no gate or weights are installed. Record each attempt and failure in a separate `*_pulse_bridge_study` output. Foreign compilation remains locked by the original gate; this is a follow-up diagnosis of that protocol, not an independent replication or license to bypass it.
+
 ### Replication receipts, 19 Dec 2026
 
 | Seed | Qwen ICL | Qwen pulse joint | SmolLM ICL | SmolLM pulse joint | Original protocol |

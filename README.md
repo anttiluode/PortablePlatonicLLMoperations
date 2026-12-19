@@ -73,6 +73,21 @@ python3.13 frozen_state_eval.py "runs\20261219-172249_city_duel_s0\contrast_angu
 New operands: 33 US states with differing capital and largest 2020 Census place.
 This is a fixed cross-domain test and unseen-cue check, not foreign compilation.
 
+**Frozen result:** all 33 states evaluated, without refitting. With typed `US state of …`
+operands the two-neuron patch gave 27/33 paired crossovers, 31/33 capital and 27/33
+largest-city first-token top-1. Plain operands: 19/33 paired. New-cue write leakage
+remains substantial (max 68.5% plain / 42.8% typed); do not claim a reliable dispatcher.
+
+Next, separately diagnose the pulse-competent cross-model seeds 1 and 4:
+
+```bat
+python3.13 pulse_bridge_study.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+Compare ridge and raw scaled orthogonal Procrustes on identical neutral prose and
+matched norms, with validation-only contrast correction and a cued-socket direct
+control. The original replication and foreign weight gate remain unchanged.
+
 ## New: contrast survival diagnostic (no recalibration)
 
 ```bat
