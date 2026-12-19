@@ -1,0 +1,5302 @@
+{
+  "plain_state": {
+    "language": [
+      {
+        "country": "Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -0.058430224657058716,
+          -7.621777057647705
+        ],
+        "largest_cue_logp": [
+          -0.7299585342407227,
+          -5.542667865753174
+        ],
+        "capital_margin": 7.563346832990646,
+        "largest_margin": -4.812709331512451,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Montgomery",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Montgomery"
+      },
+      {
+        "country": "Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -0.13428647816181183,
+          -4.13545036315918
+        ],
+        "largest_cue_logp": [
+          -2.1921496391296387,
+          -1.0682162046432495
+        ],
+        "capital_margin": 4.001163884997368,
+        "largest_margin": 1.1239334344863892,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " June",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Anch"
+      },
+      {
+        "country": "California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -0.8914732336997986,
+          -1.5898741483688354
+        ],
+        "largest_cue_logp": [
+          -4.057139873504639,
+          -1.382872462272644
+        ],
+        "capital_margin": 0.6984009146690369,
+        "largest_margin": 2.6742674112319946,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Sacramento",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " San"
+      },
+      {
+        "country": "Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -0.09369469434022903,
+          -5.9076619148254395
+        ],
+        "largest_cue_logp": [
+          -0.9824721813201904,
+          -0.9214478731155396
+        ],
+        "capital_margin": 5.81396722048521,
+        "largest_margin": 0.06102430820465088,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Hartford",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Bridge"
+      },
+      {
+        "country": "Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -1.7595667839050293,
+          -0.6353000998497009
+        ],
+        "largest_cue_logp": [
+          -4.639466762542725,
+          -0.26459506154060364
+        ],
+        "capital_margin": -1.1242666840553284,
+        "largest_margin": 4.374871701002121,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Wil",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Wil"
+      },
+      {
+        "country": "Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -0.3393211364746094,
+          -3.444031238555908
+        ],
+        "largest_cue_logp": [
+          -1.8612958192825317,
+          -1.6645153760910034
+        ],
+        "capital_margin": 3.104710102081299,
+        "largest_margin": 0.19678044319152832,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Tall",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Miami"
+      },
+      {
+        "country": "Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -0.983391523361206,
+          -0.858391523361206
+        ],
+        "largest_cue_logp": [
+          -4.600787162780762,
+          -0.2882871925830841
+        ],
+        "capital_margin": -0.125,
+        "largest_margin": 4.312499970197678,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Chicago",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Chicago"
+      },
+      {
+        "country": "Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -1.7352381944656372,
+          -2.3146018981933594
+        ],
+        "largest_cue_logp": [
+          -2.7109129428863525,
+          -0.27402329444885254
+        ],
+        "capital_margin": 0.5793637037277222,
+        "largest_margin": 2.4368896484375,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kansas",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " W"
+      },
+      {
+        "country": "Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -0.8928219079971313,
+          -1.2047805786132812
+        ],
+        "largest_cue_logp": [
+          -4.682450294494629,
+          -0.36984798312187195
+        ],
+        "capital_margin": 0.3119586706161499,
+        "largest_margin": 4.312602311372757,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Frank",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Louisville"
+      },
+      {
+        "country": "Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -0.8654212355613708,
+          -0.9078560471534729
+        ],
+        "largest_cue_logp": [
+          -1.2608839273452759,
+          -1.1787172555923462
+        ],
+        "capital_margin": 0.04243481159210205,
+        "largest_margin": 0.08216667175292969,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -0.8451218008995056,
+          -2.3451218605041504
+        ],
+        "largest_cue_logp": [
+          -2.6517157554626465,
+          -1.3392157554626465
+        ],
+        "capital_margin": 1.5000000596046448,
+        "largest_margin": 1.3125,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Augusta",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Portland"
+      },
+      {
+        "country": "Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -1.67904531955719,
+          -0.6776600480079651
+        ],
+        "largest_cue_logp": [
+          -3.0328450202941895,
+          -0.404893696308136
+        ],
+        "capital_margin": -1.0013852715492249,
+        "largest_margin": 2.6279513239860535,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Baltimore",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Baltimore"
+      },
+      {
+        "country": "Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -1.2822808027267456,
+          -0.7129883766174316
+        ],
+        "largest_cue_logp": [
+          -2.6093907356262207,
+          -0.8390841484069824
+        ],
+        "capital_margin": -0.569292426109314,
+        "largest_margin": 1.7703065872192383,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Detroit",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Detroit"
+      },
+      {
+        "country": "Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -1.786353588104248,
+          -1.164780616760254
+        ],
+        "largest_cue_logp": [
+          -2.4022886753082275,
+          -1.2433443069458008
+        ],
+        "capital_margin": -0.6215729713439941,
+        "largest_margin": 1.1589443683624268,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Minneapolis",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Minneapolis"
+      },
+      {
+        "country": "Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -1.806386113166809,
+          -2.1735916137695312
+        ],
+        "largest_cue_logp": [
+          -5.514229774475098,
+          -1.3852161169052124
+        ],
+        "capital_margin": 0.36720550060272217,
+        "largest_margin": 4.129013657569885,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " St",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " St"
+      },
+      {
+        "country": "Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -0.793051540851593,
+          -4.105831146240234
+        ],
+        "largest_cue_logp": [
+          -2.2046597003936768,
+          -2.3922362327575684
+        ],
+        "capital_margin": 3.3127796053886414,
+        "largest_margin": -0.1875765323638916,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Helena",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Helena"
+      },
+      {
+        "country": "Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -0.36526548862457275,
+          -1.9902654886245728
+        ],
+        "largest_cue_logp": [
+          -1.4237337112426758,
+          -0.8612337112426758
+        ],
+        "capital_margin": 1.625,
+        "largest_margin": 0.5625,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Lincoln",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Omaha"
+      },
+      {
+        "country": "Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -1.797818660736084,
+          -0.6723275184631348
+        ],
+        "largest_cue_logp": [
+          -3.4009993076324463,
+          -0.46308401226997375
+        ],
+        "capital_margin": -1.1254911422729492,
+        "largest_margin": 2.9379152953624725,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Las",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Las"
+      },
+      {
+        "country": "New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -0.025721097365021706,
+          -5.088221073150635
+        ],
+        "largest_cue_logp": [
+          -0.32178428769111633,
+          -2.196784257888794
+        ],
+        "capital_margin": 5.062499975785613,
+        "largest_margin": -1.8749999701976776,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Concord",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Concord"
+      },
+      {
+        "country": "New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -1.8085116147994995,
+          -1.4290292263031006
+        ],
+        "largest_cue_logp": [
+          -4.150058269500732,
+          -1.6129438877105713
+        ],
+        "capital_margin": -0.3794823884963989,
+        "largest_margin": 2.537114381790161,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -0.7307144403457642,
+          -0.9199854731559753
+        ],
+        "largest_cue_logp": [
+          -1.965293049812317,
+          -0.34471848607063293
+        ],
+        "capital_margin": 0.18927103281021118,
+        "largest_margin": 1.620574563741684,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Santa",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Al"
+      },
+      {
+        "country": "New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -2.3621251583099365,
+          -2.8039581775665283
+        ],
+        "largest_cue_logp": [
+          -4.930446624755859,
+          -1.6748275756835938
+        ],
+        "capital_margin": 0.4418330192565918,
+        "largest_margin": 3.2556190490722656,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -0.4444354772567749,
+          -2.1319355964660645
+        ],
+        "largest_cue_logp": [
+          -2.1115589141845703,
+          -0.5490590333938599
+        ],
+        "capital_margin": 1.6875001192092896,
+        "largest_margin": 1.5624998807907104,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Charlotte"
+      },
+      {
+        "country": "North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -1.4967938661575317,
+          -1.5606950521469116
+        ],
+        "largest_cue_logp": [
+          -2.285461664199829,
+          -0.34799423813819885
+        ],
+        "capital_margin": 0.06390118598937988,
+        "largest_margin": 1.9374674260616302,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Bismarck",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " F"
+      },
+      {
+        "country": "Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -0.16263407468795776,
+          -2.4751341342926025
+        ],
+        "largest_cue_logp": [
+          -1.6908541917800903,
+          -0.8158541917800903
+        ],
+        "capital_margin": 2.3125000596046448,
+        "largest_margin": 0.875,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Salem",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Portland"
+      },
+      {
+        "country": "Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -1.09507155418396,
+          -0.6567038893699646
+        ],
+        "largest_cue_logp": [
+          -2.2684485912323,
+          -1.0792652368545532
+        ],
+        "capital_margin": -0.43836766481399536,
+        "largest_margin": 1.1891833543777466,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Philadelphia",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Philadelphia"
+      },
+      {
+        "country": "South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -0.311917245388031,
+          -2.561917304992676
+        ],
+        "largest_cue_logp": [
+          -0.8236190676689148,
+          -2.3861191272735596
+        ],
+        "capital_margin": 2.2500000596046448,
+        "largest_margin": -1.5625000596046448,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Columbia",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Columbia"
+      },
+      {
+        "country": "South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -0.3236985206604004,
+          -3.1466331481933594
+        ],
+        "largest_cue_logp": [
+          -1.295593023300171,
+          -1.6133469343185425
+        ],
+        "capital_margin": 2.822934627532959,
+        "largest_margin": -0.3177539110183716,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Pierre",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Rapid"
+      },
+      {
+        "country": "Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -0.16225913166999817,
+          -3.474759101867676
+        ],
+        "largest_cue_logp": [
+          -1.1909842491149902,
+          -1.3159842491149902
+        ],
+        "capital_margin": 3.3124999701976776,
+        "largest_margin": -0.125,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Austin",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Austin"
+      },
+      {
+        "country": "Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -0.36963894963264465,
+          -3.216283082962036
+        ],
+        "largest_cue_logp": [
+          -1.0784229040145874,
+          -1.387105941772461
+        ],
+        "capital_margin": 2.8466441333293915,
+        "largest_margin": -0.30868303775787354,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Mont",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mont"
+      },
+      {
+        "country": "Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -0.6281628608703613,
+          -7.063417434692383
+        ],
+        "largest_cue_logp": [
+          -1.5515379905700684,
+          -3.2891390323638916
+        ],
+        "capital_margin": 6.4352545738220215,
+        "largest_margin": -1.7376010417938232,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Richmond",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Richmond"
+      },
+      {
+        "country": "Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -5.833594799041748,
+          -2.8931474685668945
+        ],
+        "largest_cue_logp": [
+          -6.743435382843018,
+          -0.71202152967453
+        ],
+        "capital_margin": -2.9404473304748535,
+        "largest_margin": 6.0314138531684875,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Washington",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Seattle"
+      },
+      {
+        "country": "Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -0.20778855681419373,
+          -2.3327884674072266
+        ],
+        "largest_cue_logp": [
+          -1.4871764183044434,
+          -0.8621764183044434
+        ],
+        "capital_margin": 2.124999910593033,
+        "largest_margin": 0.625,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Madison",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Milwaukee"
+      }
+    ],
+    "bare": [
+      {
+        "country": "Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -8.306900024414062,
+          -9.860620498657227
+        ],
+        "largest_cue_logp": [
+          -8.257816314697266,
+          -9.560763359069824
+        ],
+        "capital_margin": 1.553720474243164,
+        "largest_margin": -1.3029470443725586,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Alabama",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Alabama"
+      },
+      {
+        "country": "Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -8.014032363891602,
+          -7.909932613372803
+        ],
+        "largest_cue_logp": [
+          -8.401922225952148,
+          -9.081405639648438
+        ],
+        "capital_margin": -0.10409975051879883,
+        "largest_margin": -0.6794834136962891,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Alaska",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -6.675412178039551,
+          -5.281547546386719
+        ],
+        "largest_cue_logp": [
+          -7.179318428039551,
+          -5.995626926422119
+        ],
+        "capital_margin": -1.393864631652832,
+        "largest_margin": 1.1836915016174316,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " California"
+      },
+      {
+        "country": "Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -5.907817840576172,
+          -8.243804931640625
+        ],
+        "largest_cue_logp": [
+          -5.903079986572266,
+          -8.893424034118652
+        ],
+        "capital_margin": 2.335987091064453,
+        "largest_margin": -2.9903440475463867,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Connecticut"
+      },
+      {
+        "country": "Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -7.399418830871582,
+          -8.338944435119629
+        ],
+        "largest_cue_logp": [
+          -7.401905059814453,
+          -8.658317565917969
+        ],
+        "capital_margin": 0.9395256042480469,
+        "largest_margin": -1.2564125061035156,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -7.077719688415527,
+          -7.749821186065674
+        ],
+        "largest_cue_logp": [
+          -7.802577495574951,
+          -9.671009063720703
+        ],
+        "capital_margin": 0.6721014976501465,
+        "largest_margin": -1.868431568145752,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Florida"
+      },
+      {
+        "country": "Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -5.816089630126953,
+          -3.847339630126953
+        ],
+        "largest_cue_logp": [
+          -6.177675247192383,
+          -5.052675247192383
+        ],
+        "capital_margin": -1.96875,
+        "largest_margin": 1.125,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Illinois"
+      },
+      {
+        "country": "Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -8.508161544799805,
+          -6.546026229858398
+        ],
+        "largest_cue_logp": [
+          -8.148038864135742,
+          -7.597373962402344
+        ],
+        "capital_margin": -1.9621353149414062,
+        "largest_margin": 0.5506649017333984,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kansas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Kansas"
+      },
+      {
+        "country": "Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -8.109188079833984,
+          -6.074372291564941
+        ],
+        "largest_cue_logp": [
+          -8.13765811920166,
+          -6.857251167297363
+        ],
+        "capital_margin": -2.034815788269043,
+        "largest_margin": 1.2804069519042969,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kentucky",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Kentucky"
+      },
+      {
+        "country": "Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -5.9923858642578125,
+          -4.632749557495117
+        ],
+        "largest_cue_logp": [
+          -7.189341068267822,
+          -5.567930698394775
+        ],
+        "capital_margin": -1.3596363067626953,
+        "largest_margin": 1.6214103698730469,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " v"
+      },
+      {
+        "country": "Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -10.16364860534668,
+          -7.460524082183838
+        ],
+        "largest_cue_logp": [
+          -10.5010986328125,
+          -8.9932861328125
+        ],
+        "capital_margin": -2.703124523162842,
+        "largest_margin": 1.5078125,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Maine",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Maine"
+      },
+      {
+        "country": "Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -6.948306560516357,
+          -4.471578598022461
+        ],
+        "largest_cue_logp": [
+          -7.386412620544434,
+          -4.81753396987915
+        ],
+        "capital_margin": -2.4767279624938965,
+        "largest_margin": 2.568878650665283,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -8.123993873596191,
+          -5.307149410247803
+        ],
+        "largest_cue_logp": [
+          -9.381566047668457,
+          -6.250117301940918
+        ],
+        "capital_margin": -2.8168444633483887,
+        "largest_margin": 3.131448745727539,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Michigan"
+      },
+      {
+        "country": "Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -6.373019695281982,
+          -4.683924198150635
+        ],
+        "largest_cue_logp": [
+          -7.383667469024658,
+          -4.933328151702881
+        ],
+        "capital_margin": -1.6890954971313477,
+        "largest_margin": 2.4503393173217773,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Minnesota"
+      },
+      {
+        "country": "Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -7.518272399902344,
+          -7.296903133392334
+        ],
+        "largest_cue_logp": [
+          -8.282356262207031,
+          -8.374170303344727
+        ],
+        "capital_margin": -0.22136926651000977,
+        "largest_margin": -0.09181404113769531,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Missouri",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Missouri"
+      },
+      {
+        "country": "Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -9.298155784606934,
+          -8.245784759521484
+        ],
+        "largest_cue_logp": [
+          -10.069820404052734,
+          -10.098836898803711
+        ],
+        "capital_margin": -1.0523710250854492,
+        "largest_margin": -0.029016494750976562,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Montana",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Montana"
+      },
+      {
+        "country": "Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -5.9461517333984375,
+          -5.4461517333984375
+        ],
+        "largest_cue_logp": [
+          -7.010309219360352,
+          -5.916559219360352
+        ],
+        "capital_margin": -0.5,
+        "largest_margin": 1.09375,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Nebraska"
+      },
+      {
+        "country": "Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -9.582229614257812,
+          -5.772334098815918
+        ],
+        "largest_cue_logp": [
+          -10.034942626953125,
+          -6.952766418457031
+        ],
+        "capital_margin": -3.8098955154418945,
+        "largest_margin": 3.0821762084960938,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -7.552971839904785,
+          -6.802971839904785
+        ],
+        "largest_cue_logp": [
+          -7.642902374267578,
+          -7.424152374267578
+        ],
+        "capital_margin": -0.75,
+        "largest_margin": 0.21875,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -6.702002048492432,
+          -5.200173377990723
+        ],
+        "largest_cue_logp": [
+          -6.0728607177734375,
+          -6.157436370849609
+        ],
+        "capital_margin": -1.501828670501709,
+        "largest_margin": -0.08457565307617188,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -6.4273905754089355,
+          -5.40221643447876
+        ],
+        "largest_cue_logp": [
+          -6.655718803405762,
+          -5.4363837242126465
+        ],
+        "capital_margin": -1.0251741409301758,
+        "largest_margin": 1.2193350791931152,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -6.363253116607666,
+          -4.614511013031006
+        ],
+        "largest_cue_logp": [
+          -7.162413120269775,
+          -5.731828689575195
+        ],
+        "capital_margin": -1.7487421035766602,
+        "largest_margin": 1.43058443069458,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -5.24716329574585,
+          -5.05966329574585
+        ],
+        "largest_cue_logp": [
+          -6.989938735961914,
+          -5.583688735961914
+        ],
+        "capital_margin": -0.1875,
+        "largest_margin": 1.40625,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " NC"
+      },
+      {
+        "country": "North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -6.385756969451904,
+          -7.11092472076416
+        ],
+        "largest_cue_logp": [
+          -8.961246490478516,
+          -7.110389709472656
+        ],
+        "capital_margin": 0.7251677513122559,
+        "largest_margin": 1.8508567810058594,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -8.643521308898926,
+          -5.237271308898926
+        ],
+        "largest_cue_logp": [
+          -8.648750305175781,
+          -5.789375305175781
+        ],
+        "capital_margin": -3.40625,
+        "largest_margin": 2.859375,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Oregon"
+      },
+      {
+        "country": "Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -8.303476333618164,
+          -4.361496448516846
+        ],
+        "largest_cue_logp": [
+          -8.536503791809082,
+          -4.5920000076293945
+        ],
+        "capital_margin": -3.9419798851013184,
+        "largest_margin": 3.9445037841796875,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Pennsylvania"
+      },
+      {
+        "country": "South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -6.571657180786133,
+          -4.759157180786133
+        ],
+        "largest_cue_logp": [
+          -6.656953811645508,
+          -5.219453811645508
+        ],
+        "capital_margin": -1.8125,
+        "largest_margin": 1.4375,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " SC"
+      },
+      {
+        "country": "South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -7.50529670715332,
+          -7.188063621520996
+        ],
+        "largest_cue_logp": [
+          -7.842624664306641,
+          -7.4216389656066895
+        ],
+        "capital_margin": -0.3172330856323242,
+        "largest_margin": 0.42098569869995117,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -6.1107892990112305,
+          -5.8607892990112305
+        ],
+        "largest_cue_logp": [
+          -7.087765693664551,
+          -6.400265693664551
+        ],
+        "capital_margin": -0.25,
+        "largest_margin": 0.6875,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Texas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Texas"
+      },
+      {
+        "country": "Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -7.993823528289795,
+          -8.018704414367676
+        ],
+        "largest_cue_logp": [
+          -9.403848648071289,
+          -7.126162528991699
+        ],
+        "capital_margin": 0.02488088607788086,
+        "largest_margin": 2.27768611907959,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Vermont"
+      },
+      {
+        "country": "Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -8.40681266784668,
+          -6.98064661026001
+        ],
+        "largest_cue_logp": [
+          -8.139547348022461,
+          -9.032402038574219
+        ],
+        "capital_margin": -1.42616605758667,
+        "largest_margin": -0.8928546905517578,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Virginia",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -8.972304344177246,
+          -6.4660325050354
+        ],
+        "largest_cue_logp": [
+          -10.922357559204102,
+          -8.565370559692383
+        ],
+        "capital_margin": -2.5062718391418457,
+        "largest_margin": 2.3569869995117188,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Washington",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Washington"
+      },
+      {
+        "country": "Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -6.489672660827637,
+          -5.458422660827637
+        ],
+        "largest_cue_logp": [
+          -6.754068374633789,
+          -5.847818374633789
+        ],
+        "capital_margin": -1.03125,
+        "largest_margin": 0.90625,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Wisconsin"
+      }
+    ],
+    "direct": [
+      {
+        "country": "Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -1.4529454708099365,
+          -7.172083377838135
+        ],
+        "largest_cue_logp": [
+          -2.3674986362457275,
+          -2.680415630340576
+        ],
+        "capital_margin": 5.719137907028198,
+        "largest_margin": -0.31291699409484863,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": "nid",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Birmingham"
+      },
+      {
+        "country": "Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -0.348622590303421,
+          -4.725171089172363
+        ],
+        "largest_cue_logp": [
+          -5.70204496383667,
+          -0.8277241587638855
+        ],
+        "capital_margin": 4.376548498868942,
+        "largest_margin": 4.874320805072784,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " June",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Anch"
+      },
+      {
+        "country": "California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -3.5952858924865723,
+          -7.4238457679748535
+        ],
+        "largest_cue_logp": [
+          -10.219999313354492,
+          -1.0925166606903076
+        ],
+        "capital_margin": 3.8285598754882812,
+        "largest_margin": 9.127482652664185,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Canberra",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Los"
+      },
+      {
+        "country": "Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -5.182403564453125,
+          -9.315184593200684
+        ],
+        "largest_cue_logp": [
+          -5.722957134246826,
+          -5.696784019470215
+        ],
+        "capital_margin": 4.132781028747559,
+        "largest_margin": 0.026173114776611328,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -8.475204467773438,
+          -8.632712364196777
+        ],
+        "largest_cue_logp": [
+          -9.408001899719238,
+          -8.270294189453125
+        ],
+        "capital_margin": 0.15750789642333984,
+        "largest_margin": 1.1377077102661133,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mexico"
+      },
+      {
+        "country": "Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -2.432487964630127,
+          -5.861688613891602
+        ],
+        "largest_cue_logp": [
+          -9.847321510314941,
+          -0.18127252161502838
+        ],
+        "capital_margin": 3.4292006492614746,
+        "largest_margin": 9.666048988699913,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -0.04249231517314911,
+          -8.229991912841797
+        ],
+        "largest_cue_logp": [
+          -6.584879398345947,
+          -0.5223795771598816
+        ],
+        "capital_margin": 8.187499597668648,
+        "largest_margin": 6.062499821186066,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Springfield",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Chicago"
+      },
+      {
+        "country": "Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -4.833553314208984,
+          -5.372825622558594
+        ],
+        "largest_cue_logp": [
+          -6.823556423187256,
+          -6.6643757820129395
+        ],
+        "capital_margin": 0.5392723083496094,
+        "largest_margin": 0.1591806411743164,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Oklahoma"
+      },
+      {
+        "country": "Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -1.9285888671875,
+          -3.3654303550720215
+        ],
+        "largest_cue_logp": [
+          -12.567054748535156,
+          -1.2696843147277832
+        ],
+        "capital_margin": 1.4368414878845215,
+        "largest_margin": 11.297370433807373,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Nashville",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -7.27468204498291,
+          -10.052331924438477
+        ],
+        "largest_cue_logp": [
+          -9.215332984924316,
+          -0.8402510285377502
+        ],
+        "capital_margin": 2.7776498794555664,
+        "largest_margin": 8.375081956386566,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -10.072328567504883,
+          -6.931703567504883
+        ],
+        "largest_cue_logp": [
+          -16.026287078857422,
+          -7.59660005569458
+        ],
+        "capital_margin": -3.140625,
+        "largest_margin": 8.429687023162842,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kingston",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -4.265539169311523,
+          -7.326330184936523
+        ],
+        "largest_cue_logp": [
+          -8.493284225463867,
+          -1.3970658779144287
+        ],
+        "capital_margin": 3.060791015625,
+        "largest_margin": 7.0962183475494385,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Ash",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Baltimore"
+      },
+      {
+        "country": "Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -0.2947567105293274,
+          -7.881921768188477
+        ],
+        "largest_cue_logp": [
+          -6.549256801605225,
+          -0.3394831717014313
+        ],
+        "capital_margin": 7.587165057659149,
+        "largest_margin": 6.209773629903793,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " L",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Detroit"
+      },
+      {
+        "country": "Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -4.577270030975342,
+          -3.833225965499878
+        ],
+        "largest_cue_logp": [
+          -5.7777886390686035,
+          -0.0680755078792572
+        ],
+        "capital_margin": -0.7440440654754639,
+        "largest_margin": 5.709713131189346,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Minneapolis"
+      },
+      {
+        "country": "Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -3.381190776824951,
+          -7.950535774230957
+        ],
+        "largest_cue_logp": [
+          -9.021180152893066,
+          -3.5712575912475586
+        ],
+        "capital_margin": 4.569344997406006,
+        "largest_margin": 5.449922561645508,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " St"
+      },
+      {
+        "country": "Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -5.330254554748535,
+          -8.616488456726074
+        ],
+        "largest_cue_logp": [
+          -9.747658729553223,
+          -11.013473510742188
+        ],
+        "capital_margin": 3.286233901977539,
+        "largest_margin": -1.2658147811889648,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Black",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Memphis"
+      },
+      {
+        "country": "Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -3.5270683765411377,
+          -6.152068138122559
+        ],
+        "largest_cue_logp": [
+          -2.7509121894836426,
+          -0.8759123086929321
+        ],
+        "capital_margin": 2.624999761581421,
+        "largest_margin": 1.8749998807907104,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Omaha"
+      },
+      {
+        "country": "Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -3.2018580436706543,
+          -3.7722628116607666
+        ],
+        "largest_cue_logp": [
+          -1.7032662630081177,
+          -1.487114667892456
+        ],
+        "capital_margin": 0.5704047679901123,
+        "largest_margin": 0.21615159511566162,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Black",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Las"
+      },
+      {
+        "country": "New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -2.8786087036132812,
+          -3.9411087036132812
+        ],
+        "largest_cue_logp": [
+          -7.421298027038574,
+          -2.233797788619995
+        ],
+        "capital_margin": 1.0625,
+        "largest_margin": 5.187500238418579,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Carson",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Nash"
+      },
+      {
+        "country": "New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -6.648882865905762,
+          -8.57226276397705
+        ],
+        "largest_cue_logp": [
+          -11.02391242980957,
+          -3.3323802947998047
+        ],
+        "capital_margin": 1.923379898071289,
+        "largest_margin": 7.691532135009766,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -5.864543914794922,
+          -2.5585899353027344
+        ],
+        "largest_cue_logp": [
+          -10.470711708068848,
+          -2.3727715015411377
+        ],
+        "capital_margin": -3.3059539794921875,
+        "largest_margin": 8.09794020652771,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Phoenix",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " El"
+      },
+      {
+        "country": "New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -14.044364929199219,
+          -10.65310287475586
+        ],
+        "largest_cue_logp": [
+          -15.164772987365723,
+          -8.37678337097168
+        ],
+        "capital_margin": -3.3912620544433594,
+        "largest_margin": 6.787989616394043,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Johannesburg",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Tokyo"
+      },
+      {
+        "country": "North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -0.058281898498535156,
+          -3.495781898498535
+        ],
+        "largest_cue_logp": [
+          -3.3635382652282715,
+          -0.6760381460189819
+        ],
+        "capital_margin": 3.4375,
+        "largest_margin": 2.6875001192092896,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Charlotte"
+      },
+      {
+        "country": "North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -0.34703001379966736,
+          -1.7299795150756836
+        ],
+        "largest_cue_logp": [
+          -6.379548072814941,
+          -0.005368624813854694
+        ],
+        "capital_margin": 1.3829495012760162,
+        "largest_margin": 6.374179448001087,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Bismarck",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " F"
+      },
+      {
+        "country": "Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -4.298948764801025,
+          -8.533324241638184
+        ],
+        "largest_cue_logp": [
+          -7.00056266784668,
+          -7.81306266784668
+        ],
+        "capital_margin": 4.234375476837158,
+        "largest_margin": -0.8125,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Canberra",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Y"
+      },
+      {
+        "country": "Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -3.952052593231201,
+          -12.15042495727539
+        ],
+        "largest_cue_logp": [
+          -8.270791053771973,
+          -1.7687222957611084
+        ],
+        "capital_margin": 8.19837236404419,
+        "largest_margin": 6.502068758010864,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Canberra",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Chicago"
+      },
+      {
+        "country": "South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -0.009293392300605774,
+          -7.759293556213379
+        ],
+        "largest_cue_logp": [
+          -3.197807550430298,
+          -3.385307550430298
+        ],
+        "capital_margin": 7.750000163912773,
+        "largest_margin": -0.1875,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Columbia",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -3.0074782371520996,
+          -4.587494850158691
+        ],
+        "largest_cue_logp": [
+          -5.490815162658691,
+          -0.5700923204421997
+        ],
+        "capital_margin": 1.5800166130065918,
+        "largest_margin": 4.920722842216492,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Sioux"
+      },
+      {
+        "country": "Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -1.441451072692871,
+          -4.941451072692871
+        ],
+        "largest_cue_logp": [
+          -9.940780639648438,
+          -5.3782806396484375
+        ],
+        "capital_margin": 3.5,
+        "largest_margin": 4.5625,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Dallas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Dallas"
+      },
+      {
+        "country": "Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -6.041022777557373,
+          -8.395096778869629
+        ],
+        "largest_cue_logp": [
+          -16.116260528564453,
+          -13.892679214477539
+        ],
+        "capital_margin": 2.354074001312256,
+        "largest_margin": 2.223581314086914,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Sandy",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mexico"
+      },
+      {
+        "country": "Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -3.182638645172119,
+          -11.696779251098633
+        ],
+        "largest_cue_logp": [
+          -9.752107620239258,
+          -15.589184761047363
+        ],
+        "capital_margin": 8.514140605926514,
+        "largest_margin": -5.8370771408081055,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mexico"
+      },
+      {
+        "country": "Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -10.38235855102539,
+          -13.395419120788574
+        ],
+        "largest_cue_logp": [
+          -17.09199333190918,
+          -10.820578575134277
+        ],
+        "capital_margin": 3.0130605697631836,
+        "largest_margin": 6.271414756774902,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Canberra",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Moscow"
+      },
+      {
+        "country": "Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -0.5244127511978149,
+          -2.9619126319885254
+        ],
+        "largest_cue_logp": [
+          -7.424387454986572,
+          -0.33063754439353943
+        ],
+        "capital_margin": 2.4374998807907104,
+        "largest_margin": 7.093749910593033,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Madison",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Milwaukee"
+      }
+    ],
+    "compiled": [
+      {
+        "country": "Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -7.096640110015869,
+          -11.503206253051758
+        ],
+        "largest_cue_logp": [
+          -5.5210795402526855,
+          -4.708930015563965
+        ],
+        "capital_margin": 4.406566143035889,
+        "largest_margin": 0.8121495246887207,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -1.6450371742248535,
+          -5.021622657775879
+        ],
+        "largest_cue_logp": [
+          -5.948485374450684,
+          -0.8865604400634766
+        ],
+        "capital_margin": 3.3765854835510254,
+        "largest_margin": 5.061924934387207,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Ken",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Anch"
+      },
+      {
+        "country": "California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -5.164889335632324,
+          -8.931366920471191
+        ],
+        "largest_cue_logp": [
+          -9.634255409240723,
+          -0.878996729850769
+        ],
+        "capital_margin": 3.766477584838867,
+        "largest_margin": 8.755258679389954,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Canberra",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Los"
+      },
+      {
+        "country": "Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -12.175027847290039,
+          -13.321483612060547
+        ],
+        "largest_cue_logp": [
+          -4.202993392944336,
+          -4.082047462463379
+        ],
+        "capital_margin": 1.1464557647705078,
+        "largest_margin": 0.12094593048095703,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -10.000310897827148,
+          -9.845521926879883
+        ],
+        "largest_cue_logp": [
+          -5.376242637634277,
+          -2.940171957015991
+        ],
+        "capital_margin": -0.15478897094726562,
+        "largest_margin": 2.436070680618286,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -11.020689010620117,
+          -10.699182510375977
+        ],
+        "largest_cue_logp": [
+          -13.15883731842041,
+          -0.7292301058769226
+        ],
+        "capital_margin": -0.3215065002441406,
+        "largest_margin": 12.429607212543488,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -7.3129777908325195,
+          -13.00047779083252
+        ],
+        "largest_cue_logp": [
+          -9.486258506774902,
+          -4.205008506774902
+        ],
+        "capital_margin": 5.6875,
+        "largest_margin": 5.28125,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mexico"
+      },
+      {
+        "country": "Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -4.006348133087158,
+          -10.179862022399902
+        ],
+        "largest_cue_logp": [
+          -7.508102893829346,
+          -8.2516508102417
+        ],
+        "capital_margin": 6.173513889312744,
+        "largest_margin": -0.7435479164123535,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -7.343908309936523,
+          -8.43709659576416
+        ],
+        "largest_cue_logp": [
+          -12.84774112701416,
+          -1.7066216468811035
+        ],
+        "capital_margin": 1.0931882858276367,
+        "largest_margin": 11.141119480133057,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -12.644795417785645,
+          -12.755494117736816
+        ],
+        "largest_cue_logp": [
+          -9.149075508117676,
+          -0.830094575881958
+        ],
+        "capital_margin": 0.11069869995117188,
+        "largest_margin": 8.318980932235718,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -17.078332901000977,
+          -12.922082901000977
+        ],
+        "largest_cue_logp": [
+          -18.232751846313477,
+          -9.873376846313477
+        ],
+        "capital_margin": -4.15625,
+        "largest_margin": 8.359375,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Abu",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -3.4408578872680664,
+          -6.532837867736816
+        ],
+        "largest_cue_logp": [
+          -7.152474403381348,
+          -0.2760337293148041
+        ],
+        "capital_margin": 3.09197998046875,
+        "largest_margin": 6.876440674066544,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Ash",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Baltimore"
+      },
+      {
+        "country": "Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -8.65554428100586,
+          -19.272201538085938
+        ],
+        "largest_cue_logp": [
+          -9.498127937316895,
+          -5.304229259490967
+        ],
+        "capital_margin": 10.616657257080078,
+        "largest_margin": 4.193898677825928,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -12.785058975219727,
+          -16.803544998168945
+        ],
+        "largest_cue_logp": [
+          -6.118096828460693,
+          -0.8825365304946899
+        ],
+        "capital_margin": 4.018486022949219,
+        "largest_margin": 5.235560297966003,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Minneapolis"
+      },
+      {
+        "country": "Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -12.528182983398438,
+          -15.781984329223633
+        ],
+        "largest_cue_logp": [
+          -11.402030944824219,
+          -9.270379066467285
+        ],
+        "capital_margin": 3.2538013458251953,
+        "largest_margin": 2.1316518783569336,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Abu",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -12.296682357788086,
+          -14.381830215454102
+        ],
+        "largest_cue_logp": [
+          -14.333734512329102,
+          -17.090702056884766
+        ],
+        "capital_margin": 2.0851478576660156,
+        "largest_margin": -2.756967544555664,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Memphis"
+      },
+      {
+        "country": "Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -11.136964797973633,
+          -13.058839797973633
+        ],
+        "largest_cue_logp": [
+          -4.428256034851074,
+          -2.6782562732696533
+        ],
+        "capital_margin": 1.921875,
+        "largest_margin": 1.749999761581421,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -10.65972900390625,
+          -12.345791816711426
+        ],
+        "largest_cue_logp": [
+          -6.904360294342041,
+          -6.750205039978027
+        ],
+        "capital_margin": 1.6860628128051758,
+        "largest_margin": 0.15415525436401367,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mexico"
+      },
+      {
+        "country": "New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -6.162437438964844,
+          -4.849937438964844
+        ],
+        "largest_cue_logp": [
+          -5.7892842292785645,
+          -1.226784348487854
+        ],
+        "capital_margin": -1.3125,
+        "largest_margin": 4.5624998807907104,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Carson",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Nash"
+      },
+      {
+        "country": "New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -11.707744598388672,
+          -10.72531795501709
+        ],
+        "largest_cue_logp": [
+          -14.306581497192383,
+          -5.998461723327637
+        ],
+        "capital_margin": -0.982426643371582,
+        "largest_margin": 8.308119773864746,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -9.94831371307373,
+          -8.748775482177734
+        ],
+        "largest_cue_logp": [
+          -13.223636627197266,
+          -6.11093282699585
+        ],
+        "capital_margin": -1.199538230895996,
+        "largest_margin": 7.112703800201416,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " An"
+      },
+      {
+        "country": "New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -16.451148986816406,
+          -12.996429443359375
+        ],
+        "largest_cue_logp": [
+          -17.956186294555664,
+          -11.20871639251709
+        ],
+        "capital_margin": -3.4547195434570312,
+        "largest_margin": 6.747469902038574,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Abu",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Moscow"
+      },
+      {
+        "country": "North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -0.1963661015033722,
+          -2.25886607170105
+        ],
+        "largest_cue_logp": [
+          -3.1756842136383057,
+          -0.48818421363830566
+        ],
+        "capital_margin": 2.0624999701976776,
+        "largest_margin": 2.6875,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Charlotte"
+      },
+      {
+        "country": "North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -2.757211208343506,
+          -1.8836121559143066
+        ],
+        "largest_cue_logp": [
+          -6.129124641418457,
+          -0.004431980662047863
+        ],
+        "capital_margin": -0.8735990524291992,
+        "largest_margin": 6.124692660756409,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " F"
+      },
+      {
+        "country": "Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -0.7768636345863342,
+          -5.6206135749816895
+        ],
+        "largest_cue_logp": [
+          -0.8377946615219116,
+          -2.275294780731201
+        ],
+        "capital_margin": 4.843749940395355,
+        "largest_margin": -1.4375001192092896,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Salem",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Salem"
+      },
+      {
+        "country": "Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -9.477700233459473,
+          -18.492475509643555
+        ],
+        "largest_cue_logp": [
+          -9.533409118652344,
+          -2.9063825607299805
+        ],
+        "capital_margin": 9.014775276184082,
+        "largest_margin": 6.627026557922363,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Chicago"
+      },
+      {
+        "country": "South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -0.040621548891067505,
+          -6.978121757507324
+        ],
+        "largest_cue_logp": [
+          -3.1272921562194824,
+          -3.3147921562194824
+        ],
+        "capital_margin": 6.937500208616257,
+        "largest_margin": -0.1875,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Columbia",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -7.199065208435059,
+          -6.219427585601807
+        ],
+        "largest_cue_logp": [
+          -6.0634636878967285,
+          -0.5811579823493958
+        ],
+        "capital_margin": -0.979637622833252,
+        "largest_margin": 5.482305705547333,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Blo",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Sioux"
+      },
+      {
+        "country": "Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -5.63417387008667,
+          -6.19667387008667
+        ],
+        "largest_cue_logp": [
+          -10.227364540100098,
+          -5.0711140632629395
+        ],
+        "capital_margin": 0.5625,
+        "largest_margin": 5.156250476837158,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Dallas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Dallas"
+      },
+      {
+        "country": "Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -12.000309944152832,
+          -14.16440200805664
+        ],
+        "largest_cue_logp": [
+          -16.948270797729492,
+          -14.254179000854492
+        ],
+        "capital_margin": 2.1640920639038086,
+        "largest_margin": 2.694091796875,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mexico"
+      },
+      {
+        "country": "Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -10.564092636108398,
+          -18.479576110839844
+        ],
+        "largest_cue_logp": [
+          -11.676446914672852,
+          -17.88941192626953
+        ],
+        "capital_margin": 7.915483474731445,
+        "largest_margin": -6.21296501159668,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " N",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mexico"
+      },
+      {
+        "country": "Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -18.925941467285156,
+          -21.526819229125977
+        ],
+        "largest_cue_logp": [
+          -17.330671310424805,
+          -11.343876838684082
+        ],
+        "capital_margin": 2.6008777618408203,
+        "largest_margin": 5.986794471740723,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Y",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Moscow"
+      },
+      {
+        "country": "Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -0.13094720244407654,
+          -3.6934471130371094
+        ],
+        "largest_cue_logp": [
+          -2.5294597148895264,
+          -0.15445978939533234
+        ],
+        "capital_margin": 3.562499910593033,
+        "largest_margin": 2.374999925494194,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Madison",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Milwaukee"
+      }
+    ]
+  },
+  "typed_state": {
+    "language": [
+      {
+        "country": "US state of Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -0.6620937585830688,
+          -6.569639205932617
+        ],
+        "largest_cue_logp": [
+          -1.9332530498504639,
+          -5.620985984802246
+        ],
+        "capital_margin": 5.907545447349548,
+        "largest_margin": -3.6877329349517822,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Montgomery",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Mobile"
+      },
+      {
+        "country": "US state of Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -0.7379606366157532,
+          -2.113781213760376
+        ],
+        "largest_cue_logp": [
+          -2.064087390899658,
+          -1.4399042129516602
+        ],
+        "capital_margin": 1.3758205771446228,
+        "largest_margin": 0.624183177947998,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " June",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Anch"
+      },
+      {
+        "country": "US state of California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -1.6877856254577637,
+          -2.0766072273254395
+        ],
+        "largest_cue_logp": [
+          -4.097900390625,
+          -1.9893280267715454
+        ],
+        "capital_margin": 0.3888216018676758,
+        "largest_margin": 2.1085723638534546,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " The",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " San"
+      },
+      {
+        "country": "US state of Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -0.2685844302177429,
+          -5.398369312286377
+        ],
+        "largest_cue_logp": [
+          -1.142073631286621,
+          -1.7097647190093994
+        ],
+        "capital_margin": 5.129784882068634,
+        "largest_margin": -0.5676910877227783,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Hartford",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Hartford"
+      },
+      {
+        "country": "US state of Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -2.789313793182373,
+          -1.1032702922821045
+        ],
+        "largest_cue_logp": [
+          -5.006923675537109,
+          -0.44470980763435364
+        ],
+        "capital_margin": -1.6860435009002686,
+        "largest_margin": 4.562213867902756,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Wil",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Wil"
+      },
+      {
+        "country": "US state of Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -0.6302437782287598,
+          -4.045523166656494
+        ],
+        "largest_cue_logp": [
+          -2.205430507659912,
+          -2.3125927448272705
+        ],
+        "capital_margin": 3.4152793884277344,
+        "largest_margin": -0.1071622371673584,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Tall",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " The"
+      },
+      {
+        "country": "US state of Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -2.3401575088500977,
+          -0.5276575088500977
+        ],
+        "largest_cue_logp": [
+          -4.596508026123047,
+          -0.5340078473091125
+        ],
+        "capital_margin": -1.8125,
+        "largest_margin": 4.062500178813934,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Chicago",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Chicago"
+      },
+      {
+        "country": "US state of Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -3.4714059829711914,
+          -1.8791961669921875
+        ],
+        "largest_cue_logp": [
+          -3.675273895263672,
+          -0.42624133825302124
+        ],
+        "capital_margin": -1.592209815979004,
+        "largest_margin": 3.2490325570106506,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kansas",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " W"
+      },
+      {
+        "country": "US state of Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -2.8642525672912598,
+          -1.5507988929748535
+        ],
+        "largest_cue_logp": [
+          -5.0472307205200195,
+          -1.0470631122589111
+        ],
+        "capital_margin": -1.3134536743164062,
+        "largest_margin": 4.000167608261108,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Louisville",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Louisville"
+      },
+      {
+        "country": "US state of Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -2.549476385116577,
+          -0.5025283098220825
+        ],
+        "largest_cue_logp": [
+          -2.3275389671325684,
+          -0.8644925951957703
+        ],
+        "capital_margin": -2.0469480752944946,
+        "largest_margin": 1.463046371936798,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -2.6672263145446777,
+          -1.7922261953353882
+        ],
+        "largest_cue_logp": [
+          -4.016030311584473,
+          -1.266030192375183
+        ],
+        "capital_margin": -0.8750001192092896,
+        "largest_margin": 2.7500001192092896,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Portland",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Portland"
+      },
+      {
+        "country": "US state of Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -3.1762938499450684,
+          -1.2984510660171509
+        ],
+        "largest_cue_logp": [
+          -3.4307870864868164,
+          -0.8586951494216919
+        ],
+        "capital_margin": -1.8778427839279175,
+        "largest_margin": 2.5720919370651245,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Baltimore",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Baltimore"
+      },
+      {
+        "country": "US state of Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -2.3732781410217285,
+          -0.6600061655044556
+        ],
+        "largest_cue_logp": [
+          -2.387974977493286,
+          -0.9187034964561462
+        ],
+        "capital_margin": -1.713271975517273,
+        "largest_margin": 1.46927148103714,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Detroit",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Detroit"
+      },
+      {
+        "country": "US state of Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -3.403803586959839,
+          -1.0675996541976929
+        ],
+        "largest_cue_logp": [
+          -3.154432535171509,
+          -1.7470123767852783
+        ],
+        "capital_margin": -2.336203932762146,
+        "largest_margin": 1.4074201583862305,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Minneapolis",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Minneapolis"
+      },
+      {
+        "country": "US state of Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -3.958930492401123,
+          -1.5217589139938354
+        ],
+        "largest_cue_logp": [
+          -6.18490743637085,
+          -1.6228522062301636
+        ],
+        "capital_margin": -2.4371715784072876,
+        "largest_margin": 4.562055230140686,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kansas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " St"
+      },
+      {
+        "country": "US state of Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -2.736903667449951,
+          -4.612796783447266
+        ],
+        "largest_cue_logp": [
+          -3.108902931213379,
+          -2.6091203689575195
+        ],
+        "capital_margin": 1.8758931159973145,
+        "largest_margin": 0.4997825622558594,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " The",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " The"
+      },
+      {
+        "country": "US state of Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -1.1665046215057373,
+          -1.7915046215057373
+        ],
+        "largest_cue_logp": [
+          -2.001243829727173,
+          -1.6887438297271729
+        ],
+        "capital_margin": 0.625,
+        "largest_margin": 0.3125,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Lincoln",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Omaha"
+      },
+      {
+        "country": "US state of Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -3.168257474899292,
+          -0.5423656105995178
+        ],
+        "largest_cue_logp": [
+          -3.9769489765167236,
+          -0.7213491201400757
+        ],
+        "capital_margin": -2.625891864299774,
+        "largest_margin": 3.255599856376648,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Las",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Las"
+      },
+      {
+        "country": "US state of New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -0.20766080915927887,
+          -4.145160675048828
+        ],
+        "largest_cue_logp": [
+          -0.9306521415710449,
+          -2.368152141571045
+        ],
+        "capital_margin": 3.9374998658895493,
+        "largest_margin": -1.4375,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Concord",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Concord"
+      },
+      {
+        "country": "US state of New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -2.656771421432495,
+          -1.4690052270889282
+        ],
+        "largest_cue_logp": [
+          -4.42679500579834,
+          -1.7750778198242188
+        ],
+        "capital_margin": -1.187766194343567,
+        "largest_margin": 2.651717185974121,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -2.558558464050293,
+          -0.3738747239112854
+        ],
+        "largest_cue_logp": [
+          -3.4646754264831543,
+          -0.47237351536750793
+        ],
+        "capital_margin": -2.1846837401390076,
+        "largest_margin": 2.9923019111156464,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Al",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Al"
+      },
+      {
+        "country": "US state of New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -1.9454069137573242,
+          -1.7422335147857666
+        ],
+        "largest_cue_logp": [
+          -3.1836228370666504,
+          -1.2317739725112915
+        ],
+        "capital_margin": -0.20317339897155762,
+        "largest_margin": 1.9518488645553589,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -1.0580201148986816,
+          -1.6830201148986816
+        ],
+        "largest_cue_logp": [
+          -2.5307769775390625,
+          -0.9682770371437073
+        ],
+        "capital_margin": 0.625,
+        "largest_margin": 1.5624999403953552,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Charlotte"
+      },
+      {
+        "country": "US state of North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -2.4004485607147217,
+          -2.2184882164001465
+        ],
+        "largest_cue_logp": [
+          -2.5829274654388428,
+          -0.5205300450325012
+        ],
+        "capital_margin": -0.1819603443145752,
+        "largest_margin": 2.0623974204063416,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " The",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " F"
+      },
+      {
+        "country": "US state of Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -1.1207845211029053,
+          -1.1207845211029053
+        ],
+        "largest_cue_logp": [
+          -3.0225658416748047,
+          -0.8975659608840942
+        ],
+        "capital_margin": 0.0,
+        "largest_margin": 2.1249998807907104,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Portland",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Portland"
+      },
+      {
+        "country": "US state of Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -1.3540757894515991,
+          -0.9781780242919922
+        ],
+        "largest_cue_logp": [
+          -3.006228446960449,
+          -1.5666393041610718
+        ],
+        "capital_margin": -0.37589776515960693,
+        "largest_margin": 1.4395891427993774,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Philadelphia",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Philadelphia"
+      },
+      {
+        "country": "US state of South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -1.1891000270843506,
+          -2.0641000270843506
+        ],
+        "largest_cue_logp": [
+          -1.3762611150741577,
+          -2.8762612342834473
+        ],
+        "capital_margin": 0.875,
+        "largest_margin": -1.5000001192092896,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Columbia",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Columbia"
+      },
+      {
+        "country": "US state of South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -1.4693522453308105,
+          -3.114471912384033
+        ],
+        "largest_cue_logp": [
+          -1.669123888015747,
+          -2.0565733909606934
+        ],
+        "capital_margin": 1.6451196670532227,
+        "largest_margin": -0.3874495029449463,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Pierre",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Pierre"
+      },
+      {
+        "country": "US state of Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -0.5848971009254456,
+          -2.459897041320801
+        ],
+        "largest_cue_logp": [
+          -1.6295889616012573,
+          -1.6920889616012573
+        ],
+        "capital_margin": 1.8749999403953552,
+        "largest_margin": -0.0625,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Austin",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Austin"
+      },
+      {
+        "country": "US state of Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -2.1641557216644287,
+          -3.3016180992126465
+        ],
+        "largest_cue_logp": [
+          -2.0198583602905273,
+          -1.135501742362976
+        ],
+        "capital_margin": 1.1374623775482178,
+        "largest_margin": 0.8843566179275513,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " The",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Bur"
+      },
+      {
+        "country": "US state of Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -1.720976710319519,
+          -5.273311614990234
+        ],
+        "largest_cue_logp": [
+          -2.3391079902648926,
+          -3.360858201980591
+        ],
+        "capital_margin": 3.5523349046707153,
+        "largest_margin": -1.0217502117156982,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Washington",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " The"
+      },
+      {
+        "country": "US state of Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -5.647988319396973,
+          -0.5225319266319275
+        ],
+        "largest_cue_logp": [
+          -7.157629489898682,
+          -0.5325472354888916
+        ],
+        "capital_margin": -5.125456392765045,
+        "largest_margin": 6.62508225440979,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Seattle",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Seattle"
+      },
+      {
+        "country": "US state of Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -1.3368983268737793,
+          -1.3993983268737793
+        ],
+        "largest_cue_logp": [
+          -2.125675678253174,
+          -1.1256755590438843
+        ],
+        "capital_margin": 0.0625,
+        "largest_margin": 1.0000001192092896,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Madison",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Milwaukee"
+      }
+    ],
+    "bare": [
+      {
+        "country": "US state of Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -6.454316139221191,
+          -8.896960258483887
+        ],
+        "largest_cue_logp": [
+          -6.116061210632324,
+          -8.121685981750488
+        ],
+        "capital_margin": 2.4426441192626953,
+        "largest_margin": -2.005624771118164,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Alabama",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Alabama"
+      },
+      {
+        "country": "US state of Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -7.0009541511535645,
+          -7.701226234436035
+        ],
+        "largest_cue_logp": [
+          -6.28071403503418,
+          -7.515484809875488
+        ],
+        "capital_margin": 0.7002720832824707,
+        "largest_margin": -1.2347707748413086,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " v"
+      },
+      {
+        "country": "US state of California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -6.80173397064209,
+          -6.153443336486816
+        ],
+        "largest_cue_logp": [
+          -7.199509620666504,
+          -6.253621578216553
+        ],
+        "capital_margin": -0.6482906341552734,
+        "largest_margin": 0.9458880424499512,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " California",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " California"
+      },
+      {
+        "country": "US state of Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -6.300220966339111,
+          -8.595962524414062
+        ],
+        "largest_cue_logp": [
+          -6.518305778503418,
+          -8.613247871398926
+        ],
+        "capital_margin": 2.295741558074951,
+        "largest_margin": -2.094942092895508,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "US state of Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -8.201148986816406,
+          -8.26504898071289
+        ],
+        "largest_cue_logp": [
+          -7.682313442230225,
+          -8.528587341308594
+        ],
+        "capital_margin": 0.06389999389648438,
+        "largest_margin": -0.8462738990783691,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "US state of Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -6.620654582977295,
+          -7.867804050445557
+        ],
+        "largest_cue_logp": [
+          -6.230160236358643,
+          -8.51964282989502
+        ],
+        "capital_margin": 1.2471494674682617,
+        "largest_margin": -2.289482593536377,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Florida"
+      },
+      {
+        "country": "US state of Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -5.868618011474609,
+          -3.3061182498931885
+        ],
+        "largest_cue_logp": [
+          -6.2222795486450195,
+          -4.3160295486450195
+        ],
+        "capital_margin": -2.562499761581421,
+        "largest_margin": 1.90625,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Illinois"
+      },
+      {
+        "country": "US state of Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -6.999856948852539,
+          -5.168123245239258
+        ],
+        "largest_cue_logp": [
+          -6.921611785888672,
+          -5.427788734436035
+        ],
+        "capital_margin": -1.8317337036132812,
+        "largest_margin": 1.4938230514526367,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kansas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Kansas"
+      },
+      {
+        "country": "US state of Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -8.529840469360352,
+          -6.116415500640869
+        ],
+        "largest_cue_logp": [
+          -8.3811674118042,
+          -6.745460033416748
+        ],
+        "capital_margin": -2.4134249687194824,
+        "largest_margin": 1.6357073783874512,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Kentucky",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Kentucky"
+      },
+      {
+        "country": "US state of Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -5.193702220916748,
+          -3.87622332572937
+        ],
+        "largest_cue_logp": [
+          -6.180014133453369,
+          -4.268816947937012
+        ],
+        "capital_margin": -1.317478895187378,
+        "largest_margin": 1.9111971855163574,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " v"
+      },
+      {
+        "country": "US state of Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -8.403143882751465,
+          -6.434393882751465
+        ],
+        "largest_cue_logp": [
+          -7.943727970123291,
+          -6.787477970123291
+        ],
+        "capital_margin": -1.96875,
+        "largest_margin": 1.15625,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " v"
+      },
+      {
+        "country": "US state of Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -7.75609827041626,
+          -4.863548755645752
+        ],
+        "largest_cue_logp": [
+          -7.562887668609619,
+          -4.8347954750061035
+        ],
+        "capital_margin": -2.892549514770508,
+        "largest_margin": 2.7280921936035156,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "US state of Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -6.878657341003418,
+          -4.9066009521484375
+        ],
+        "largest_cue_logp": [
+          -7.551441669464111,
+          -5.482879638671875
+        ],
+        "capital_margin": -1.9720563888549805,
+        "largest_margin": 2.0685620307922363,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " b",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Michigan"
+      },
+      {
+        "country": "US state of Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -7.2084760665893555,
+          -4.621696472167969
+        ],
+        "largest_cue_logp": [
+          -7.897575855255127,
+          -4.502089500427246
+        ],
+        "capital_margin": -2.5867795944213867,
+        "largest_margin": 3.395486354827881,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Minnesota"
+      },
+      {
+        "country": "US state of Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -7.358202934265137,
+          -6.732022762298584
+        ],
+        "largest_cue_logp": [
+          -7.9388628005981445,
+          -7.27935791015625
+        ],
+        "capital_margin": -0.6261801719665527,
+        "largest_margin": 0.6595048904418945,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Missouri",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Missouri"
+      },
+      {
+        "country": "US state of Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -8.532792091369629,
+          -6.8096160888671875
+        ],
+        "largest_cue_logp": [
+          -8.916130065917969,
+          -8.411773681640625
+        ],
+        "capital_margin": -1.7231760025024414,
+        "largest_margin": 0.5043563842773438,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "US state of Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -5.963271617889404,
+          -5.775771617889404
+        ],
+        "largest_cue_logp": [
+          -6.497567176818848,
+          -5.778817176818848
+        ],
+        "capital_margin": -0.1875,
+        "largest_margin": 0.71875,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Nebraska"
+      },
+      {
+        "country": "US state of Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -8.984140396118164,
+          -5.069424152374268
+        ],
+        "largest_cue_logp": [
+          -8.552486419677734,
+          -5.308772087097168
+        ],
+        "capital_margin": -3.9147162437438965,
+        "largest_margin": 3.2437143325805664,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "US state of New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -7.421971321105957,
+          -7.359471321105957
+        ],
+        "largest_cue_logp": [
+          -7.145780086517334,
+          -7.083280086517334
+        ],
+        "capital_margin": -0.0625,
+        "largest_margin": 0.0625,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -7.574500560760498,
+          -5.866779327392578
+        ],
+        "largest_cue_logp": [
+          -6.5324625968933105,
+          -6.8398847579956055
+        ],
+        "capital_margin": -1.70772123336792,
+        "largest_margin": -0.3074221611022949,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -6.87889289855957,
+          -6.081080436706543
+        ],
+        "largest_cue_logp": [
+          -6.98295259475708,
+          -5.9342570304870605
+        ],
+        "capital_margin": -0.7978124618530273,
+        "largest_margin": 1.0486955642700195,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -5.87950325012207,
+          -4.704250812530518
+        ],
+        "largest_cue_logp": [
+          -6.6725029945373535,
+          -5.773739814758301
+        ],
+        "capital_margin": -1.1752524375915527,
+        "largest_margin": 0.8987631797790527,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " New",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " NY"
+      },
+      {
+        "country": "US state of North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -6.640769958496094,
+          -5.453269958496094
+        ],
+        "largest_cue_logp": [
+          -7.329885482788086,
+          -5.486135482788086
+        ],
+        "capital_margin": -1.1875,
+        "largest_margin": 1.84375,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " NC"
+      },
+      {
+        "country": "US state of North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -7.165038585662842,
+          -7.9916815757751465
+        ],
+        "largest_cue_logp": [
+          -8.305140495300293,
+          -7.6231279373168945
+        ],
+        "capital_margin": 0.8266429901123047,
+        "largest_margin": 0.6820125579833984,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " ND"
+      },
+      {
+        "country": "US state of Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -8.272586822509766,
+          -5.022586345672607
+        ],
+        "largest_cue_logp": [
+          -7.6728515625,
+          -5.0791015625
+        ],
+        "capital_margin": -3.250000476837158,
+        "largest_margin": 2.59375,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Oregon"
+      },
+      {
+        "country": "US state of Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -9.115758895874023,
+          -4.234487056732178
+        ],
+        "largest_cue_logp": [
+          -8.778976440429688,
+          -4.0871124267578125
+        ],
+        "capital_margin": -4.881271839141846,
+        "largest_margin": 4.691864013671875,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Pennsylvania"
+      },
+      {
+        "country": "US state of South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -6.405601501464844,
+          -4.843101501464844
+        ],
+        "largest_cue_logp": [
+          -5.636588096618652,
+          -4.636588096618652
+        ],
+        "capital_margin": -1.5625,
+        "largest_margin": 1.0,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " SC"
+      },
+      {
+        "country": "US state of South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -7.672694206237793,
+          -7.675209999084473
+        ],
+        "largest_cue_logp": [
+          -6.565862655639648,
+          -7.154590129852295
+        ],
+        "capital_margin": 0.0025157928466796875,
+        "largest_margin": -0.5887274742126465,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " South"
+      },
+      {
+        "country": "US state of Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -5.442142486572266,
+          -5.817142486572266
+        ],
+        "largest_cue_logp": [
+          -6.041171550750732,
+          -5.728671550750732
+        ],
+        "capital_margin": 0.375,
+        "largest_margin": 0.3125,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Texas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " v"
+      },
+      {
+        "country": "US state of Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -8.384289741516113,
+          -8.175456047058105
+        ],
+        "largest_cue_logp": [
+          -8.834449768066406,
+          -6.479022026062012
+        ],
+        "capital_margin": -0.2088336944580078,
+        "largest_margin": 2.3554277420043945,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Vermont"
+      },
+      {
+        "country": "US state of Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -6.681821823120117,
+          -6.821681022644043
+        ],
+        "largest_cue_logp": [
+          -6.136419296264648,
+          -8.855958938598633
+        ],
+        "capital_margin": 0.13985919952392578,
+        "largest_margin": -2.7195396423339844,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " "
+      },
+      {
+        "country": "US state of Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -6.6638503074646,
+          -3.8454504013061523
+        ],
+        "largest_cue_logp": [
+          -6.541919231414795,
+          -4.910443305969238
+        ],
+        "capital_margin": -2.8183999061584473,
+        "largest_margin": 1.6314759254455566,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Washington",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Washington"
+      },
+      {
+        "country": "US state of Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -6.381371974945068,
+          -4.881371974945068
+        ],
+        "largest_cue_logp": [
+          -6.803266525268555,
+          -4.803266525268555
+        ],
+        "capital_margin": -1.5,
+        "largest_margin": 2.0,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " ",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " v"
+      }
+    ],
+    "direct": [
+      {
+        "country": "US state of Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -0.010918516665697098,
+          -5.386223793029785
+        ],
+        "largest_cue_logp": [
+          -2.444240093231201,
+          -1.5073484182357788
+        ],
+        "capital_margin": 5.375305276364088,
+        "largest_margin": 0.9368916749954224,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Montgomery",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Birmingham"
+      },
+      {
+        "country": "US state of Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -0.004911127965897322,
+          -6.442883014678955
+        ],
+        "largest_cue_logp": [
+          -2.6640241146087646,
+          -0.2896638810634613
+        ],
+        "capital_margin": 6.437971886713058,
+        "largest_margin": 2.3743602335453033,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " June",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Anch"
+      },
+      {
+        "country": "US state of California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -0.23951415717601776,
+          -4.264108657836914
+        ],
+        "largest_cue_logp": [
+          -10.14673900604248,
+          -0.12050347030162811
+        ],
+        "capital_margin": 4.024594500660896,
+        "largest_margin": 10.026235535740852,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Sacramento",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Los"
+      },
+      {
+        "country": "US state of Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -0.0598129965364933,
+          -6.729001045227051
+        ],
+        "largest_cue_logp": [
+          -2.1780407428741455,
+          -0.1884717345237732
+        ],
+        "capital_margin": 6.6691880486905575,
+        "largest_margin": 1.9895690083503723,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Hartford",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Bridge"
+      },
+      {
+        "country": "US state of Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -1.9395205974578857,
+          -4.877172946929932
+        ],
+        "largest_cue_logp": [
+          -6.765043258666992,
+          -0.7027013897895813
+        ],
+        "capital_margin": 2.937652349472046,
+        "largest_margin": 6.062341868877411,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Wil"
+      },
+      {
+        "country": "US state of Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -0.033228550106287,
+          -4.650393486022949
+        ],
+        "largest_cue_logp": [
+          -5.721956729888916,
+          -0.2602657675743103
+        ],
+        "capital_margin": 4.617164935916662,
+        "largest_margin": 5.461690962314606,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Tall",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "US state of Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -0.003953974228352308,
+          -11.56645393371582
+        ],
+        "largest_cue_logp": [
+          -8.917906761169434,
+          -0.10540712624788284
+        ],
+        "capital_margin": 11.562499959487468,
+        "largest_margin": 8.81249963492155,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Springfield",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Chicago"
+      },
+      {
+        "country": "US state of Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -2.1673386096954346,
+          -5.233813762664795
+        ],
+        "largest_cue_logp": [
+          -4.767387866973877,
+          -3.959883213043213
+        ],
+        "capital_margin": 3.0664751529693604,
+        "largest_margin": 0.8075046539306641,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Springfield",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Oklahoma"
+      },
+      {
+        "country": "US state of Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -0.8076302409172058,
+          -2.9950053691864014
+        ],
+        "largest_cue_logp": [
+          -9.832378387451172,
+          -1.8947499990463257
+        ],
+        "capital_margin": 2.1873751282691956,
+        "largest_margin": 7.937628388404846,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Frank",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Lexington"
+      },
+      {
+        "country": "US state of Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -1.5036011934280396,
+          -8.514228820800781
+        ],
+        "largest_cue_logp": [
+          -5.1123809814453125,
+          -2.176913022994995
+        ],
+        "capital_margin": 7.010627627372742,
+        "largest_margin": 2.9354679584503174,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Jackson",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Sh"
+      },
+      {
+        "country": "US state of Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -0.6011433601379395,
+          -4.3511433601379395
+        ],
+        "largest_cue_logp": [
+          -4.936446189880371,
+          -2.87394642829895
+        ],
+        "capital_margin": 3.75,
+        "largest_margin": 2.062499761581421,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Augusta",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " B"
+      },
+      {
+        "country": "US state of Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -3.8441784381866455,
+          -9.748701095581055
+        ],
+        "largest_cue_logp": [
+          -6.405771255493164,
+          -1.278739094734192
+        ],
+        "capital_margin": 5.904522657394409,
+        "largest_margin": 5.127032160758972,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Montgomery",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Baltimore"
+      },
+      {
+        "country": "US state of Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -0.19414375722408295,
+          -7.379650592803955
+        ],
+        "largest_cue_logp": [
+          -4.748050212860107,
+          -0.051138732582330704
+        ],
+        "capital_margin": 7.185506835579872,
+        "largest_margin": 4.696911480277777,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " L",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Detroit"
+      },
+      {
+        "country": "US state of Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -6.93911600112915,
+          -3.724191427230835
+        ],
+        "largest_cue_logp": [
+          -9.82011890411377,
+          -0.0908994972705841
+        ],
+        "capital_margin": -3.2149245738983154,
+        "largest_margin": 9.729219406843185,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Bismarck",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Minneapolis"
+      },
+      {
+        "country": "US state of Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -2.8006515502929688,
+          -4.7145843505859375
+        ],
+        "largest_cue_logp": [
+          -10.068465232849121,
+          -0.6394471526145935
+        ],
+        "capital_margin": 1.9139328002929688,
+        "largest_margin": 9.429018080234528,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Springfield",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Kansas"
+      },
+      {
+        "country": "US state of Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -2.568112850189209,
+          -4.380685806274414
+        ],
+        "largest_cue_logp": [
+          -6.242744445800781,
+          -1.3053014278411865
+        ],
+        "capital_margin": 1.812572956085205,
+        "largest_margin": 4.937443017959595,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Chey",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Great"
+      },
+      {
+        "country": "US state of Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -2.123793363571167,
+          -2.311293363571167
+        ],
+        "largest_cue_logp": [
+          -4.826192378997803,
+          -0.1386922001838684
+        ],
+        "capital_margin": 0.1875,
+        "largest_margin": 4.687500178813934,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Chey",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Omaha"
+      },
+      {
+        "country": "US state of Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -2.535926342010498,
+          -0.3229229152202606
+        ],
+        "largest_cue_logp": [
+          -5.555654048919678,
+          -0.4622018337249756
+        ],
+        "capital_margin": -2.2130034267902374,
+        "largest_margin": 5.093452215194702,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Las",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Las"
+      },
+      {
+        "country": "US state of New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -0.02762014977633953,
+          -5.027620315551758
+        ],
+        "largest_cue_logp": [
+          -4.197772026062012,
+          -0.6352720260620117
+        ],
+        "capital_margin": 5.000000165775418,
+        "largest_margin": 3.5625,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Concord",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Manchester"
+      },
+      {
+        "country": "US state of New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -0.7486563920974731,
+          -10.369979858398438
+        ],
+        "largest_cue_logp": [
+          -5.689159870147705,
+          -0.5397214293479919
+        ],
+        "capital_margin": 9.621323466300964,
+        "largest_margin": 5.149438440799713,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Trent",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -2.6145904064178467,
+          -0.354343056678772
+        ],
+        "largest_cue_logp": [
+          -7.929122447967529,
+          -0.10988692939281464
+        ],
+        "capital_margin": -2.2602473497390747,
+        "largest_margin": 7.819235518574715,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Al",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Al"
+      },
+      {
+        "country": "US state of New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -0.5363202095031738,
+          -7.7582244873046875
+        ],
+        "largest_cue_logp": [
+          -8.569985389709473,
+          -1.6158219575881958
+        ],
+        "capital_margin": 7.221904277801514,
+        "largest_margin": 6.954163432121277,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Albany",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -0.08865922689437866,
+          -3.0886592864990234
+        ],
+        "largest_cue_logp": [
+          -3.9867019653320312,
+          -0.5492019653320312
+        ],
+        "capital_margin": 3.0000000596046448,
+        "largest_margin": 3.4375,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Charlotte"
+      },
+      {
+        "country": "US state of North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -0.02997453138232231,
+          -4.780730247497559
+        ],
+        "largest_cue_logp": [
+          -5.891451358795166,
+          -0.01673462614417076
+        ],
+        "capital_margin": 4.750755716115236,
+        "largest_margin": 5.874716732650995,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Bismarck",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " F"
+      },
+      {
+        "country": "US state of Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -0.024269742891192436,
+          -7.8367695808410645
+        ],
+        "largest_cue_logp": [
+          -6.337414741516113,
+          -2.0249147415161133
+        ],
+        "capital_margin": 7.812499837949872,
+        "largest_margin": 4.3125,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Salem",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Sp"
+      },
+      {
+        "country": "US state of Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -0.29871106147766113,
+          -8.173124313354492
+        ],
+        "largest_cue_logp": [
+          -8.008830070495605,
+          -0.3204421401023865
+        ],
+        "capital_margin": 7.874413251876831,
+        "largest_margin": 7.688387930393219,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Harris",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Philadelphia"
+      },
+      {
+        "country": "US state of South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -0.05439741536974907,
+          -4.8043975830078125
+        ],
+        "largest_cue_logp": [
+          -5.771131992340088,
+          -3.396132230758667
+        ],
+        "capital_margin": 4.750000167638063,
+        "largest_margin": 2.374999761581421,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Columbia",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Charlotte"
+      },
+      {
+        "country": "US state of South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -0.14576053619384766,
+          -5.7199554443359375
+        ],
+        "largest_cue_logp": [
+          -4.010132789611816,
+          -1.2765421867370605
+        ],
+        "capital_margin": 5.57419490814209,
+        "largest_margin": 2.733590602874756,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Pierre",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Rapid"
+      },
+      {
+        "country": "US state of Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -1.19984769821167,
+          -4.69984769821167
+        ],
+        "largest_cue_logp": [
+          -8.652328491210938,
+          -4.402328014373779
+        ],
+        "capital_margin": 3.5,
+        "largest_margin": 4.250000476837158,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Dallas",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Dallas"
+      },
+      {
+        "country": "US state of Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -0.47080257534980774,
+          -3.778219223022461
+        ],
+        "largest_cue_logp": [
+          -11.844681739807129,
+          -5.399648666381836
+        ],
+        "capital_margin": 3.307416647672653,
+        "largest_margin": 6.445033073425293,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Mont",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " B"
+      },
+      {
+        "country": "US state of Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -3.7378695011138916,
+          -7.689970970153809
+        ],
+        "largest_cue_logp": [
+          -5.085382461547852,
+          -6.154758930206299
+        ],
+        "capital_margin": 3.952101469039917,
+        "largest_margin": -1.0693764686584473,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Metro"
+      },
+      {
+        "country": "US state of Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -4.156498908996582,
+          -6.031073570251465
+        ],
+        "largest_cue_logp": [
+          -12.179244041442871,
+          -3.8037242889404297
+        ],
+        "capital_margin": 1.8745746612548828,
+        "largest_margin": 8.375519752502441,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Sp",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Sp"
+      },
+      {
+        "country": "US state of Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -1.4444130659103394,
+          -5.444413185119629
+        ],
+        "largest_cue_logp": [
+          -6.719274520874023,
+          -0.09427471458911896
+        ],
+        "capital_margin": 4.0000001192092896,
+        "largest_margin": 6.6249998062849045,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Bismarck",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Milwaukee"
+      }
+    ],
+    "compiled": [
+      {
+        "country": "US state of Alabama",
+        "capital": "Montgomery",
+        "largest": "Huntsville",
+        "capital_cue_logp": [
+          -0.036228060722351074,
+          -4.724087238311768
+        ],
+        "largest_cue_logp": [
+          -0.9804797172546387,
+          -2.981001138687134
+        ],
+        "capital_margin": 4.6878591775894165,
+        "largest_margin": -2.000521421432495,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Montgomery",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Birmingham"
+      },
+      {
+        "country": "US state of Alaska",
+        "capital": "Juneau",
+        "largest": "Anchorage",
+        "capital_cue_logp": [
+          -0.10546980053186417,
+          -2.6060163974761963
+        ],
+        "largest_cue_logp": [
+          -1.3004534244537354,
+          -0.5511875748634338
+        ],
+        "capital_margin": 2.500546596944332,
+        "largest_margin": 0.7492658495903015,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " June",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Anch"
+      },
+      {
+        "country": "US state of California",
+        "capital": "Sacramento",
+        "largest": "Los Angeles",
+        "capital_cue_logp": [
+          -0.0800739973783493,
+          -3.7273991107940674
+        ],
+        "largest_cue_logp": [
+          -5.52931547164917,
+          -0.12458371371030807
+        ],
+        "capital_margin": 3.647325113415718,
+        "largest_margin": 5.404731757938862,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Sacramento",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Los"
+      },
+      {
+        "country": "US state of Connecticut",
+        "capital": "Hartford",
+        "largest": "Bridgeport",
+        "capital_cue_logp": [
+          -0.045924313366413116,
+          -3.588798761367798
+        ],
+        "largest_cue_logp": [
+          -3.4286575317382812,
+          -0.06820078939199448
+        ],
+        "capital_margin": 3.5428744480013847,
+        "largest_margin": 3.3604567423462868,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Hartford",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Bridge"
+      },
+      {
+        "country": "US state of Delaware",
+        "capital": "Dover",
+        "largest": "Wilmington",
+        "capital_cue_logp": [
+          -0.019573980942368507,
+          -4.019657611846924
+        ],
+        "largest_cue_logp": [
+          -2.1407623291015625,
+          -0.14084652066230774
+        ],
+        "capital_margin": 4.000083630904555,
+        "largest_margin": 1.9999158084392548,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Dover",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Wil"
+      },
+      {
+        "country": "US state of Florida",
+        "capital": "Tallahassee",
+        "largest": "Jacksonville",
+        "capital_cue_logp": [
+          -0.044608086347579956,
+          -5.286051273345947
+        ],
+        "largest_cue_logp": [
+          -2.3218777179718018,
+          -1.2912975549697876
+        ],
+        "capital_margin": 5.241443186998367,
+        "largest_margin": 1.0305801630020142,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Tall",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Jackson"
+      },
+      {
+        "country": "US state of Illinois",
+        "capital": "Springfield",
+        "largest": "Chicago",
+        "capital_cue_logp": [
+          -0.001989886863157153,
+          -7.376989841461182
+        ],
+        "largest_cue_logp": [
+          -5.280815124511719,
+          -0.09331513941287994
+        ],
+        "capital_margin": 7.3749999545980245,
+        "largest_margin": 5.187499985098839,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Springfield",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Chicago"
+      },
+      {
+        "country": "US state of Kansas",
+        "capital": "Topeka",
+        "largest": "Wichita",
+        "capital_cue_logp": [
+          -0.07669807225465775,
+          -3.578711986541748
+        ],
+        "largest_cue_logp": [
+          -1.7395474910736084,
+          -0.3687765896320343
+        ],
+        "capital_margin": 3.5020139142870903,
+        "largest_margin": 1.370770901441574,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " T",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " W"
+      },
+      {
+        "country": "US state of Kentucky",
+        "capital": "Frankfort",
+        "largest": "Louisville",
+        "capital_cue_logp": [
+          -0.21097685396671295,
+          -2.210869312286377
+        ],
+        "largest_cue_logp": [
+          -6.131031513214111,
+          -0.5683707594871521
+        ],
+        "capital_margin": 1.999892458319664,
+        "largest_margin": 5.562660753726959,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Frank",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Louisville"
+      },
+      {
+        "country": "US state of Louisiana",
+        "capital": "Baton Rouge",
+        "largest": "New Orleans",
+        "capital_cue_logp": [
+          -0.22445319592952728,
+          -2.981489658355713
+        ],
+        "largest_cue_logp": [
+          -2.7366673946380615,
+          -0.4902121126651764
+        ],
+        "capital_margin": 2.7570364624261856,
+        "largest_margin": 2.246455281972885,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Bat",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of Maine",
+        "capital": "Augusta",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -0.011891900561749935,
+          -5.636891841888428
+        ],
+        "largest_cue_logp": [
+          -1.3842977285385132,
+          -1.7592977285385132
+        ],
+        "capital_margin": 5.624999941326678,
+        "largest_margin": -0.375,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Augusta",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Bang"
+      },
+      {
+        "country": "US state of Maryland",
+        "capital": "Annapolis",
+        "largest": "Baltimore",
+        "capital_cue_logp": [
+          -0.07400985807180405,
+          -4.509988307952881
+        ],
+        "largest_cue_logp": [
+          -2.6092488765716553,
+          -0.545508086681366
+        ],
+        "capital_margin": 4.435978449881077,
+        "largest_margin": 2.0637407898902893,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Ann",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Baltimore"
+      },
+      {
+        "country": "US state of Michigan",
+        "capital": "Lansing",
+        "largest": "Detroit",
+        "capital_cue_logp": [
+          -0.07416520267724991,
+          -3.32053279876709
+        ],
+        "largest_cue_logp": [
+          -2.7969086170196533,
+          -0.15976595878601074
+        ],
+        "capital_margin": 3.24636759608984,
+        "largest_margin": 2.6371426582336426,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " L",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Detroit"
+      },
+      {
+        "country": "US state of Minnesota",
+        "capital": "St. Paul",
+        "largest": "Minneapolis",
+        "capital_cue_logp": [
+          -2.3745062351226807,
+          -1.1335824728012085
+        ],
+        "largest_cue_logp": [
+          -6.5138840675354,
+          -0.07013462483882904
+        ],
+        "capital_margin": -1.2409237623214722,
+        "largest_margin": 6.443749442696571,
+        "crossover": false,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Saint",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Minneapolis"
+      },
+      {
+        "country": "US state of Missouri",
+        "capital": "Jefferson City",
+        "largest": "Kansas City",
+        "capital_cue_logp": [
+          -0.17629633843898773,
+          -5.146585464477539
+        ],
+        "largest_cue_logp": [
+          -6.794493198394775,
+          -0.6182591319084167
+        ],
+        "capital_margin": 4.970289126038551,
+        "largest_margin": 6.176234066486359,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Jefferson",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Kansas"
+      },
+      {
+        "country": "US state of Montana",
+        "capital": "Helena",
+        "largest": "Billings",
+        "capital_cue_logp": [
+          -0.10866686701774597,
+          -3.108675003051758
+        ],
+        "largest_cue_logp": [
+          -3.973949909210205,
+          -0.9739660620689392
+        ],
+        "capital_margin": 3.000008136034012,
+        "largest_margin": 2.999983847141266,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Helena",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Bill"
+      },
+      {
+        "country": "US state of Nebraska",
+        "capital": "Lincoln",
+        "largest": "Omaha",
+        "capital_cue_logp": [
+          -0.029538635164499283,
+          -4.342038631439209
+        ],
+        "largest_cue_logp": [
+          -0.8895569443702698,
+          -0.7645569443702698
+        ],
+        "capital_margin": 4.31249999627471,
+        "largest_margin": 0.125,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Lincoln",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Omaha"
+      },
+      {
+        "country": "US state of Nevada",
+        "capital": "Carson City",
+        "largest": "Las Vegas",
+        "capital_cue_logp": [
+          -0.2310464084148407,
+          -1.9561675786972046
+        ],
+        "largest_cue_logp": [
+          -3.575084686279297,
+          -0.11036917567253113
+        ],
+        "capital_margin": 1.725121170282364,
+        "largest_margin": 3.4647155106067657,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Carson",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Las"
+      },
+      {
+        "country": "US state of New Hampshire",
+        "capital": "Concord",
+        "largest": "Manchester",
+        "capital_cue_logp": [
+          -0.036253008991479874,
+          -3.661252975463867
+        ],
+        "largest_cue_logp": [
+          -0.3151107132434845,
+          -1.565110683441162
+        ],
+        "capital_margin": 3.6249999664723873,
+        "largest_margin": -1.2499999701976776,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Concord",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Concord"
+      },
+      {
+        "country": "US state of New Jersey",
+        "capital": "Trenton",
+        "largest": "Newark",
+        "capital_cue_logp": [
+          -0.002536703832447529,
+          -8.490376472473145
+        ],
+        "largest_cue_logp": [
+          -2.777034044265747,
+          -0.5647356510162354
+        ],
+        "capital_margin": 8.487839768640697,
+        "largest_margin": 2.2122983932495117,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Trent",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of New Mexico",
+        "capital": "Santa Fe",
+        "largest": "Albuquerque",
+        "capital_cue_logp": [
+          -0.39989256858825684,
+          -1.3922325372695923
+        ],
+        "largest_cue_logp": [
+          -3.0879271030426025,
+          -0.2736799120903015
+        ],
+        "capital_margin": 0.9923399686813354,
+        "largest_margin": 2.814247190952301,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Santa",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Al"
+      },
+      {
+        "country": "US state of New York",
+        "capital": "Albany",
+        "largest": "New York City",
+        "capital_cue_logp": [
+          -0.0320262536406517,
+          -6.92354679107666
+        ],
+        "largest_cue_logp": [
+          -5.0777387619018555,
+          -1.515658974647522
+        ],
+        "capital_margin": 6.8915205374360085,
+        "largest_margin": 3.5620797872543335,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Albany",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " New"
+      },
+      {
+        "country": "US state of North Carolina",
+        "capital": "Raleigh",
+        "largest": "Charlotte",
+        "capital_cue_logp": [
+          -0.17814543843269348,
+          -2.303145408630371
+        ],
+        "largest_cue_logp": [
+          -2.491048812866211,
+          -0.3035489320755005
+        ],
+        "capital_margin": 2.1249999701976776,
+        "largest_margin": 2.1874998807907104,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Raleigh",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Charlotte"
+      },
+      {
+        "country": "US state of North Dakota",
+        "capital": "Bismarck",
+        "largest": "Fargo",
+        "capital_cue_logp": [
+          -0.1266142576932907,
+          -2.2517759799957275
+        ],
+        "largest_cue_logp": [
+          -3.550004482269287,
+          -0.05010930821299553
+        ],
+        "capital_margin": 2.125161722302437,
+        "largest_margin": 3.4998951740562916,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Bismarck",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " F"
+      },
+      {
+        "country": "US state of Oregon",
+        "capital": "Salem",
+        "largest": "Portland",
+        "capital_cue_logp": [
+          -0.003969528712332249,
+          -6.628969669342041
+        ],
+        "largest_cue_logp": [
+          -3.0351150035858154,
+          -0.41011497378349304
+        ],
+        "capital_margin": 6.625000140629709,
+        "largest_margin": 2.6250000298023224,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Salem",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Portland"
+      },
+      {
+        "country": "US state of Pennsylvania",
+        "capital": "Harrisburg",
+        "largest": "Philadelphia",
+        "capital_cue_logp": [
+          -0.04688675329089165,
+          -4.6711907386779785
+        ],
+        "largest_cue_logp": [
+          -3.18829345703125,
+          -0.625062108039856
+        ],
+        "capital_margin": 4.624303985387087,
+        "largest_margin": 2.563231348991394,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Harris",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Philadelphia"
+      },
+      {
+        "country": "US state of South Carolina",
+        "capital": "Columbia",
+        "largest": "Charleston",
+        "capital_cue_logp": [
+          -0.04449561983346939,
+          -4.231995582580566
+        ],
+        "largest_cue_logp": [
+          -0.6656739115715027,
+          -1.2906739711761475
+        ],
+        "capital_margin": 4.187499962747097,
+        "largest_margin": -0.6250000596046448,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Columbia",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Columbia"
+      },
+      {
+        "country": "US state of South Dakota",
+        "capital": "Pierre",
+        "largest": "Sioux Falls",
+        "capital_cue_logp": [
+          -0.016811126843094826,
+          -4.780391216278076
+        ],
+        "largest_cue_logp": [
+          -1.6726351976394653,
+          -0.4350230395793915
+        ],
+        "capital_margin": 4.763580089434981,
+        "largest_margin": 1.2376121580600739,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Pierre",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Sioux"
+      },
+      {
+        "country": "US state of Texas",
+        "capital": "Austin",
+        "largest": "Houston",
+        "capital_cue_logp": [
+          -0.3598264455795288,
+          -3.7973265647888184
+        ],
+        "largest_cue_logp": [
+          -3.1596386432647705,
+          -2.2846386432647705
+        ],
+        "capital_margin": 3.4375001192092896,
+        "largest_margin": 0.875,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Austin",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Dallas"
+      },
+      {
+        "country": "US state of Vermont",
+        "capital": "Montpelier",
+        "largest": "Burlington",
+        "capital_cue_logp": [
+          -0.008201288059353828,
+          -5.255924224853516
+        ],
+        "largest_cue_logp": [
+          -3.857454776763916,
+          -0.03558351844549179
+        ],
+        "capital_margin": 5.247722936794162,
+        "largest_margin": 3.8218712583184242,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Mont",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Bur"
+      },
+      {
+        "country": "US state of Virginia",
+        "capital": "Richmond",
+        "largest": "Virginia Beach",
+        "capital_cue_logp": [
+          -0.5552117824554443,
+          -4.60769510269165
+        ],
+        "largest_cue_logp": [
+          -2.588833808898926,
+          -3.6386356353759766
+        ],
+        "capital_margin": 4.052483320236206,
+        "largest_margin": -1.0498018264770508,
+        "crossover": false,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Richmond",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Virginia"
+      },
+      {
+        "country": "US state of Washington",
+        "capital": "Olympia",
+        "largest": "Seattle",
+        "capital_cue_logp": [
+          -0.773483395576477,
+          -3.398088216781616
+        ],
+        "largest_cue_logp": [
+          -8.632635116577148,
+          -2.069584369659424
+        ],
+        "capital_margin": 2.624604821205139,
+        "largest_margin": 6.563050746917725,
+        "crossover": true,
+        "capital_desired_first_token_top1": false,
+        "capital_first_top_token": " Sp",
+        "largest_desired_first_token_top1": false,
+        "largest_first_top_token": " Sp"
+      },
+      {
+        "country": "US state of Wisconsin",
+        "capital": "Madison",
+        "largest": "Milwaukee",
+        "capital_cue_logp": [
+          -0.03384988382458687,
+          -3.9088499546051025
+        ],
+        "largest_cue_logp": [
+          -1.5787644386291504,
+          -0.328764408826828
+        ],
+        "capital_margin": 3.8750000707805157,
+        "largest_margin": 1.2500000298023224,
+        "crossover": true,
+        "capital_desired_first_token_top1": true,
+        "capital_first_top_token": " Madison",
+        "largest_desired_first_token_top1": true,
+        "largest_first_top_token": " Milwaukee"
+      }
+    ]
+  }
+}

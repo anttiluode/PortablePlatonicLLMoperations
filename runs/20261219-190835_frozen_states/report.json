@@ -1,0 +1,3394 @@
+{
+  "status": "complete",
+  "scope": "frozen native patch, fresh US state operand family, no refitting",
+  "source_compile": "runs\\20261219-172249_city_duel_s0\\contrast_angular_20261219-175800\\compile_native_only_20261219-185728",
+  "source_report_sha256": "79d27c3f4b92983bfc4b7387feff1920cbd89106084f20f9ade9259d1bc06971",
+  "patch_sha256": "c195318f68f438d4fca72012aa4e8ce5f2d90135541b72fe832f554081e8ef7c",
+  "model": "HuggingFaceTB/SmolLM2-1.7B",
+  "revision": null,
+  "block": 15,
+  "indices": [
+    2488,
+    3465
+  ],
+  "planned": 33,
+  "results": {
+    "plain_state": {
+      "excluded_tokenization": [],
+      "language": {
+        "n": 33,
+        "capital": 0.7272727272727273,
+        "largest": 0.7575757575757576,
+        "both": 0.48484848484848486,
+        "capital_margin": 1.519541336223483,
+        "largest_margin": 1.2964004774888356,
+        "selectivity": 2.815941813712319,
+        "capital_first_token_top1": 0.6060606060606061,
+        "largest_first_token_top1": 0.6666666666666666
+      },
+      "bare": {
+        "n": 33,
+        "capital": 0.18181818181818182,
+        "largest": 0.7272727272727273,
+        "both": 0.06060606060606061,
+        "capital_margin": -1.1438255310058594,
+        "largest_margin": 0.9520079872824929,
+        "selectivity": -0.19181754372336648,
+        "capital_first_token_top1": 0.0,
+        "largest_first_token_top1": 0.06060606060606061
+      },
+      "direct": {
+        "n": 33,
+        "capital": 0.8787878787878788,
+        "largest": 0.8484848484848485,
+        "both": 0.7272727272727273,
+        "capital_margin": 2.8815128062710618,
+        "largest_margin": 4.415066749167939,
+        "selectivity": 7.296579555439001,
+        "capital_first_token_top1": 0.21212121212121213,
+        "largest_first_token_top1": 0.42424242424242425
+      },
+      "compiled": {
+        "n": 33,
+        "capital": 0.7272727272727273,
+        "largest": 0.8484848484848485,
+        "both": 0.5757575757575758,
+        "capital_margin": 2.3837578233444328,
+        "largest_margin": 4.108617069058572,
+        "selectivity": 6.492374892403005,
+        "capital_first_token_top1": 0.12121212121212122,
+        "largest_first_token_top1": 0.30303030303030304
+      },
+      "fidelity": {
+        "cosine_mean": 0.9995897620013265,
+        "relative_error_mean": 0.09914701692225493,
+        "relative_error_max": 0.29207572629489914,
+        "positive_norm_ratio_mean": 1.0727132639105017,
+        "positive_norm_ratio_min": 0.8084735720598829,
+        "positive_norm_ratio_max": 1.2917622589774622,
+        "positive_cases": [
+          {
+            "country": "Alabama",
+            "op": "capital",
+            "ratio": 1.1063108264228174,
+            "cosine": 0.9987220764160156,
+            "relative_error": 0.11886793870169117
+          },
+          {
+            "country": "Alaska",
+            "op": "capital",
+            "ratio": 1.0230371337731874,
+            "cosine": 0.9999212622642517,
+            "relative_error": 0.02630670594187912
+          },
+          {
+            "country": "California",
+            "op": "capital",
+            "ratio": 1.0161789782359782,
+            "cosine": 0.999950110912323,
+            "relative_error": 0.019059402982778514
+          },
+          {
+            "country": "Connecticut",
+            "op": "capital",
+            "ratio": 1.0845619314176214,
+            "cosine": 0.9999544620513916,
+            "relative_error": 0.08514462432749234
+          },
+          {
+            "country": "Delaware",
+            "op": "capital",
+            "ratio": 1.0322651382461616,
+            "cosine": 0.9999464750289917,
+            "relative_error": 0.033939895593902356
+          },
+          {
+            "country": "Florida",
+            "op": "capital",
+            "ratio": 1.1220503072725756,
+            "cosine": 0.9998574256896973,
+            "relative_error": 0.12335526772758654
+          },
+          {
+            "country": "Illinois",
+            "op": "capital",
+            "ratio": 1.1878767460399702,
+            "cosine": 0.9995959401130676,
+            "relative_error": 0.19041467365595452
+          },
+          {
+            "country": "Kansas",
+            "op": "capital",
+            "ratio": 1.1907671796811643,
+            "cosine": 0.999847948551178,
+            "relative_error": 0.1917139744630512
+          },
+          {
+            "country": "Kentucky",
+            "op": "capital",
+            "ratio": 1.1148834436673118,
+            "cosine": 0.9999594688415527,
+            "relative_error": 0.11527658339197928
+          },
+          {
+            "country": "Louisiana",
+            "op": "capital",
+            "ratio": 1.0746717481386705,
+            "cosine": 0.9999939799308777,
+            "relative_error": 0.07476045025689142
+          },
+          {
+            "country": "Maine",
+            "op": "capital",
+            "ratio": 1.1762397896092776,
+            "cosine": 0.9991351366043091,
+            "relative_error": 0.18191964503923114
+          },
+          {
+            "country": "Maryland",
+            "op": "capital",
+            "ratio": 0.9813639113476866,
+            "cosine": 0.9999263882637024,
+            "relative_error": 0.022177373764383095
+          },
+          {
+            "country": "Michigan",
+            "op": "capital",
+            "ratio": 1.250636067248554,
+            "cosine": 0.9998223781585693,
+            "relative_error": 0.2515205415892024
+          },
+          {
+            "country": "Minnesota",
+            "op": "capital",
+            "ratio": 1.172513477422481,
+            "cosine": 0.9999020099639893,
+            "relative_error": 0.1731792835482576
+          },
+          {
+            "country": "Missouri",
+            "op": "capital",
+            "ratio": 1.2917622589774622,
+            "cosine": 0.9999292492866516,
+            "relative_error": 0.29207572629489914
+          },
+          {
+            "country": "Montana",
+            "op": "capital",
+            "ratio": 1.1110134793261808,
+            "cosine": 0.9997569918632507,
+            "relative_error": 0.11342043754429318
+          },
+          {
+            "country": "Nebraska",
+            "op": "capital",
+            "ratio": 1.1784495219604114,
+            "cosine": 0.9996939897537231,
+            "relative_error": 0.18045916003210152
+          },
+          {
+            "country": "Nevada",
+            "op": "capital",
+            "ratio": 1.1442176046126749,
+            "cosine": 0.9999914765357971,
+            "relative_error": 0.1442853531707766
+          },
+          {
+            "country": "New Hampshire",
+            "op": "capital",
+            "ratio": 1.0505462126202123,
+            "cosine": 0.9996074438095093,
+            "relative_error": 0.05813468140658509
+          },
+          {
+            "country": "New Jersey",
+            "op": "capital",
+            "ratio": 1.257088168773582,
+            "cosine": 0.9995393753051758,
+            "relative_error": 0.259331550304134
+          },
+          {
+            "country": "New Mexico",
+            "op": "capital",
+            "ratio": 1.1913575324099739,
+            "cosine": 0.9998647570610046,
+            "relative_error": 0.1921988390724393
+          },
+          {
+            "country": "New York",
+            "op": "capital",
+            "ratio": 1.1424178365759172,
+            "cosine": 0.9986730217933655,
+            "relative_error": 0.152692670107664
+          },
+          {
+            "country": "North Carolina",
+            "op": "capital",
+            "ratio": 1.0211359036847292,
+            "cosine": 0.9988794922828674,
+            "relative_error": 0.05229914707047877
+          },
+          {
+            "country": "North Dakota",
+            "op": "capital",
+            "ratio": 1.0538303519508652,
+            "cosine": 0.9998247027397156,
+            "relative_error": 0.05716113835688484
+          },
+          {
+            "country": "Oregon",
+            "op": "capital",
+            "ratio": 0.9246763633242878,
+            "cosine": 0.9996585845947266,
+            "relative_error": 0.07940547122279987
+          },
+          {
+            "country": "Pennsylvania",
+            "op": "capital",
+            "ratio": 1.1539934630037563,
+            "cosine": 0.9997403025627136,
+            "relative_error": 0.15592799497505588
+          },
+          {
+            "country": "South Carolina",
+            "op": "capital",
+            "ratio": 1.0365928137495282,
+            "cosine": 0.9998964667320251,
+            "relative_error": 0.03941641209398843
+          },
+          {
+            "country": "South Dakota",
+            "op": "capital",
+            "ratio": 1.0554538476807638,
+            "cosine": 0.9999658465385437,
+            "relative_error": 0.05610118920521976
+          },
+          {
+            "country": "Texas",
+            "op": "capital",
+            "ratio": 1.0646750605762407,
+            "cosine": 0.9978809356689453,
+            "relative_error": 0.09324733000964507
+          },
+          {
+            "country": "Vermont",
+            "op": "capital",
+            "ratio": 1.1427220169256402,
+            "cosine": 0.9999909400939941,
+            "relative_error": 0.14279471767566698
+          },
+          {
+            "country": "Virginia",
+            "op": "capital",
+            "ratio": 1.1288150271678534,
+            "cosine": 0.9997812509536743,
+            "relative_error": 0.13071841821278815
+          },
+          {
+            "country": "Washington",
+            "op": "capital",
+            "ratio": 1.1577376802584998,
+            "cosine": 0.9990337491035461,
+            "relative_error": 0.16467674303521154
+          },
+          {
+            "country": "Wisconsin",
+            "op": "capital",
+            "ratio": 0.9706673825949774,
+            "cosine": 0.9996216297149658,
+            "relative_error": 0.03993790362936756
+          },
+          {
+            "country": "Alabama",
+            "op": "largest",
+            "ratio": 1.1114021586720855,
+            "cosine": 0.9996709823608398,
+            "relative_error": 0.11463821043334685
+          },
+          {
+            "country": "Alaska",
+            "op": "largest",
+            "ratio": 1.0030290029291862,
+            "cosine": 0.9998985528945923,
+            "relative_error": 0.014585517373327082
+          },
+          {
+            "country": "California",
+            "op": "largest",
+            "ratio": 0.9908061272991124,
+            "cosine": 0.9996656179428101,
+            "relative_error": 0.027338714047945082
+          },
+          {
+            "country": "Connecticut",
+            "op": "largest",
+            "ratio": 0.9789552769263666,
+            "cosine": 0.9998767375946045,
+            "relative_error": 0.02616175325816607
+          },
+          {
+            "country": "Delaware",
+            "op": "largest",
+            "ratio": 0.9316636828565145,
+            "cosine": 0.9999409914016724,
+            "relative_error": 0.06913693532387707
+          },
+          {
+            "country": "Florida",
+            "op": "largest",
+            "ratio": 1.0730887110371385,
+            "cosine": 0.9999551773071289,
+            "relative_error": 0.07374520492890868
+          },
+          {
+            "country": "Illinois",
+            "op": "largest",
+            "ratio": 1.1256917361062977,
+            "cosine": 0.9999449849128723,
+            "relative_error": 0.12618383864222246
+          },
+          {
+            "country": "Kansas",
+            "op": "largest",
+            "ratio": 1.0604955982270268,
+            "cosine": 0.9998843669891357,
+            "relative_error": 0.062491546075754106
+          },
+          {
+            "country": "Kentucky",
+            "op": "largest",
+            "ratio": 1.008233570015164,
+            "cosine": 0.9998561143875122,
+            "relative_error": 0.018924270482872377
+          },
+          {
+            "country": "Louisiana",
+            "op": "largest",
+            "ratio": 0.9904200077854989,
+            "cosine": 0.9998892545700073,
+            "relative_error": 0.01764647561025763
+          },
+          {
+            "country": "Maine",
+            "op": "largest",
+            "ratio": 1.0628077925249744,
+            "cosine": 0.999896764755249,
+            "relative_error": 0.06453071017486449
+          },
+          {
+            "country": "Maryland",
+            "op": "largest",
+            "ratio": 0.9233707907477308,
+            "cosine": 0.9999449253082275,
+            "relative_error": 0.07729225723616473
+          },
+          {
+            "country": "Michigan",
+            "op": "largest",
+            "ratio": 1.1698661855546706,
+            "cosine": 0.9999791383743286,
+            "relative_error": 0.17000981023346085
+          },
+          {
+            "country": "Minnesota",
+            "op": "largest",
+            "ratio": 1.0546565792461655,
+            "cosine": 0.9995941519737244,
+            "relative_error": 0.06199660365236875
+          },
+          {
+            "country": "Missouri",
+            "op": "largest",
+            "ratio": 1.2598639020747902,
+            "cosine": 0.9992344379425049,
+            "relative_error": 0.26354952379820434
+          },
+          {
+            "country": "Montana",
+            "op": "largest",
+            "ratio": 1.0904966952650346,
+            "cosine": 0.9999818205833435,
+            "relative_error": 0.09071567556873217
+          },
+          {
+            "country": "Nebraska",
+            "op": "largest",
+            "ratio": 1.0547530302388062,
+            "cosine": 0.999962568283081,
+            "relative_error": 0.055472277754877536
+          },
+          {
+            "country": "Nevada",
+            "op": "largest",
+            "ratio": 1.1083530661686416,
+            "cosine": 0.9999903440475464,
+            "relative_error": 0.10845254768933608
+          },
+          {
+            "country": "New Hampshire",
+            "op": "largest",
+            "ratio": 0.9638315088458813,
+            "cosine": 0.999660849571228,
+            "relative_error": 0.04429698862015022
+          },
+          {
+            "country": "New Jersey",
+            "op": "largest",
+            "ratio": 1.0690564915672698,
+            "cosine": 0.9977809190750122,
+            "relative_error": 0.09753838686398485
+          },
+          {
+            "country": "New Mexico",
+            "op": "largest",
+            "ratio": 1.1462132888010932,
+            "cosine": 0.9987289905548096,
+            "relative_error": 0.15585976856600092
+          },
+          {
+            "country": "New York",
+            "op": "largest",
+            "ratio": 1.0610875569910194,
+            "cosine": 0.9986886382102966,
+            "relative_error": 0.0807140126568525
+          },
+          {
+            "country": "North Carolina",
+            "op": "largest",
+            "ratio": 0.9859293042622819,
+            "cosine": 0.9998409748077393,
+            "relative_error": 0.02262092635235704
+          },
+          {
+            "country": "North Dakota",
+            "op": "largest",
+            "ratio": 0.978640049418249,
+            "cosine": 0.9998335242271423,
+            "relative_error": 0.027966468870258058
+          },
+          {
+            "country": "Oregon",
+            "op": "largest",
+            "ratio": 0.8084735720598829,
+            "cosine": 0.998185396194458,
+            "relative_error": 0.19903942910268285
+          },
+          {
+            "country": "Pennsylvania",
+            "op": "largest",
+            "ratio": 1.0506014303145785,
+            "cosine": 0.9999085664749146,
+            "relative_error": 0.05246681565207129
+          },
+          {
+            "country": "South Carolina",
+            "op": "largest",
+            "ratio": 0.992538563831046,
+            "cosine": 0.9999890923500061,
+            "relative_error": 0.008803937088498992
+          },
+          {
+            "country": "South Dakota",
+            "op": "largest",
+            "ratio": 1.020230832363652,
+            "cosine": 0.9996494054794312,
+            "relative_error": 0.03353990906995895
+          },
+          {
+            "country": "Texas",
+            "op": "largest",
+            "ratio": 0.9984143961678769,
+            "cosine": 0.9988842010498047,
+            "relative_error": 0.047230717269324096
+          },
+          {
+            "country": "Vermont",
+            "op": "largest",
+            "ratio": 1.0708771749725137,
+            "cosine": 0.9999932050704956,
+            "relative_error": 0.07098114640787369
+          },
+          {
+            "country": "Virginia",
+            "op": "largest",
+            "ratio": 1.0618636877158774,
+            "cosine": 0.9994834661483765,
+            "relative_error": 0.0701737834947634
+          },
+          {
+            "country": "Washington",
+            "op": "largest",
+            "ratio": 1.0639713049356507,
+            "cosine": 0.9990071058273315,
+            "relative_error": 0.07877489542640331
+          },
+          {
+            "country": "Wisconsin",
+            "op": "largest",
+            "ratio": 0.9188831374740084,
+            "cosine": 0.9982577562332153,
+            "relative_error": 0.09890281473867935
+          }
+        ],
+        "negative_norm_ratio_mean": 0.12120165675878525,
+        "negative_norm_ratio_max": 0.41583168506622314,
+        "negative_cases": [
+          {
+            "country": "Alabama",
+            "cue": "absent",
+            "ratio": 0.053744298929880974
+          },
+          {
+            "country": "Alabama",
+            "cue": "drask",
+            "ratio": 0.19513545093459475
+          },
+          {
+            "country": "Alabama",
+            "cue": "plim",
+            "ratio": 0.1748825040163143
+          },
+          {
+            "country": "Alaska",
+            "cue": "absent",
+            "ratio": 0.017832711510715703
+          },
+          {
+            "country": "Alaska",
+            "cue": "drask",
+            "ratio": 0.1311765754131345
+          },
+          {
+            "country": "Alaska",
+            "cue": "plim",
+            "ratio": 0.04207821339734053
+          },
+          {
+            "country": "California",
+            "cue": "absent",
+            "ratio": 0.03355767074160153
+          },
+          {
+            "country": "California",
+            "cue": "drask",
+            "ratio": 0.02934855748699971
+          },
+          {
+            "country": "California",
+            "cue": "plim",
+            "ratio": 0.0042216032820853394
+          },
+          {
+            "country": "Connecticut",
+            "cue": "absent",
+            "ratio": 0.04603849812679496
+          },
+          {
+            "country": "Connecticut",
+            "cue": "drask",
+            "ratio": 0.08827188109774715
+          },
+          {
+            "country": "Connecticut",
+            "cue": "plim",
+            "ratio": 0.03678764971518316
+          },
+          {
+            "country": "Delaware",
+            "cue": "absent",
+            "ratio": 0.014887194375984443
+          },
+          {
+            "country": "Delaware",
+            "cue": "drask",
+            "ratio": 0.041271793895119036
+          },
+          {
+            "country": "Delaware",
+            "cue": "plim",
+            "ratio": 0.029099774474706245
+          },
+          {
+            "country": "Florida",
+            "cue": "absent",
+            "ratio": 0.09106640933959133
+          },
+          {
+            "country": "Florida",
+            "cue": "drask",
+            "ratio": 0.17675033853761116
+          },
+          {
+            "country": "Florida",
+            "cue": "plim",
+            "ratio": 0.16904219057163
+          },
+          {
+            "country": "Illinois",
+            "cue": "absent",
+            "ratio": 0.028225953686744024
+          },
+          {
+            "country": "Illinois",
+            "cue": "drask",
+            "ratio": 0.16309512997898917
+          },
+          {
+            "country": "Illinois",
+            "cue": "plim",
+            "ratio": 0.16719919306490216
+          },
+          {
+            "country": "Kansas",
+            "cue": "absent",
+            "ratio": 0.022826284315521528
+          },
+          {
+            "country": "Kansas",
+            "cue": "drask",
+            "ratio": 0.2732898116017518
+          },
+          {
+            "country": "Kansas",
+            "cue": "plim",
+            "ratio": 0.21883128920802328
+          },
+          {
+            "country": "Kentucky",
+            "cue": "absent",
+            "ratio": 0.014239772403481281
+          },
+          {
+            "country": "Kentucky",
+            "cue": "drask",
+            "ratio": 0.12737973709486927
+          },
+          {
+            "country": "Kentucky",
+            "cue": "plim",
+            "ratio": 0.12254000423815696
+          },
+          {
+            "country": "Louisiana",
+            "cue": "absent",
+            "ratio": 0.015469692262367506
+          },
+          {
+            "country": "Louisiana",
+            "cue": "drask",
+            "ratio": 0.06669218897477901
+          },
+          {
+            "country": "Louisiana",
+            "cue": "plim",
+            "ratio": 0.038628862467853624
+          },
+          {
+            "country": "Maine",
+            "cue": "absent",
+            "ratio": 0.01913296823442064
+          },
+          {
+            "country": "Maine",
+            "cue": "drask",
+            "ratio": 0.2941692624597809
+          },
+          {
+            "country": "Maine",
+            "cue": "plim",
+            "ratio": 0.26995010438828176
+          },
+          {
+            "country": "Maryland",
+            "cue": "absent",
+            "ratio": 0.047121183903242686
+          },
+          {
+            "country": "Maryland",
+            "cue": "drask",
+            "ratio": 0.011906819271525941
+          },
+          {
+            "country": "Maryland",
+            "cue": "plim",
+            "ratio": 0.026117224506013885
+          },
+          {
+            "country": "Michigan",
+            "cue": "absent",
+            "ratio": 0.07496699797943734
+          },
+          {
+            "country": "Michigan",
+            "cue": "drask",
+            "ratio": 0.16419867364620586
+          },
+          {
+            "country": "Michigan",
+            "cue": "plim",
+            "ratio": 0.15715424613080925
+          },
+          {
+            "country": "Minnesota",
+            "cue": "absent",
+            "ratio": 0.03321189008484532
+          },
+          {
+            "country": "Minnesota",
+            "cue": "drask",
+            "ratio": 0.15441667397473063
+          },
+          {
+            "country": "Minnesota",
+            "cue": "plim",
+            "ratio": 0.11303023645149958
+          },
+          {
+            "country": "Missouri",
+            "cue": "absent",
+            "ratio": 0.07149081722256327
+          },
+          {
+            "country": "Missouri",
+            "cue": "drask",
+            "ratio": 0.41583164883759133
+          },
+          {
+            "country": "Missouri",
+            "cue": "plim",
+            "ratio": 0.36974551500733044
+          },
+          {
+            "country": "Montana",
+            "cue": "absent",
+            "ratio": 0.06660230108828255
+          },
+          {
+            "country": "Montana",
+            "cue": "drask",
+            "ratio": 0.24770232908258882
+          },
+          {
+            "country": "Montana",
+            "cue": "plim",
+            "ratio": 0.20242263100914012
+          },
+          {
+            "country": "Nebraska",
+            "cue": "absent",
+            "ratio": 0.09265923569198108
+          },
+          {
+            "country": "Nebraska",
+            "cue": "drask",
+            "ratio": 0.23067667262859046
+          },
+          {
+            "country": "Nebraska",
+            "cue": "plim",
+            "ratio": 0.23485805555148107
+          },
+          {
+            "country": "Nevada",
+            "cue": "absent",
+            "ratio": 0.04402476890133219
+          },
+          {
+            "country": "Nevada",
+            "cue": "drask",
+            "ratio": 0.17559738091470745
+          },
+          {
+            "country": "Nevada",
+            "cue": "plim",
+            "ratio": 0.11748392928124332
+          },
+          {
+            "country": "New Hampshire",
+            "cue": "absent",
+            "ratio": 0.02422111674967691
+          },
+          {
+            "country": "New Hampshire",
+            "cue": "drask",
+            "ratio": 0.12487949496648641
+          },
+          {
+            "country": "New Hampshire",
+            "cue": "plim",
+            "ratio": 0.05821121974552541
+          },
+          {
+            "country": "New Jersey",
+            "cue": "absent",
+            "ratio": 0.10542058480324247
+          },
+          {
+            "country": "New Jersey",
+            "cue": "drask",
+            "ratio": 0.1723123671479794
+          },
+          {
+            "country": "New Jersey",
+            "cue": "plim",
+            "ratio": 0.20842108211569543
+          },
+          {
+            "country": "New Mexico",
+            "cue": "absent",
+            "ratio": 0.054713231829786296
+          },
+          {
+            "country": "New Mexico",
+            "cue": "drask",
+            "ratio": 0.2966054484971864
+          },
+          {
+            "country": "New Mexico",
+            "cue": "plim",
+            "ratio": 0.2608863105553723
+          },
+          {
+            "country": "New York",
+            "cue": "absent",
+            "ratio": 0.15770345624092538
+          },
+          {
+            "country": "New York",
+            "cue": "drask",
+            "ratio": 0.17582181129923438
+          },
+          {
+            "country": "New York",
+            "cue": "plim",
+            "ratio": 0.18834260547200782
+          },
+          {
+            "country": "North Carolina",
+            "cue": "absent",
+            "ratio": 0.05740726118833386
+          },
+          {
+            "country": "North Carolina",
+            "cue": "drask",
+            "ratio": 0.1550374432948851
+          },
+          {
+            "country": "North Carolina",
+            "cue": "plim",
+            "ratio": 0.17676565686387413
+          },
+          {
+            "country": "North Dakota",
+            "cue": "absent",
+            "ratio": 0.07658199559352351
+          },
+          {
+            "country": "North Dakota",
+            "cue": "drask",
+            "ratio": 0.20336282254179355
+          },
+          {
+            "country": "North Dakota",
+            "cue": "plim",
+            "ratio": 0.20859950550674325
+          },
+          {
+            "country": "Oregon",
+            "cue": "absent",
+            "ratio": 0.10750363660706512
+          },
+          {
+            "country": "Oregon",
+            "cue": "drask",
+            "ratio": 0.05701267124666417
+          },
+          {
+            "country": "Oregon",
+            "cue": "plim",
+            "ratio": 0.0779480443984912
+          },
+          {
+            "country": "Pennsylvania",
+            "cue": "absent",
+            "ratio": 0.004842478663444044
+          },
+          {
+            "country": "Pennsylvania",
+            "cue": "drask",
+            "ratio": 0.1263337346786829
+          },
+          {
+            "country": "Pennsylvania",
+            "cue": "plim",
+            "ratio": 0.15425107220481638
+          },
+          {
+            "country": "South Carolina",
+            "cue": "absent",
+            "ratio": 0.04817758275563218
+          },
+          {
+            "country": "South Carolina",
+            "cue": "drask",
+            "ratio": 0.1870121087077897
+          },
+          {
+            "country": "South Carolina",
+            "cue": "plim",
+            "ratio": 0.14271332966941855
+          },
+          {
+            "country": "South Dakota",
+            "cue": "absent",
+            "ratio": 0.0931357552725471
+          },
+          {
+            "country": "South Dakota",
+            "cue": "drask",
+            "ratio": 0.2506504437009118
+          },
+          {
+            "country": "South Dakota",
+            "cue": "plim",
+            "ratio": 0.21955361721078714
+          },
+          {
+            "country": "Texas",
+            "cue": "absent",
+            "ratio": 0.00940827656059935
+          },
+          {
+            "country": "Texas",
+            "cue": "drask",
+            "ratio": 0.14962648511043083
+          },
+          {
+            "country": "Texas",
+            "cue": "plim",
+            "ratio": 0.11936803139689924
+          },
+          {
+            "country": "Vermont",
+            "cue": "absent",
+            "ratio": 0.010461027882838782
+          },
+          {
+            "country": "Vermont",
+            "cue": "drask",
+            "ratio": 0.1358701729977387
+          },
+          {
+            "country": "Vermont",
+            "cue": "plim",
+            "ratio": 0.09935251853569492
+          },
+          {
+            "country": "Virginia",
+            "cue": "absent",
+            "ratio": 0.016686497917487848
+          },
+          {
+            "country": "Virginia",
+            "cue": "drask",
+            "ratio": 0.18747457131833
+          },
+          {
+            "country": "Virginia",
+            "cue": "plim",
+            "ratio": 0.0934771341861454
+          },
+          {
+            "country": "Washington",
+            "cue": "absent",
+            "ratio": 0.1899684546508363
+          },
+          {
+            "country": "Washington",
+            "cue": "drask",
+            "ratio": 0.25662277042931575
+          },
+          {
+            "country": "Washington",
+            "cue": "plim",
+            "ratio": 0.20974750873040568
+          },
+          {
+            "country": "Wisconsin",
+            "cue": "absent",
+            "ratio": 0.02670090410113986
+          },
+          {
+            "country": "Wisconsin",
+            "cue": "drask",
+            "ratio": 0.02600874299323112
+          },
+          {
+            "country": "Wisconsin",
+            "cue": "plim",
+            "ratio": 0.025680214959029588
+          }
+        ]
+      },
+      "novel_wrong_cues": {
+        "max": 0.6853774189949036,
+        "mean": 0.38651150465011597,
+        "cases": [
+          {
+            "operand": "Alabama",
+            "cue": "dax",
+            "ratio": 0.5202054381370544
+          },
+          {
+            "operand": "Alabama",
+            "cue": "flim",
+            "ratio": 0.4713670611381531
+          },
+          {
+            "operand": "Alabama",
+            "cue": "narg",
+            "ratio": 0.11444474756717682
+          },
+          {
+            "operand": "Alabama",
+            "cue": "zib",
+            "ratio": 0.4079728424549103
+          },
+          {
+            "operand": "Alaska",
+            "cue": "dax",
+            "ratio": 0.43904346227645874
+          },
+          {
+            "operand": "Alaska",
+            "cue": "flim",
+            "ratio": 0.4814743995666504
+          },
+          {
+            "operand": "Alaska",
+            "cue": "narg",
+            "ratio": 0.09109656512737274
+          },
+          {
+            "operand": "Alaska",
+            "cue": "zib",
+            "ratio": 0.42105332016944885
+          },
+          {
+            "operand": "California",
+            "cue": "dax",
+            "ratio": 0.29332923889160156
+          },
+          {
+            "operand": "California",
+            "cue": "flim",
+            "ratio": 0.37925201654434204
+          },
+          {
+            "operand": "California",
+            "cue": "narg",
+            "ratio": 0.009843183681368828
+          },
+          {
+            "operand": "California",
+            "cue": "zib",
+            "ratio": 0.33539697527885437
+          },
+          {
+            "operand": "Connecticut",
+            "cue": "dax",
+            "ratio": 0.47769224643707275
+          },
+          {
+            "operand": "Connecticut",
+            "cue": "flim",
+            "ratio": 0.3269982933998108
+          },
+          {
+            "operand": "Connecticut",
+            "cue": "narg",
+            "ratio": 0.1326669454574585
+          },
+          {
+            "operand": "Connecticut",
+            "cue": "zib",
+            "ratio": 0.40692993998527527
+          },
+          {
+            "operand": "Delaware",
+            "cue": "dax",
+            "ratio": 0.5407335162162781
+          },
+          {
+            "operand": "Delaware",
+            "cue": "flim",
+            "ratio": 0.30962806940078735
+          },
+          {
+            "operand": "Delaware",
+            "cue": "narg",
+            "ratio": 0.026595724746584892
+          },
+          {
+            "operand": "Delaware",
+            "cue": "zib",
+            "ratio": 0.33186835050582886
+          },
+          {
+            "operand": "Florida",
+            "cue": "dax",
+            "ratio": 0.5272692441940308
+          },
+          {
+            "operand": "Florida",
+            "cue": "flim",
+            "ratio": 0.44797396659851074
+          },
+          {
+            "operand": "Florida",
+            "cue": "narg",
+            "ratio": 0.15076395869255066
+          },
+          {
+            "operand": "Florida",
+            "cue": "zib",
+            "ratio": 0.42431387305259705
+          },
+          {
+            "operand": "Illinois",
+            "cue": "dax",
+            "ratio": 0.5790660977363586
+          },
+          {
+            "operand": "Illinois",
+            "cue": "flim",
+            "ratio": 0.460804283618927
+          },
+          {
+            "operand": "Illinois",
+            "cue": "narg",
+            "ratio": 0.13672968745231628
+          },
+          {
+            "operand": "Illinois",
+            "cue": "zib",
+            "ratio": 0.5257687568664551
+          },
+          {
+            "operand": "Kansas",
+            "cue": "dax",
+            "ratio": 0.5539302825927734
+          },
+          {
+            "operand": "Kansas",
+            "cue": "flim",
+            "ratio": 0.4320986270904541
+          },
+          {
+            "operand": "Kansas",
+            "cue": "narg",
+            "ratio": 0.18996518850326538
+          },
+          {
+            "operand": "Kansas",
+            "cue": "zib",
+            "ratio": 0.4503702223300934
+          },
+          {
+            "operand": "Kentucky",
+            "cue": "dax",
+            "ratio": 0.4834873676300049
+          },
+          {
+            "operand": "Kentucky",
+            "cue": "flim",
+            "ratio": 0.41372743248939514
+          },
+          {
+            "operand": "Kentucky",
+            "cue": "narg",
+            "ratio": 0.1502247452735901
+          },
+          {
+            "operand": "Kentucky",
+            "cue": "zib",
+            "ratio": 0.4384750425815582
+          },
+          {
+            "operand": "Louisiana",
+            "cue": "dax",
+            "ratio": 0.4663558006286621
+          },
+          {
+            "operand": "Louisiana",
+            "cue": "flim",
+            "ratio": 0.34254080057144165
+          },
+          {
+            "operand": "Louisiana",
+            "cue": "narg",
+            "ratio": 0.061164963990449905
+          },
+          {
+            "operand": "Louisiana",
+            "cue": "zib",
+            "ratio": 0.3632276952266693
+          },
+          {
+            "operand": "Maine",
+            "cue": "dax",
+            "ratio": 0.5445596575737
+          },
+          {
+            "operand": "Maine",
+            "cue": "flim",
+            "ratio": 0.5917786359786987
+          },
+          {
+            "operand": "Maine",
+            "cue": "narg",
+            "ratio": 0.15810544788837433
+          },
+          {
+            "operand": "Maine",
+            "cue": "zib",
+            "ratio": 0.49604225158691406
+          },
+          {
+            "operand": "Maryland",
+            "cue": "dax",
+            "ratio": 0.3602865934371948
+          },
+          {
+            "operand": "Maryland",
+            "cue": "flim",
+            "ratio": 0.3065994679927826
+          },
+          {
+            "operand": "Maryland",
+            "cue": "narg",
+            "ratio": 0.04435967653989792
+          },
+          {
+            "operand": "Maryland",
+            "cue": "zib",
+            "ratio": 0.3248518109321594
+          },
+          {
+            "operand": "Michigan",
+            "cue": "dax",
+            "ratio": 0.5745488405227661
+          },
+          {
+            "operand": "Michigan",
+            "cue": "flim",
+            "ratio": 0.4287855327129364
+          },
+          {
+            "operand": "Michigan",
+            "cue": "narg",
+            "ratio": 0.14961500465869904
+          },
+          {
+            "operand": "Michigan",
+            "cue": "zib",
+            "ratio": 0.4495079219341278
+          },
+          {
+            "operand": "Minnesota",
+            "cue": "dax",
+            "ratio": 0.5166065096855164
+          },
+          {
+            "operand": "Minnesota",
+            "cue": "flim",
+            "ratio": 0.4394166171550751
+          },
+          {
+            "operand": "Minnesota",
+            "cue": "narg",
+            "ratio": 0.11506109684705734
+          },
+          {
+            "operand": "Minnesota",
+            "cue": "zib",
+            "ratio": 0.43112802505493164
+          },
+          {
+            "operand": "Missouri",
+            "cue": "dax",
+            "ratio": 0.6853774189949036
+          },
+          {
+            "operand": "Missouri",
+            "cue": "flim",
+            "ratio": 0.6548986434936523
+          },
+          {
+            "operand": "Missouri",
+            "cue": "narg",
+            "ratio": 0.3701489567756653
+          },
+          {
+            "operand": "Missouri",
+            "cue": "zib",
+            "ratio": 0.6764011383056641
+          },
+          {
+            "operand": "Montana",
+            "cue": "dax",
+            "ratio": 0.5192734599113464
+          },
+          {
+            "operand": "Montana",
+            "cue": "flim",
+            "ratio": 0.40507903695106506
+          },
+          {
+            "operand": "Montana",
+            "cue": "narg",
+            "ratio": 0.08418555557727814
+          },
+          {
+            "operand": "Montana",
+            "cue": "zib",
+            "ratio": 0.4659062325954437
+          },
+          {
+            "operand": "Nebraska",
+            "cue": "dax",
+            "ratio": 0.5696401000022888
+          },
+          {
+            "operand": "Nebraska",
+            "cue": "flim",
+            "ratio": 0.48586776852607727
+          },
+          {
+            "operand": "Nebraska",
+            "cue": "narg",
+            "ratio": 0.23718389868736267
+          },
+          {
+            "operand": "Nebraska",
+            "cue": "zib",
+            "ratio": 0.500163197517395
+          },
+          {
+            "operand": "Nevada",
+            "cue": "dax",
+            "ratio": 0.5393477082252502
+          },
+          {
+            "operand": "Nevada",
+            "cue": "flim",
+            "ratio": 0.4726356565952301
+          },
+          {
+            "operand": "Nevada",
+            "cue": "narg",
+            "ratio": 0.11961904168128967
+          },
+          {
+            "operand": "Nevada",
+            "cue": "zib",
+            "ratio": 0.46909210085868835
+          },
+          {
+            "operand": "New Hampshire",
+            "cue": "dax",
+            "ratio": 0.49006474018096924
+          },
+          {
+            "operand": "New Hampshire",
+            "cue": "flim",
+            "ratio": 0.37099266052246094
+          },
+          {
+            "operand": "New Hampshire",
+            "cue": "narg",
+            "ratio": 0.19672492146492004
+          },
+          {
+            "operand": "New Hampshire",
+            "cue": "zib",
+            "ratio": 0.42635616660118103
+          },
+          {
+            "operand": "New Jersey",
+            "cue": "dax",
+            "ratio": 0.5717799067497253
+          },
+          {
+            "operand": "New Jersey",
+            "cue": "flim",
+            "ratio": 0.452872097492218
+          },
+          {
+            "operand": "New Jersey",
+            "cue": "narg",
+            "ratio": 0.32182762026786804
+          },
+          {
+            "operand": "New Jersey",
+            "cue": "zib",
+            "ratio": 0.5269702672958374
+          },
+          {
+            "operand": "New Mexico",
+            "cue": "dax",
+            "ratio": 0.6629375219345093
+          },
+          {
+            "operand": "New Mexico",
+            "cue": "flim",
+            "ratio": 0.5258834958076477
+          },
+          {
+            "operand": "New Mexico",
+            "cue": "narg",
+            "ratio": 0.3037489652633667
+          },
+          {
+            "operand": "New Mexico",
+            "cue": "zib",
+            "ratio": 0.6292165517807007
+          },
+          {
+            "operand": "New York",
+            "cue": "dax",
+            "ratio": 0.4358595013618469
+          },
+          {
+            "operand": "New York",
+            "cue": "flim",
+            "ratio": 0.4341348111629486
+          },
+          {
+            "operand": "New York",
+            "cue": "narg",
+            "ratio": 0.26930931210517883
+          },
+          {
+            "operand": "New York",
+            "cue": "zib",
+            "ratio": 0.45632827281951904
+          },
+          {
+            "operand": "North Carolina",
+            "cue": "dax",
+            "ratio": 0.5777323246002197
+          },
+          {
+            "operand": "North Carolina",
+            "cue": "flim",
+            "ratio": 0.4858449399471283
+          },
+          {
+            "operand": "North Carolina",
+            "cue": "narg",
+            "ratio": 0.23354756832122803
+          },
+          {
+            "operand": "North Carolina",
+            "cue": "zib",
+            "ratio": 0.4135698080062866
+          },
+          {
+            "operand": "North Dakota",
+            "cue": "dax",
+            "ratio": 0.5938865542411804
+          },
+          {
+            "operand": "North Dakota",
+            "cue": "flim",
+            "ratio": 0.47944092750549316
+          },
+          {
+            "operand": "North Dakota",
+            "cue": "narg",
+            "ratio": 0.27448466420173645
+          },
+          {
+            "operand": "North Dakota",
+            "cue": "zib",
+            "ratio": 0.47194716334342957
+          },
+          {
+            "operand": "Oregon",
+            "cue": "dax",
+            "ratio": 0.4058079719543457
+          },
+          {
+            "operand": "Oregon",
+            "cue": "flim",
+            "ratio": 0.20381250977516174
+          },
+          {
+            "operand": "Oregon",
+            "cue": "narg",
+            "ratio": 0.0353856235742569
+          },
+          {
+            "operand": "Oregon",
+            "cue": "zib",
+            "ratio": 0.29646438360214233
+          },
+          {
+            "operand": "Pennsylvania",
+            "cue": "dax",
+            "ratio": 0.5518196225166321
+          },
+          {
+            "operand": "Pennsylvania",
+            "cue": "flim",
+            "ratio": 0.42939379811286926
+          },
+          {
+            "operand": "Pennsylvania",
+            "cue": "narg",
+            "ratio": 0.14410154521465302
+          },
+          {
+            "operand": "Pennsylvania",
+            "cue": "zib",
+            "ratio": 0.46433764696121216
+          },
+          {
+            "operand": "South Carolina",
+            "cue": "dax",
+            "ratio": 0.5294764041900635
+          },
+          {
+            "operand": "South Carolina",
+            "cue": "flim",
+            "ratio": 0.42353591322898865
+          },
+          {
+            "operand": "South Carolina",
+            "cue": "narg",
+            "ratio": 0.2585619390010834
+          },
+          {
+            "operand": "South Carolina",
+            "cue": "zib",
+            "ratio": 0.4105648100376129
+          },
+          {
+            "operand": "South Dakota",
+            "cue": "dax",
+            "ratio": 0.5857980251312256
+          },
+          {
+            "operand": "South Dakota",
+            "cue": "flim",
+            "ratio": 0.47728243470191956
+          },
+          {
+            "operand": "South Dakota",
+            "cue": "narg",
+            "ratio": 0.30292314291000366
+          },
+          {
+            "operand": "South Dakota",
+            "cue": "zib",
+            "ratio": 0.4733065664768219
+          },
+          {
+            "operand": "Texas",
+            "cue": "dax",
+            "ratio": 0.48436257243156433
+          },
+          {
+            "operand": "Texas",
+            "cue": "flim",
+            "ratio": 0.47980940341949463
+          },
+          {
+            "operand": "Texas",
+            "cue": "narg",
+            "ratio": 0.07107312977313995
+          },
+          {
+            "operand": "Texas",
+            "cue": "zib",
+            "ratio": 0.41282975673675537
+          },
+          {
+            "operand": "Vermont",
+            "cue": "dax",
+            "ratio": 0.4815066456794739
+          },
+          {
+            "operand": "Vermont",
+            "cue": "flim",
+            "ratio": 0.42328378558158875
+          },
+          {
+            "operand": "Vermont",
+            "cue": "narg",
+            "ratio": 0.11110402643680573
+          },
+          {
+            "operand": "Vermont",
+            "cue": "zib",
+            "ratio": 0.47328370809555054
+          },
+          {
+            "operand": "Virginia",
+            "cue": "dax",
+            "ratio": 0.5102109909057617
+          },
+          {
+            "operand": "Virginia",
+            "cue": "flim",
+            "ratio": 0.42531025409698486
+          },
+          {
+            "operand": "Virginia",
+            "cue": "narg",
+            "ratio": 0.09818798303604126
+          },
+          {
+            "operand": "Virginia",
+            "cue": "zib",
+            "ratio": 0.42485472559928894
+          },
+          {
+            "operand": "Washington",
+            "cue": "dax",
+            "ratio": 0.5872511863708496
+          },
+          {
+            "operand": "Washington",
+            "cue": "flim",
+            "ratio": 0.5390821695327759
+          },
+          {
+            "operand": "Washington",
+            "cue": "narg",
+            "ratio": 0.12601971626281738
+          },
+          {
+            "operand": "Washington",
+            "cue": "zib",
+            "ratio": 0.541877269744873
+          },
+          {
+            "operand": "Wisconsin",
+            "cue": "dax",
+            "ratio": 0.32019633054733276
+          },
+          {
+            "operand": "Wisconsin",
+            "cue": "flim",
+            "ratio": 0.30467742681503296
+          },
+          {
+            "operand": "Wisconsin",
+            "cue": "narg",
+            "ratio": 0.021003037691116333
+          },
+          {
+            "operand": "Wisconsin",
+            "cue": "zib",
+            "ratio": 0.2836352586746216
+          }
+        ]
+      }
+    },
+    "typed_state": {
+      "excluded_tokenization": [],
+      "language": {
+        "n": 33,
+        "capital": 0.45454545454545453,
+        "largest": 0.7575757575757576,
+        "both": 0.21212121212121213,
+        "capital_margin": 0.08644201854864757,
+        "largest_margin": 1.5582255973960415,
+        "selectivity": 1.644667615944689,
+        "capital_first_token_top1": 0.3333333333333333,
+        "largest_first_token_top1": 0.6666666666666666
+      },
+      "bare": {
+        "n": 33,
+        "capital": 0.2727272727272727,
+        "largest": 0.7575757575757576,
+        "both": 0.06060606060606061,
+        "capital_margin": -1.081915234074448,
+        "largest_margin": 0.8909556793444084,
+        "selectivity": -0.19095955473003964,
+        "capital_first_token_top1": 0.0,
+        "largest_first_token_top1": 0.030303030303030304
+      },
+      "direct": {
+        "n": 33,
+        "capital": 0.9090909090909091,
+        "largest": 0.9696969696969697,
+        "both": 0.8787878787878788,
+        "capital_margin": 4.21799695494613,
+        "largest_margin": 5.080014402441906,
+        "selectivity": 9.298011357388036,
+        "capital_first_token_top1": 0.5757575757575758,
+        "largest_first_token_top1": 0.6060606060606061
+      },
+      "compiled": {
+        "n": 33,
+        "capital": 0.9696969696969697,
+        "largest": 0.8484848484848485,
+        "both": 0.8181818181818182,
+        "capital_margin": 3.9094840296134916,
+        "largest_margin": 2.3858898872453156,
+        "selectivity": 6.295373916858807,
+        "capital_first_token_top1": 0.9393939393939394,
+        "largest_first_token_top1": 0.8181818181818182
+      },
+      "fidelity": {
+        "cosine_mean": 0.9997822922287565,
+        "relative_error_mean": 0.25253148450392454,
+        "relative_error_max": 0.3760784844985845,
+        "positive_norm_ratio_mean": 0.7482714097213595,
+        "positive_norm_ratio_min": 0.6242690950603725,
+        "positive_norm_ratio_max": 0.8999359342425111,
+        "positive_cases": [
+          {
+            "country": "US state of Alabama",
+            "op": "capital",
+            "ratio": 0.6826516047314245,
+            "cosine": 0.9993126392364502,
+            "relative_error": 0.3188236339487909
+          },
+          {
+            "country": "US state of Alaska",
+            "op": "capital",
+            "ratio": 0.678141122600425,
+            "cosine": 0.9999811053276062,
+            "relative_error": 0.32189880364304335
+          },
+          {
+            "country": "US state of California",
+            "op": "capital",
+            "ratio": 0.7143690434135127,
+            "cosine": 0.9999797344207764,
+            "relative_error": 0.2856816618866652
+          },
+          {
+            "country": "US state of Connecticut",
+            "op": "capital",
+            "ratio": 0.6338684238878715,
+            "cosine": 0.9998260736465454,
+            "relative_error": 0.36643256647848166
+          },
+          {
+            "country": "US state of Delaware",
+            "op": "capital",
+            "ratio": 0.6242690950603725,
+            "cosine": 0.9997906684875488,
+            "relative_error": 0.3760784844985845
+          },
+          {
+            "country": "US state of Florida",
+            "op": "capital",
+            "ratio": 0.7003117642779282,
+            "cosine": 0.9999872446060181,
+            "relative_error": 0.2997180517763114
+          },
+          {
+            "country": "US state of Illinois",
+            "op": "capital",
+            "ratio": 0.7709761729851834,
+            "cosine": 0.9997898936271667,
+            "relative_error": 0.22973012534885298
+          },
+          {
+            "country": "US state of Kansas",
+            "op": "capital",
+            "ratio": 0.7342909526206176,
+            "cosine": 0.9999807476997375,
+            "relative_error": 0.2657624796008281
+          },
+          {
+            "country": "US state of Kentucky",
+            "op": "capital",
+            "ratio": 0.6691170712577457,
+            "cosine": 0.9999552369117737,
+            "relative_error": 0.3309733287548497
+          },
+          {
+            "country": "US state of Louisiana",
+            "op": "capital",
+            "ratio": 0.6805630917483465,
+            "cosine": 0.9997845888137817,
+            "relative_error": 0.3198954683610761
+          },
+          {
+            "country": "US state of Maine",
+            "op": "capital",
+            "ratio": 0.7243032690435062,
+            "cosine": 0.9999200701713562,
+            "relative_error": 0.27590690969949433
+          },
+          {
+            "country": "US state of Maryland",
+            "op": "capital",
+            "ratio": 0.6677793362961761,
+            "cosine": 0.9999316334724426,
+            "relative_error": 0.3323580387941081
+          },
+          {
+            "country": "US state of Michigan",
+            "op": "capital",
+            "ratio": 0.7015069790147459,
+            "cosine": 0.9997525215148926,
+            "relative_error": 0.2990742411003837
+          },
+          {
+            "country": "US state of Minnesota",
+            "op": "capital",
+            "ratio": 0.7575989262721783,
+            "cosine": 0.9998651146888733,
+            "relative_error": 0.2428222801610098
+          },
+          {
+            "country": "US state of Missouri",
+            "op": "capital",
+            "ratio": 0.7810922276672608,
+            "cosine": 0.9999831914901733,
+            "relative_error": 0.21896804758302676
+          },
+          {
+            "country": "US state of Montana",
+            "op": "capital",
+            "ratio": 0.7312809975057417,
+            "cosine": 0.9999736547470093,
+            "relative_error": 0.2687908800227703
+          },
+          {
+            "country": "US state of Nebraska",
+            "op": "capital",
+            "ratio": 0.6855448167452312,
+            "cosine": 0.9999110102653503,
+            "relative_error": 0.3146494120809198
+          },
+          {
+            "country": "US state of Nevada",
+            "op": "capital",
+            "ratio": 0.6991287435097987,
+            "cosine": 0.9999621510505676,
+            "relative_error": 0.30095921256392444
+          },
+          {
+            "country": "US state of New Hampshire",
+            "op": "capital",
+            "ratio": 0.6411260476651431,
+            "cosine": 0.9995776414871216,
+            "relative_error": 0.35962763735733955
+          },
+          {
+            "country": "US state of New Jersey",
+            "op": "capital",
+            "ratio": 0.720406035489697,
+            "cosine": 0.9999686479568481,
+            "relative_error": 0.2796752061835461
+          },
+          {
+            "country": "US state of New Mexico",
+            "op": "capital",
+            "ratio": 0.7035003584615184,
+            "cosine": 0.9999726414680481,
+            "relative_error": 0.29656477894084116
+          },
+          {
+            "country": "US state of New York",
+            "op": "capital",
+            "ratio": 0.7576683341361458,
+            "cosine": 0.9999244809150696,
+            "relative_error": 0.24256782753591588
+          },
+          {
+            "country": "US state of North Carolina",
+            "op": "capital",
+            "ratio": 0.6781928826531689,
+            "cosine": 0.999975860118866,
+            "relative_error": 0.32185784837268144
+          },
+          {
+            "country": "US state of North Dakota",
+            "op": "capital",
+            "ratio": 0.7331023751072632,
+            "cosine": 0.9999606609344482,
+            "relative_error": 0.2670059042476069
+          },
+          {
+            "country": "US state of Oregon",
+            "op": "capital",
+            "ratio": 0.7839781335901236,
+            "cosine": 0.9999507665634155,
+            "relative_error": 0.21620099426636505
+          },
+          {
+            "country": "US state of Pennsylvania",
+            "op": "capital",
+            "ratio": 0.7088259842462157,
+            "cosine": 0.9999569654464722,
+            "relative_error": 0.2912787964172165
+          },
+          {
+            "country": "US state of South Carolina",
+            "op": "capital",
+            "ratio": 0.6514129722628887,
+            "cosine": 0.9998679757118225,
+            "relative_error": 0.3488338655631931
+          },
+          {
+            "country": "US state of South Dakota",
+            "op": "capital",
+            "ratio": 0.6423328389545128,
+            "cosine": 0.9998311996459961,
+            "relative_error": 0.35797013228861035
+          },
+          {
+            "country": "US state of Texas",
+            "op": "capital",
+            "ratio": 0.7414503043295586,
+            "cosine": 0.9999273419380188,
+            "relative_error": 0.2587583308731015
+          },
+          {
+            "country": "US state of Vermont",
+            "op": "capital",
+            "ratio": 0.6729683587607593,
+            "cosine": 0.999891459941864,
+            "relative_error": 0.327254991526478
+          },
+          {
+            "country": "US state of Virginia",
+            "op": "capital",
+            "ratio": 0.708331176664469,
+            "cosine": 0.999968409538269,
+            "relative_error": 0.29174574309582124
+          },
+          {
+            "country": "US state of Washington",
+            "op": "capital",
+            "ratio": 0.7538828529029723,
+            "cosine": 0.9997655153274536,
+            "relative_error": 0.24683453319584162
+          },
+          {
+            "country": "US state of Wisconsin",
+            "op": "capital",
+            "ratio": 0.7351869263368012,
+            "cosine": 0.999985933303833,
+            "relative_error": 0.2648522281364971
+          },
+          {
+            "country": "US state of Alabama",
+            "op": "largest",
+            "ratio": 0.7677202403722819,
+            "cosine": 0.9997888803482056,
+            "relative_error": 0.23297684681825845
+          },
+          {
+            "country": "US state of Alaska",
+            "op": "largest",
+            "ratio": 0.7626494635399996,
+            "cosine": 0.9993404150009155,
+            "relative_error": 0.23946073061469153
+          },
+          {
+            "country": "US state of California",
+            "op": "largest",
+            "ratio": 0.7875083658351442,
+            "cosine": 0.9993926286697388,
+            "relative_error": 0.21473127985628906
+          },
+          {
+            "country": "US state of Connecticut",
+            "op": "largest",
+            "ratio": 0.7156820373647148,
+            "cosine": 0.9998578429222107,
+            "relative_error": 0.28467563068378493
+          },
+          {
+            "country": "US state of Delaware",
+            "op": "largest",
+            "ratio": 0.7122895288405823,
+            "cosine": 0.9998034238815308,
+            "relative_error": 0.28819656522974324
+          },
+          {
+            "country": "US state of Florida",
+            "op": "largest",
+            "ratio": 0.768167154513754,
+            "cosine": 0.999760627746582,
+            "relative_error": 0.23262467447789983
+          },
+          {
+            "country": "US state of Illinois",
+            "op": "largest",
+            "ratio": 0.8569789024760558,
+            "cosine": 0.9998950958251953,
+            "relative_error": 0.14364885727661733
+          },
+          {
+            "country": "US state of Kansas",
+            "op": "largest",
+            "ratio": 0.7766537900559553,
+            "cosine": 0.9999198913574219,
+            "relative_error": 0.22362465039144694
+          },
+          {
+            "country": "US state of Kentucky",
+            "op": "largest",
+            "ratio": 0.7513037450016666,
+            "cosine": 0.9998647570610046,
+            "relative_error": 0.24910454141129154
+          },
+          {
+            "country": "US state of Louisiana",
+            "op": "largest",
+            "ratio": 0.7633703742309033,
+            "cosine": 0.9999326467514038,
+            "relative_error": 0.23684721899813188
+          },
+          {
+            "country": "US state of Maine",
+            "op": "largest",
+            "ratio": 0.8006156560471354,
+            "cosine": 0.9995098114013672,
+            "relative_error": 0.20134347187180873
+          },
+          {
+            "country": "US state of Maryland",
+            "op": "largest",
+            "ratio": 0.7579959398023796,
+            "cosine": 0.9991315603256226,
+            "relative_error": 0.24470931595630738
+          },
+          {
+            "country": "US state of Michigan",
+            "op": "largest",
+            "ratio": 0.7988148518541152,
+            "cosine": 0.9997910857200623,
+            "relative_error": 0.2020134223599486
+          },
+          {
+            "country": "US state of Minnesota",
+            "op": "largest",
+            "ratio": 0.8409945433140161,
+            "cosine": 0.999840259552002,
+            "relative_error": 0.15984849568531692
+          },
+          {
+            "country": "US state of Missouri",
+            "op": "largest",
+            "ratio": 0.8665442219386775,
+            "cosine": 0.9995328187942505,
+            "relative_error": 0.13645629008251345
+          },
+          {
+            "country": "US state of Montana",
+            "op": "largest",
+            "ratio": 0.8170270501384235,
+            "cosine": 0.9988549947738647,
+            "relative_error": 0.18801674776298383
+          },
+          {
+            "country": "US state of Nebraska",
+            "op": "largest",
+            "ratio": 0.7808083876391689,
+            "cosine": 0.9998015761375427,
+            "relative_error": 0.2198976399378212
+          },
+          {
+            "country": "US state of Nevada",
+            "op": "largest",
+            "ratio": 0.7939576450769656,
+            "cosine": 0.9998664259910583,
+            "relative_error": 0.20655633511050686
+          },
+          {
+            "country": "US state of New Hampshire",
+            "op": "largest",
+            "ratio": 0.7425258106327279,
+            "cosine": 0.9999374151229858,
+            "relative_error": 0.25765467999254055
+          },
+          {
+            "country": "US state of New Jersey",
+            "op": "largest",
+            "ratio": 0.7800384625943171,
+            "cosine": 0.9995702505111694,
+            "relative_error": 0.2214805353587551
+          },
+          {
+            "country": "US state of New Mexico",
+            "op": "largest",
+            "ratio": 0.7726653784796904,
+            "cosine": 0.9997659921646118,
+            "relative_error": 0.22812884338010136
+          },
+          {
+            "country": "US state of New York",
+            "op": "largest",
+            "ratio": 0.8395934795763182,
+            "cosine": 0.9996786117553711,
+            "relative_error": 0.1620801870623352
+          },
+          {
+            "country": "US state of North Carolina",
+            "op": "largest",
+            "ratio": 0.773173981287666,
+            "cosine": 0.9999459981918335,
+            "relative_error": 0.22701000660641968
+          },
+          {
+            "country": "US state of North Dakota",
+            "op": "largest",
+            "ratio": 0.8688935977261547,
+            "cosine": 0.9993603229522705,
+            "relative_error": 0.1352798798496206
+          },
+          {
+            "country": "US state of Oregon",
+            "op": "largest",
+            "ratio": 0.8999359342425111,
+            "cosine": 0.9995314478874207,
+            "relative_error": 0.10419303861542234
+          },
+          {
+            "country": "US state of Pennsylvania",
+            "op": "largest",
+            "ratio": 0.7976272004000244,
+            "cosine": 0.9999310374259949,
+            "relative_error": 0.20264457420042178
+          },
+          {
+            "country": "US state of South Carolina",
+            "op": "largest",
+            "ratio": 0.7462680986290812,
+            "cosine": 0.9999594688415527,
+            "relative_error": 0.2538512029395149
+          },
+          {
+            "country": "US state of South Dakota",
+            "op": "largest",
+            "ratio": 0.7449640117891091,
+            "cosine": 0.9992682933807373,
+            "relative_error": 0.257164694224584
+          },
+          {
+            "country": "US state of Texas",
+            "op": "largest",
+            "ratio": 0.7943931996685957,
+            "cosine": 0.9999527335166931,
+            "relative_error": 0.20578997307260782
+          },
+          {
+            "country": "US state of Vermont",
+            "op": "largest",
+            "ratio": 0.7757121044102505,
+            "cosine": 0.9996412992477417,
+            "relative_error": 0.22552563950321322
+          },
+          {
+            "country": "US state of Virginia",
+            "op": "largest",
+            "ratio": 0.8289076141484876,
+            "cosine": 0.9999637603759766,
+            "relative_error": 0.1712685246122002
+          },
+          {
+            "country": "US state of Washington",
+            "op": "largest",
+            "ratio": 0.8456872469804897,
+            "cosine": 0.9999328255653381,
+            "relative_error": 0.15468055788852894
+          },
+          {
+            "country": "US state of Wisconsin",
+            "op": "largest",
+            "ratio": 0.787285802803053,
+            "cosine": 0.9990943074226379,
+            "relative_error": 0.21604048112321547
+          }
+        ],
+        "negative_norm_ratio_mean": 0.06901013106107712,
+        "negative_norm_ratio_max": 0.1660202145576477,
+        "negative_cases": [
+          {
+            "country": "US state of Alabama",
+            "cue": "absent",
+            "ratio": 0.0711016238050015
+          },
+          {
+            "country": "US state of Alabama",
+            "cue": "drask",
+            "ratio": 0.024334630683736223
+          },
+          {
+            "country": "US state of Alabama",
+            "cue": "plim",
+            "ratio": 0.025740069238314563
+          },
+          {
+            "country": "US state of Alaska",
+            "cue": "absent",
+            "ratio": 0.06798363571033185
+          },
+          {
+            "country": "US state of Alaska",
+            "cue": "drask",
+            "ratio": 0.06368983603825326
+          },
+          {
+            "country": "US state of Alaska",
+            "cue": "plim",
+            "ratio": 0.017911718574206602
+          },
+          {
+            "country": "US state of California",
+            "cue": "absent",
+            "ratio": 0.1360460606726394
+          },
+          {
+            "country": "US state of California",
+            "cue": "drask",
+            "ratio": 0.061363400997163225
+          },
+          {
+            "country": "US state of California",
+            "cue": "plim",
+            "ratio": 0.03797849678897713
+          },
+          {
+            "country": "US state of Connecticut",
+            "cue": "absent",
+            "ratio": 0.06002928271014013
+          },
+          {
+            "country": "US state of Connecticut",
+            "cue": "drask",
+            "ratio": 0.013969409796592393
+          },
+          {
+            "country": "US state of Connecticut",
+            "cue": "plim",
+            "ratio": 0.005408551692303147
+          },
+          {
+            "country": "US state of Delaware",
+            "cue": "absent",
+            "ratio": 0.07857450282538596
+          },
+          {
+            "country": "US state of Delaware",
+            "cue": "drask",
+            "ratio": 0.025290085277044284
+          },
+          {
+            "country": "US state of Delaware",
+            "cue": "plim",
+            "ratio": 0.02585804018114012
+          },
+          {
+            "country": "US state of Florida",
+            "cue": "absent",
+            "ratio": 0.10118067235020783
+          },
+          {
+            "country": "US state of Florida",
+            "cue": "drask",
+            "ratio": 0.03710344390304087
+          },
+          {
+            "country": "US state of Florida",
+            "cue": "plim",
+            "ratio": 0.026934394794515447
+          },
+          {
+            "country": "US state of Illinois",
+            "cue": "absent",
+            "ratio": 0.09541520154288055
+          },
+          {
+            "country": "US state of Illinois",
+            "cue": "drask",
+            "ratio": 0.10726983707646648
+          },
+          {
+            "country": "US state of Illinois",
+            "cue": "plim",
+            "ratio": 0.08099367355726074
+          },
+          {
+            "country": "US state of Kansas",
+            "cue": "absent",
+            "ratio": 0.08092312863368124
+          },
+          {
+            "country": "US state of Kansas",
+            "cue": "drask",
+            "ratio": 0.05501684157646539
+          },
+          {
+            "country": "US state of Kansas",
+            "cue": "plim",
+            "ratio": 0.035648911608212035
+          },
+          {
+            "country": "US state of Kentucky",
+            "cue": "absent",
+            "ratio": 0.06604489216262413
+          },
+          {
+            "country": "US state of Kentucky",
+            "cue": "drask",
+            "ratio": 0.033537778373519365
+          },
+          {
+            "country": "US state of Kentucky",
+            "cue": "plim",
+            "ratio": 0.02542914492582653
+          },
+          {
+            "country": "US state of Louisiana",
+            "cue": "absent",
+            "ratio": 0.05663106547203487
+          },
+          {
+            "country": "US state of Louisiana",
+            "cue": "drask",
+            "ratio": 0.026915523214728395
+          },
+          {
+            "country": "US state of Louisiana",
+            "cue": "plim",
+            "ratio": 0.024022069533966062
+          },
+          {
+            "country": "US state of Maine",
+            "cue": "absent",
+            "ratio": 0.09359693051950504
+          },
+          {
+            "country": "US state of Maine",
+            "cue": "drask",
+            "ratio": 0.07920901052558868
+          },
+          {
+            "country": "US state of Maine",
+            "cue": "plim",
+            "ratio": 0.05927285907795223
+          },
+          {
+            "country": "US state of Maryland",
+            "cue": "absent",
+            "ratio": 0.08083419001528087
+          },
+          {
+            "country": "US state of Maryland",
+            "cue": "drask",
+            "ratio": 0.03721994705632744
+          },
+          {
+            "country": "US state of Maryland",
+            "cue": "plim",
+            "ratio": 0.03089781178359517
+          },
+          {
+            "country": "US state of Michigan",
+            "cue": "absent",
+            "ratio": 0.1237568879153126
+          },
+          {
+            "country": "US state of Michigan",
+            "cue": "drask",
+            "ratio": 0.04878629767133353
+          },
+          {
+            "country": "US state of Michigan",
+            "cue": "plim",
+            "ratio": 0.031137755549473303
+          },
+          {
+            "country": "US state of Minnesota",
+            "cue": "absent",
+            "ratio": 0.12442461349704229
+          },
+          {
+            "country": "US state of Minnesota",
+            "cue": "drask",
+            "ratio": 0.09400523283387788
+          },
+          {
+            "country": "US state of Minnesota",
+            "cue": "plim",
+            "ratio": 0.0905766260130251
+          },
+          {
+            "country": "US state of Missouri",
+            "cue": "absent",
+            "ratio": 0.13829019547016547
+          },
+          {
+            "country": "US state of Missouri",
+            "cue": "drask",
+            "ratio": 0.09157234322746367
+          },
+          {
+            "country": "US state of Missouri",
+            "cue": "plim",
+            "ratio": 0.0824537779257769
+          },
+          {
+            "country": "US state of Montana",
+            "cue": "absent",
+            "ratio": 0.14000279214856975
+          },
+          {
+            "country": "US state of Montana",
+            "cue": "drask",
+            "ratio": 0.09622014837918584
+          },
+          {
+            "country": "US state of Montana",
+            "cue": "plim",
+            "ratio": 0.07656375144093695
+          },
+          {
+            "country": "US state of Nebraska",
+            "cue": "absent",
+            "ratio": 0.08817021838575738
+          },
+          {
+            "country": "US state of Nebraska",
+            "cue": "drask",
+            "ratio": 0.05663661153837712
+          },
+          {
+            "country": "US state of Nebraska",
+            "cue": "plim",
+            "ratio": 0.04555134479300182
+          },
+          {
+            "country": "US state of Nevada",
+            "cue": "absent",
+            "ratio": 0.09993605183950471
+          },
+          {
+            "country": "US state of Nevada",
+            "cue": "drask",
+            "ratio": 0.031493562037764954
+          },
+          {
+            "country": "US state of Nevada",
+            "cue": "plim",
+            "ratio": 0.017058441963413076
+          },
+          {
+            "country": "US state of New Hampshire",
+            "cue": "absent",
+            "ratio": 0.10680999470594484
+          },
+          {
+            "country": "US state of New Hampshire",
+            "cue": "drask",
+            "ratio": 0.021693524647004907
+          },
+          {
+            "country": "US state of New Hampshire",
+            "cue": "plim",
+            "ratio": 0.03459692100081673
+          },
+          {
+            "country": "US state of New Jersey",
+            "cue": "absent",
+            "ratio": 0.09848105791430038
+          },
+          {
+            "country": "US state of New Jersey",
+            "cue": "drask",
+            "ratio": 0.04193684397122173
+          },
+          {
+            "country": "US state of New Jersey",
+            "cue": "plim",
+            "ratio": 0.057666307349186784
+          },
+          {
+            "country": "US state of New Mexico",
+            "cue": "absent",
+            "ratio": 0.16253012040672574
+          },
+          {
+            "country": "US state of New Mexico",
+            "cue": "drask",
+            "ratio": 0.043797100602340516
+          },
+          {
+            "country": "US state of New Mexico",
+            "cue": "plim",
+            "ratio": 0.04126432978707578
+          },
+          {
+            "country": "US state of New York",
+            "cue": "absent",
+            "ratio": 0.13641134683821943
+          },
+          {
+            "country": "US state of New York",
+            "cue": "drask",
+            "ratio": 0.08103762597047709
+          },
+          {
+            "country": "US state of New York",
+            "cue": "plim",
+            "ratio": 0.08830740062931533
+          },
+          {
+            "country": "US state of North Carolina",
+            "cue": "absent",
+            "ratio": 0.0902448243042593
+          },
+          {
+            "country": "US state of North Carolina",
+            "cue": "drask",
+            "ratio": 0.019557738074617987
+          },
+          {
+            "country": "US state of North Carolina",
+            "cue": "plim",
+            "ratio": 0.02658209279597581
+          },
+          {
+            "country": "US state of North Dakota",
+            "cue": "absent",
+            "ratio": 0.1274185790647738
+          },
+          {
+            "country": "US state of North Dakota",
+            "cue": "drask",
+            "ratio": 0.10723754895752678
+          },
+          {
+            "country": "US state of North Dakota",
+            "cue": "plim",
+            "ratio": 0.12263255137568972
+          },
+          {
+            "country": "US state of Oregon",
+            "cue": "absent",
+            "ratio": 0.16602021509322748
+          },
+          {
+            "country": "US state of Oregon",
+            "cue": "drask",
+            "ratio": 0.11498310198759575
+          },
+          {
+            "country": "US state of Oregon",
+            "cue": "plim",
+            "ratio": 0.1186521272083747
+          },
+          {
+            "country": "US state of Pennsylvania",
+            "cue": "absent",
+            "ratio": 0.09483802053311104
+          },
+          {
+            "country": "US state of Pennsylvania",
+            "cue": "drask",
+            "ratio": 0.05619208749411844
+          },
+          {
+            "country": "US state of Pennsylvania",
+            "cue": "plim",
+            "ratio": 0.043358164886359865
+          },
+          {
+            "country": "US state of South Carolina",
+            "cue": "absent",
+            "ratio": 0.07019000134093871
+          },
+          {
+            "country": "US state of South Carolina",
+            "cue": "drask",
+            "ratio": 0.009622386092769865
+          },
+          {
+            "country": "US state of South Carolina",
+            "cue": "plim",
+            "ratio": 0.01603352662772431
+          },
+          {
+            "country": "US state of South Dakota",
+            "cue": "absent",
+            "ratio": 0.07257218312624725
+          },
+          {
+            "country": "US state of South Dakota",
+            "cue": "drask",
+            "ratio": 0.04026069983789102
+          },
+          {
+            "country": "US state of South Dakota",
+            "cue": "plim",
+            "ratio": 0.05352151025901339
+          },
+          {
+            "country": "US state of Texas",
+            "cue": "absent",
+            "ratio": 0.14900782238522933
+          },
+          {
+            "country": "US state of Texas",
+            "cue": "drask",
+            "ratio": 0.053242392929580745
+          },
+          {
+            "country": "US state of Texas",
+            "cue": "plim",
+            "ratio": 0.04143558490363082
+          },
+          {
+            "country": "US state of Vermont",
+            "cue": "absent",
+            "ratio": 0.09651474007895205
+          },
+          {
+            "country": "US state of Vermont",
+            "cue": "drask",
+            "ratio": 0.06187234523523071
+          },
+          {
+            "country": "US state of Vermont",
+            "cue": "plim",
+            "ratio": 0.040910727421281226
+          },
+          {
+            "country": "US state of Virginia",
+            "cue": "absent",
+            "ratio": 0.04925678679875485
+          },
+          {
+            "country": "US state of Virginia",
+            "cue": "drask",
+            "ratio": 0.04623438870099449
+          },
+          {
+            "country": "US state of Virginia",
+            "cue": "plim",
+            "ratio": 0.04988760795778987
+          },
+          {
+            "country": "US state of Washington",
+            "cue": "absent",
+            "ratio": 0.1193528040963441
+          },
+          {
+            "country": "US state of Washington",
+            "cue": "drask",
+            "ratio": 0.08153426873431302
+          },
+          {
+            "country": "US state of Washington",
+            "cue": "plim",
+            "ratio": 0.08745777967596721
+          },
+          {
+            "country": "US state of Wisconsin",
+            "cue": "absent",
+            "ratio": 0.11656016138701956
+          },
+          {
+            "country": "US state of Wisconsin",
+            "cue": "drask",
+            "ratio": 0.06034425766662724
+          },
+          {
+            "country": "US state of Wisconsin",
+            "cue": "plim",
+            "ratio": 0.08792828505797921
+          }
+        ]
+      },
+      "novel_wrong_cues": {
+        "max": 0.4281926155090332,
+        "mean": 0.23255595564842224,
+        "cases": [
+          {
+            "operand": "US state of Alabama",
+            "cue": "dax",
+            "ratio": 0.24495087563991547
+          },
+          {
+            "operand": "US state of Alabama",
+            "cue": "flim",
+            "ratio": 0.30762776732444763
+          },
+          {
+            "operand": "US state of Alabama",
+            "cue": "narg",
+            "ratio": 0.023139625787734985
+          },
+          {
+            "operand": "US state of Alabama",
+            "cue": "zib",
+            "ratio": 0.2504381835460663
+          },
+          {
+            "operand": "US state of Alaska",
+            "cue": "dax",
+            "ratio": 0.24546726047992706
+          },
+          {
+            "operand": "US state of Alaska",
+            "cue": "flim",
+            "ratio": 0.3219190835952759
+          },
+          {
+            "operand": "US state of Alaska",
+            "cue": "narg",
+            "ratio": 0.05848870426416397
+          },
+          {
+            "operand": "US state of Alaska",
+            "cue": "zib",
+            "ratio": 0.26892462372779846
+          },
+          {
+            "operand": "US state of California",
+            "cue": "dax",
+            "ratio": 0.2496899664402008
+          },
+          {
+            "operand": "US state of California",
+            "cue": "flim",
+            "ratio": 0.3566986620426178
+          },
+          {
+            "operand": "US state of California",
+            "cue": "narg",
+            "ratio": 0.08401159942150116
+          },
+          {
+            "operand": "US state of California",
+            "cue": "zib",
+            "ratio": 0.2835378646850586
+          },
+          {
+            "operand": "US state of Connecticut",
+            "cue": "dax",
+            "ratio": 0.180457204580307
+          },
+          {
+            "operand": "US state of Connecticut",
+            "cue": "flim",
+            "ratio": 0.2404424548149109
+          },
+          {
+            "operand": "US state of Connecticut",
+            "cue": "narg",
+            "ratio": 0.026293909177184105
+          },
+          {
+            "operand": "US state of Connecticut",
+            "cue": "zib",
+            "ratio": 0.1948651373386383
+          },
+          {
+            "operand": "US state of Delaware",
+            "cue": "dax",
+            "ratio": 0.22519347071647644
+          },
+          {
+            "operand": "US state of Delaware",
+            "cue": "flim",
+            "ratio": 0.2809639573097229
+          },
+          {
+            "operand": "US state of Delaware",
+            "cue": "narg",
+            "ratio": 0.02830759435892105
+          },
+          {
+            "operand": "US state of Delaware",
+            "cue": "zib",
+            "ratio": 0.22914069890975952
+          },
+          {
+            "operand": "US state of Florida",
+            "cue": "dax",
+            "ratio": 0.24512816965579987
+          },
+          {
+            "operand": "US state of Florida",
+            "cue": "flim",
+            "ratio": 0.31414976716041565
+          },
+          {
+            "operand": "US state of Florida",
+            "cue": "narg",
+            "ratio": 0.06554970890283585
+          },
+          {
+            "operand": "US state of Florida",
+            "cue": "zib",
+            "ratio": 0.2746175229549408
+          },
+          {
+            "operand": "US state of Illinois",
+            "cue": "dax",
+            "ratio": 0.31569212675094604
+          },
+          {
+            "operand": "US state of Illinois",
+            "cue": "flim",
+            "ratio": 0.39349818229675293
+          },
+          {
+            "operand": "US state of Illinois",
+            "cue": "narg",
+            "ratio": 0.08018781989812851
+          },
+          {
+            "operand": "US state of Illinois",
+            "cue": "zib",
+            "ratio": 0.32993075251579285
+          },
+          {
+            "operand": "US state of Kansas",
+            "cue": "dax",
+            "ratio": 0.2563442289829254
+          },
+          {
+            "operand": "US state of Kansas",
+            "cue": "flim",
+            "ratio": 0.32093796133995056
+          },
+          {
+            "operand": "US state of Kansas",
+            "cue": "narg",
+            "ratio": 0.057360127568244934
+          },
+          {
+            "operand": "US state of Kansas",
+            "cue": "zib",
+            "ratio": 0.2705707848072052
+          },
+          {
+            "operand": "US state of Kentucky",
+            "cue": "dax",
+            "ratio": 0.23238129913806915
+          },
+          {
+            "operand": "US state of Kentucky",
+            "cue": "flim",
+            "ratio": 0.28316470980644226
+          },
+          {
+            "operand": "US state of Kentucky",
+            "cue": "narg",
+            "ratio": 0.04381755366921425
+          },
+          {
+            "operand": "US state of Kentucky",
+            "cue": "zib",
+            "ratio": 0.23965469002723694
+          },
+          {
+            "operand": "US state of Louisiana",
+            "cue": "dax",
+            "ratio": 0.25410038232803345
+          },
+          {
+            "operand": "US state of Louisiana",
+            "cue": "flim",
+            "ratio": 0.31925949454307556
+          },
+          {
+            "operand": "US state of Louisiana",
+            "cue": "narg",
+            "ratio": 0.027953308075666428
+          },
+          {
+            "operand": "US state of Louisiana",
+            "cue": "zib",
+            "ratio": 0.2575259208679199
+          },
+          {
+            "operand": "US state of Maine",
+            "cue": "dax",
+            "ratio": 0.27632978558540344
+          },
+          {
+            "operand": "US state of Maine",
+            "cue": "flim",
+            "ratio": 0.3636329174041748
+          },
+          {
+            "operand": "US state of Maine",
+            "cue": "narg",
+            "ratio": 0.07479148358106613
+          },
+          {
+            "operand": "US state of Maine",
+            "cue": "zib",
+            "ratio": 0.31039419770240784
+          },
+          {
+            "operand": "US state of Maryland",
+            "cue": "dax",
+            "ratio": 0.21008805930614471
+          },
+          {
+            "operand": "US state of Maryland",
+            "cue": "flim",
+            "ratio": 0.2888604700565338
+          },
+          {
+            "operand": "US state of Maryland",
+            "cue": "narg",
+            "ratio": 0.03988301008939743
+          },
+          {
+            "operand": "US state of Maryland",
+            "cue": "zib",
+            "ratio": 0.23527289927005768
+          },
+          {
+            "operand": "US state of Michigan",
+            "cue": "dax",
+            "ratio": 0.23081929981708527
+          },
+          {
+            "operand": "US state of Michigan",
+            "cue": "flim",
+            "ratio": 0.310363233089447
+          },
+          {
+            "operand": "US state of Michigan",
+            "cue": "narg",
+            "ratio": 0.07127685844898224
+          },
+          {
+            "operand": "US state of Michigan",
+            "cue": "zib",
+            "ratio": 0.2698369324207306
+          },
+          {
+            "operand": "US state of Minnesota",
+            "cue": "dax",
+            "ratio": 0.3013538122177124
+          },
+          {
+            "operand": "US state of Minnesota",
+            "cue": "flim",
+            "ratio": 0.36951231956481934
+          },
+          {
+            "operand": "US state of Minnesota",
+            "cue": "narg",
+            "ratio": 0.10089878737926483
+          },
+          {
+            "operand": "US state of Minnesota",
+            "cue": "zib",
+            "ratio": 0.3281519114971161
+          },
+          {
+            "operand": "US state of Missouri",
+            "cue": "dax",
+            "ratio": 0.3084336817264557
+          },
+          {
+            "operand": "US state of Missouri",
+            "cue": "flim",
+            "ratio": 0.4015161097049713
+          },
+          {
+            "operand": "US state of Missouri",
+            "cue": "narg",
+            "ratio": 0.08719304203987122
+          },
+          {
+            "operand": "US state of Missouri",
+            "cue": "zib",
+            "ratio": 0.33471202850341797
+          },
+          {
+            "operand": "US state of Montana",
+            "cue": "dax",
+            "ratio": 0.27012526988983154
+          },
+          {
+            "operand": "US state of Montana",
+            "cue": "flim",
+            "ratio": 0.3768206238746643
+          },
+          {
+            "operand": "US state of Montana",
+            "cue": "narg",
+            "ratio": 0.07893693447113037
+          },
+          {
+            "operand": "US state of Montana",
+            "cue": "zib",
+            "ratio": 0.3020485043525696
+          },
+          {
+            "operand": "US state of Nebraska",
+            "cue": "dax",
+            "ratio": 0.24940094351768494
+          },
+          {
+            "operand": "US state of Nebraska",
+            "cue": "flim",
+            "ratio": 0.3259989619255066
+          },
+          {
+            "operand": "US state of Nebraska",
+            "cue": "narg",
+            "ratio": 0.03769389167428017
+          },
+          {
+            "operand": "US state of Nebraska",
+            "cue": "zib",
+            "ratio": 0.28650686144828796
+          },
+          {
+            "operand": "US state of Nevada",
+            "cue": "dax",
+            "ratio": 0.22633883357048035
+          },
+          {
+            "operand": "US state of Nevada",
+            "cue": "flim",
+            "ratio": 0.30874356627464294
+          },
+          {
+            "operand": "US state of Nevada",
+            "cue": "narg",
+            "ratio": 0.03428637236356735
+          },
+          {
+            "operand": "US state of Nevada",
+            "cue": "zib",
+            "ratio": 0.25030913949012756
+          },
+          {
+            "operand": "US state of New Hampshire",
+            "cue": "dax",
+            "ratio": 0.25517162680625916
+          },
+          {
+            "operand": "US state of New Hampshire",
+            "cue": "flim",
+            "ratio": 0.25679194927215576
+          },
+          {
+            "operand": "US state of New Hampshire",
+            "cue": "narg",
+            "ratio": 0.05721805617213249
+          },
+          {
+            "operand": "US state of New Hampshire",
+            "cue": "zib",
+            "ratio": 0.22839637100696564
+          },
+          {
+            "operand": "US state of New Jersey",
+            "cue": "dax",
+            "ratio": 0.25359177589416504
+          },
+          {
+            "operand": "US state of New Jersey",
+            "cue": "flim",
+            "ratio": 0.32618457078933716
+          },
+          {
+            "operand": "US state of New Jersey",
+            "cue": "narg",
+            "ratio": 0.0648891031742096
+          },
+          {
+            "operand": "US state of New Jersey",
+            "cue": "zib",
+            "ratio": 0.26297804713249207
+          },
+          {
+            "operand": "US state of New Mexico",
+            "cue": "dax",
+            "ratio": 0.26854854822158813
+          },
+          {
+            "operand": "US state of New Mexico",
+            "cue": "flim",
+            "ratio": 0.2872769832611084
+          },
+          {
+            "operand": "US state of New Mexico",
+            "cue": "narg",
+            "ratio": 0.04719449207186699
+          },
+          {
+            "operand": "US state of New Mexico",
+            "cue": "zib",
+            "ratio": 0.2426907867193222
+          },
+          {
+            "operand": "US state of New York",
+            "cue": "dax",
+            "ratio": 0.30564337968826294
+          },
+          {
+            "operand": "US state of New York",
+            "cue": "flim",
+            "ratio": 0.3860940933227539
+          },
+          {
+            "operand": "US state of New York",
+            "cue": "narg",
+            "ratio": 0.12342842668294907
+          },
+          {
+            "operand": "US state of New York",
+            "cue": "zib",
+            "ratio": 0.305098295211792
+          },
+          {
+            "operand": "US state of North Carolina",
+            "cue": "dax",
+            "ratio": 0.22136609256267548
+          },
+          {
+            "operand": "US state of North Carolina",
+            "cue": "flim",
+            "ratio": 0.28123316168785095
+          },
+          {
+            "operand": "US state of North Carolina",
+            "cue": "narg",
+            "ratio": 0.051581088453531265
+          },
+          {
+            "operand": "US state of North Carolina",
+            "cue": "zib",
+            "ratio": 0.23020845651626587
+          },
+          {
+            "operand": "US state of North Dakota",
+            "cue": "dax",
+            "ratio": 0.3234761655330658
+          },
+          {
+            "operand": "US state of North Dakota",
+            "cue": "flim",
+            "ratio": 0.37363478541374207
+          },
+          {
+            "operand": "US state of North Dakota",
+            "cue": "narg",
+            "ratio": 0.09344763308763504
+          },
+          {
+            "operand": "US state of North Dakota",
+            "cue": "zib",
+            "ratio": 0.3368816673755646
+          },
+          {
+            "operand": "US state of Oregon",
+            "cue": "dax",
+            "ratio": 0.3401683270931244
+          },
+          {
+            "operand": "US state of Oregon",
+            "cue": "flim",
+            "ratio": 0.4281926155090332
+          },
+          {
+            "operand": "US state of Oregon",
+            "cue": "narg",
+            "ratio": 0.11063975840806961
+          },
+          {
+            "operand": "US state of Oregon",
+            "cue": "zib",
+            "ratio": 0.38054588437080383
+          },
+          {
+            "operand": "US state of Pennsylvania",
+            "cue": "dax",
+            "ratio": 0.262912392616272
+          },
+          {
+            "operand": "US state of Pennsylvania",
+            "cue": "flim",
+            "ratio": 0.33379504084587097
+          },
+          {
+            "operand": "US state of Pennsylvania",
+            "cue": "narg",
+            "ratio": 0.06303786486387253
+          },
+          {
+            "operand": "US state of Pennsylvania",
+            "cue": "zib",
+            "ratio": 0.28050655126571655
+          },
+          {
+            "operand": "US state of South Carolina",
+            "cue": "dax",
+            "ratio": 0.2112792432308197
+          },
+          {
+            "operand": "US state of South Carolina",
+            "cue": "flim",
+            "ratio": 0.24840205907821655
+          },
+          {
+            "operand": "US state of South Carolina",
+            "cue": "narg",
+            "ratio": 0.02886313945055008
+          },
+          {
+            "operand": "US state of South Carolina",
+            "cue": "zib",
+            "ratio": 0.19843840599060059
+          },
+          {
+            "operand": "US state of South Dakota",
+            "cue": "dax",
+            "ratio": 0.26699379086494446
+          },
+          {
+            "operand": "US state of South Dakota",
+            "cue": "flim",
+            "ratio": 0.28159648180007935
+          },
+          {
+            "operand": "US state of South Dakota",
+            "cue": "narg",
+            "ratio": 0.05054493248462677
+          },
+          {
+            "operand": "US state of South Dakota",
+            "cue": "zib",
+            "ratio": 0.2483201026916504
+          },
+          {
+            "operand": "US state of Texas",
+            "cue": "dax",
+            "ratio": 0.29431208968162537
+          },
+          {
+            "operand": "US state of Texas",
+            "cue": "flim",
+            "ratio": 0.34439224004745483
+          },
+          {
+            "operand": "US state of Texas",
+            "cue": "narg",
+            "ratio": 0.07918871939182281
+          },
+          {
+            "operand": "US state of Texas",
+            "cue": "zib",
+            "ratio": 0.2954936921596527
+          },
+          {
+            "operand": "US state of Vermont",
+            "cue": "dax",
+            "ratio": 0.24409154057502747
+          },
+          {
+            "operand": "US state of Vermont",
+            "cue": "flim",
+            "ratio": 0.3068125247955322
+          },
+          {
+            "operand": "US state of Vermont",
+            "cue": "narg",
+            "ratio": 0.05581042170524597
+          },
+          {
+            "operand": "US state of Vermont",
+            "cue": "zib",
+            "ratio": 0.2590446472167969
+          },
+          {
+            "operand": "US state of Virginia",
+            "cue": "dax",
+            "ratio": 0.25559258460998535
+          },
+          {
+            "operand": "US state of Virginia",
+            "cue": "flim",
+            "ratio": 0.3442707657814026
+          },
+          {
+            "operand": "US state of Virginia",
+            "cue": "narg",
+            "ratio": 0.06653110682964325
+          },
+          {
+            "operand": "US state of Virginia",
+            "cue": "zib",
+            "ratio": 0.2850981056690216
+          },
+          {
+            "operand": "US state of Washington",
+            "cue": "dax",
+            "ratio": 0.3461597263813019
+          },
+          {
+            "operand": "US state of Washington",
+            "cue": "flim",
+            "ratio": 0.39428091049194336
+          },
+          {
+            "operand": "US state of Washington",
+            "cue": "narg",
+            "ratio": 0.1154341846704483
+          },
+          {
+            "operand": "US state of Washington",
+            "cue": "zib",
+            "ratio": 0.33536919951438904
+          },
+          {
+            "operand": "US state of Wisconsin",
+            "cue": "dax",
+            "ratio": 0.2826235294342041
+          },
+          {
+            "operand": "US state of Wisconsin",
+            "cue": "flim",
+            "ratio": 0.35516560077667236
+          },
+          {
+            "operand": "US state of Wisconsin",
+            "cue": "narg",
+            "ratio": 0.07765339314937592
+          },
+          {
+            "operand": "US state of Wisconsin",
+            "cue": "zib",
+            "ratio": 0.29988470673561096
+          }
+        ]
+      }
+    }
+  },
+  "fresh_prose_sha256": "8d4ee31d0c588c4b10cd0cd708de6bd8f07ffb28e845eda2a24dd7315bba2e34",
+  "fresh_prose": {
+    "tokens": 1743,
+    "kl_per_token": 0.0009747888621453643,
+    "ppl_before": 35.119715694031726,
+    "ppl_after": 35.1210583513003,
+    "ppl_ratio": 1.000038230869528,
+    "top_token_unchanged": 0.9845094664371773
+  }
+}
