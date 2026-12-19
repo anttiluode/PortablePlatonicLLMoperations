@@ -1,9 +1,9 @@
 import json,tempfile,unittest
 from pathlib import Path
 import numpy as np
-from gated_math import fit_keys,coefficients,program_rows,predict_new
+from gated_math import fit_keys,coefficients,program_rows,predict_new,write_geometry
 from replicate import main,parse,summarize
-from compile_gated import gate_manifest,GateRefusal,describe_manifest,cue_candidates,select_cue_candidate,parse as compile_parse
+from compile_gated import gate_manifest,GateRefusal,describe_manifest,cue_candidates,select_cue_candidate,sharpen_gate,parse as compile_parse
 from unittest.mock import patch
 from contrast_duel import file_hash
 from contextlib import redirect_stdout
@@ -18,6 +18,35 @@ class StagedTests(unittest.TestCase):
         rows=program_rows(keys,m,d,alpha=1.5)
         np.testing.assert_allclose(predict_new(x,rows),np.stack([m+d,m-d,m*0,m*0]),atol=1e-6)
         np.testing.assert_allclose(predict_new(x,rows),coefficients(x,keys,1.5)@np.stack([m,d]),atol=1e-6)
+    def test_sharp_gate_gain_and_off_state(self):
+        keys=np.array([[1.,0.],[0.,1.]])
+        m=np.array([3.,1.]);d=np.array([2.,-1.])
+        x=np.array([[1.,1.],[1.,-1.],[-1.,0.],[-1.,.4]])
+        y=np.array([[1.,1.],[1.,-1.],[0.,0.],[0.,0.]])
+        hard=np.array([False,False,True,True])
+        a=8.;gain=1.1
+        c=gain*coefficients(x,keys,a)
+        rows=program_rows(keys,m,d,a,gain)
+        np.testing.assert_allclose(predict_new(x,rows),c@np.stack([m,d]),atol=1e-6)
+        geom=write_geometry(c,y,hard,m,d)
+        self.assertAlmostEqual(geom["positive_relative_error_mean"],.1,places=6)
+        self.assertLess(geom["hard_negative_max"],.001)
+        direct=c@np.stack([m,d]);want=y[:2]@np.stack([m,d])
+        self.assertAlmostEqual(geom["hard_negative_max"],np.linalg.norm(direct[2:],axis=1).max()/np.linalg.norm(want,axis=1).mean(),places=6)
+    def test_sharp_gate_negative_fit_and_selection(self):
+        y=np.array([[1.,1.],[1.,-1.],[0.,0.],[0.,0.]]*8)
+        x=np.column_stack([y[:,0],y[:,1],1-y[:,0]])
+        hard=np.array([False,False,True,False]*8)
+        keys=fit_keys(x,y,.00001,hard=hard,off_target=-1.)
+        np.testing.assert_allclose(x@keys.T,np.column_stack([2*y[:,0]-1,y[:,1]]),atol=.001)
+        base=fit_keys(x,y,.00001)
+        m=np.array([3.,2.,1.]);d=np.array([1.,-1.,2.])
+        with redirect_stdout(StringIO()):k,a,g,r=sharpen_gate(x,y,hard,x,y,hard,base,1.,.00001,{"capital":m+d,"largest":m-d})
+        selected=r["candidates"][r["selected_validation_geometry_only"]]
+        self.assertTrue(selected["detector_pass"])
+        self.assertTrue(selected["quiet_predicted"])
+        self.assertGreater(len(r["candidates"]),10)
+        self.assertLess(selected["geometry"]["positive_relative_error_mean"],.01)
     def test_gate_fit(self):
         rng=np.random.default_rng(42)
         y=np.concatenate([np.tile([1.,1.],(16,1)),np.tile([1.,-1.],(16,1)),np.zeros((128,2))])

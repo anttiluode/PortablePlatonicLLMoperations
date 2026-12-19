@@ -36,6 +36,18 @@ python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\No
 A failed direct task now has a separately labeled temporary weight-write diagnostic
 in this exploratory mode; no deployable patch is saved if the direct task fails.
 
+Real native result: corrected direct and weight-compiled pulses both cross over 5/7
+validation countries; compiled selectivity +4.552 nats versus +5.586 direct,
+write cosine 0.99945 and prose KL 0.001087. Worst wrong-cue leakage and selectivity
+fidelity missed the strict gate. Sharpen the gate without lowering the thresholds:
+
+```bat
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt" --native-only --adapt-cue --sharpen-gate
+```
+
+The new gate is selected by validation write geometry; the prior gate is a fixed
+held-out comparator. See [STAGES.md](STAGES.md).
+
 ## New: contrast survival diagnostic (no recalibration)
 
 ```bat

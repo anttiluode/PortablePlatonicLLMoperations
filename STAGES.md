@@ -54,6 +54,25 @@ This keeps the pilot block fixed at B15, and compares 12 directions at that sock
 
 If no candidate passes, the best validation candidate is used only for a temporary, reversible structural diagnostic (actual write fidelity, compiled margins, wrong-cue leakage and prose effects). No patch receipt is saved, no skill is claimed, and foreign compilation is never attempted. This separates failure of cue-conditioned task competency from failure of the weight-writing mechanism. If the detector itself fails, no weight edit is made. The existing strict default and native-only experiment are unchanged.
 
+### Native weights write the correct direction; next sharpen the gate
+
+The first cue-context compensation run (`compile_native_only_20261219-183358`) selected `context_compensated_x1` on validation:
+
+| Validation arm | Paired crossovers | Selectivity (nats) |
+|---|---:|---:|
+| Cued bare | 0/7 | −0.046 |
+| Original bare pulse, new cue | 3/7 | +1.993 |
+| Context-corrected direct injection | 5/7 | +5.586 |
+| Two-neuron weight replacement | 5/7 | +4.552 |
+
+Actual residual write cosine = **0.99945**, mean relative error = 0.165, mean positive norm ratio = 0.909. Prose KL = 0.001087 nats/token (640 validation tokens), perplexity ratio = 0.9978. Both operations are present in the same two SwiGLU units (12,288 replaced parameters). This is a real native weight-programming result on **the validation split**. Two checks failed: worst wrong/absent-cue residual write was 0.221 of target norm (required ≤0.10), and selectivity fell by 1.034 nats from direct injection (required ≤0.75). No saved patch and no held-out outcome from that run.
+
+```bat
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt" --native-only --adapt-cue --sharpen-gate
+```
+
+This keeps the same target pulse selection and two-neuron structure. Fit gate reads with explicit wrong/absent-cue endpoint and answer-suffix negatives receiving more weight; compare zero and negative off-targets with steeper SiLU gates and a small gain grid. The negative target is not a physical bias or a new neuron: it is a linear detector fit, designed to move background states into SiLU's low-output region. Choose using validation **write geometry** (actual common/contrast Gram matrix), not downstream city-answer scores. The earlier unsharpened gate is included as a comparator. The thresholds are unchanged, and actual restored-model measurements still decide success. Regardless of compiler validation outcome, if the selected detector passes, evaluate both the fixed prior gate and the selected gate on the held-out countries and neutral prose, label any failed-gate result diagnostic, and never save a validation-failed patch. Report each wrong/absent-cue residual leakage case so we can diagnose the worst offenders. This experiment is native-only; it does not unlock foreign compilation.
+
 ### Replication receipts, 19 Dec 2026
 
 | Seed | Qwen ICL | Qwen pulse joint | SmolLM ICL | SmolLM pulse joint | Original protocol |
