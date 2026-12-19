@@ -1,5 +1,21 @@
 # Portable Platonic LLM Operations
 
+## New: the capital vs largest-city duel
+
+The first real skills run produced an encouraging **+2.89 nats on all seven held-out
+capital answers** (1/7 top-1; 0/7 under shuffled and wrong-operation controls).
+FIRST/LAST failed the native SmolLM gate. The tighter follow-up compares two
+country-to-city operations on precisely the same operands, scans native sockets
+**on validation only**, and scores complete multi-token names.
+
+```bat
+python3.13 duel.py --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+[Protocol, gates, sources and interpretation](DUEL.md).
+The first real city-duel run is pending; the constructed integration test is not evidence.
+
+
 **Can an instruction extracted from one frozen transformer make a different frozen transformer execute that instruction on new operands?**
 
 This is the next experiment in [PlatonicQwen](https://github.com/anttiluode/PlatonicQwen), following [ReusableThoughtCompiler](https://github.com/anttiluode/ReusableThoughtCompiler), [ComputationalContinuity](https://github.com/anttiluode/ComputationalContinuity) and [NotARepo](https://github.com/anttiluode/NotARepo). It tests portable **operations**, not just portable concepts or output-token steering. The prior past-tense result showed map-dependent transfer of answer pressure, but did not establish operand-independent computation transfer.

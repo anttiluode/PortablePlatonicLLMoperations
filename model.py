@@ -41,6 +41,75 @@ class HF:
             return None
         return q[-1] if self.decode(q[-1]).strip() == answer else None
 
+    def continuation_ids(self, prompt, answer):
+        """Exact suffix tokenization at the actual prompt boundary."""
+        p, q = self.enc(prompt), self.enc(prompt+" "+answer)
+        if not p or q[:len(p)] != p or len(q)<=len(p):
+            return None
+        if self.tokenizer.decode(q[len(p):]).strip()!=answer:
+            return None
+        return p, q
+
+    @torch.inference_mode()
+    def continuations(self, prompts, answers, inject=None):
+        """Teacher-forced complete answer prefix log-probs. Inject ONLY at the
+        original prompt's final token, even when scoring a multi-token answer.
+        No answer token is visible before its prediction."""
+        if len(prompts)!=len(answers) or not prompts:
+            raise ValueError("nonempty paired prompts and answers needed")
+        pairs=[self.continuation_ids(p,a) for p,a in zip(prompts,answers)]
+        if any(pair is None for pair in pairs):
+            raise ValueError("answer tokenization crosses prompt boundary")
+        ids,mask,rows,_=self.inputs([p+" "+a for p,a in zip(prompts,answers)])
+        anchor=torch.tensor([len(p)-1 for p,q in pairs],device=self.device)
+        rr=[];cc=[];targets=[];lengths=[]
+        for i,(p,q) in enumerate(pairs):
+            k=len(q)-len(p)
+            lengths.append(k);rr.extend([i]*k)
+            cc.extend(range(len(p)-1,len(q)-1));targets.extend(q[len(p):])
+        rr=torch.tensor(rr,device=self.device)
+        cc=torch.tensor(cc,device=self.device)
+        targets=torch.tensor(targets,device=self.device)
+        h=None
+        try:
+            if inject is not None:
+                b,d=inject
+                v=torch.as_tensor(d,dtype=torch.float32,device=self.device)
+                h=self.point(b).register_forward_pre_hook(self.injection(v,rows,anchor),with_kwargs=True)
+            out=self.base(input_ids=ids,attention_mask=mask,use_cache=False)
+            logits=self.model.lm_head(out.last_hidden_state[rr,cc]).float()
+            logp=logits.log_softmax(-1).gather(1,targets[:,None]).squeeze(1).cpu().numpy()
+            pred=logits.argmax(-1).cpu().numpy()
+            vals=[];offset=0
+            for k in lengths:
+                vals.append({"lp":float(logp[offset:offset+k].sum()),
+                             "token_count":k,"token_lps":logp[offset:offset+k].tolist(),
+                             "token_ids":targets[offset:offset+k].tolist(),"first_top":self.decode(pred[offset]),
+                             "first_top_id":int(pred[offset]),"first_id":int(targets[offset].item())})
+                offset+=k
+            return vals
+        finally:
+            if h is not None:h.remove()
+
+    def validate_continuations(self):
+        # The first token of an autoregressive answer cannot depend on the
+        # teacher-forced suffix. Check both bare and pinned edit paths against
+        # the ordinary next-token forward, on unrelated text.
+        p="A short phrase:"
+        answer=" blue whale".strip()
+        pair=self.continuation_ids(p,answer)
+        if pair is None:
+            raise RuntimeError("continuation sanity check could not tokenize")
+        index=pair[1][len(pair[0])]
+        edit=(max(0,self.n//2),np.linspace(-.1,.1,self.h,dtype=np.float32))
+        for arm in (None,edit):
+            _,logits=self.run([p],inject=arm)
+            l=logits[0];z=l-l.max()
+            direct=float(z[index]-np.log(np.exp(z).sum()))
+            seq=self.continuations([p],[answer],arm)[0]
+            if abs(direct-seq["token_lps"][0])>.5:
+                raise RuntimeError("Teacher-forced first-token score disagrees with prefix-only inference")
+
     def inputs(self, texts):
         rows = [self.enc(s) for s in texts]
         pad = self.tokenizer.pad_token_id
