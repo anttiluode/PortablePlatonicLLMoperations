@@ -48,6 +48,19 @@ python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\No
 The new gate is selected by validation write geometry; the prior gate is a fixed
 held-out comparator. See [STAGES.md](STAGES.md).
 
+Real sharpened-gate result: worst off-state write fell to 1.46% (validation) and
+3.50% (held-out), but native task selectivity still missed the gate. Try the
+same fixed gate with an independent up-row read, including a fit-only regression
+of the actual gated product:
+
+```bat
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt" --native-only --adapt-cue --sharpen-gate --decouple-up
+```
+
+This records each positive write amplitude and direct replays of its norm and
+exact local vector to test the amplitude-cliff hypothesis. Previously observed
+held-out countries are exploratory; no foreign patch and no failed-gate patch.
+
 ## New: contrast survival diagnostic (no recalibration)
 
 ```bat

@@ -1,9 +1,9 @@
 import json,tempfile,unittest
 from pathlib import Path
 import numpy as np
-from gated_math import fit_keys,coefficients,program_rows,predict_new,write_geometry
+from gated_math import fit_keys,coefficients,program_rows,predict_new,write_geometry,fit_product_up
 from replicate import main,parse,summarize
-from compile_gated import gate_manifest,GateRefusal,describe_manifest,cue_candidates,select_cue_candidate,sharpen_gate,parse as compile_parse
+from compile_gated import gate_manifest,GateRefusal,describe_manifest,cue_candidates,select_cue_candidate,sharpen_gate,decouple_up,replay_write,parse as compile_parse
 from unittest.mock import patch
 from contrast_duel import file_hash
 from contextlib import redirect_stdout
@@ -47,6 +47,39 @@ class StagedTests(unittest.TestCase):
         self.assertTrue(selected["quiet_predicted"])
         self.assertGreater(len(r["candidates"]),10)
         self.assertLess(selected["geometry"]["positive_relative_error_mean"],.01)
+    def test_decoupled_constant_and_gated_product(self):
+        # Fit features include the shared gate read, the signed read, a constant
+        # anchor direction, and a distinct off direction. Positive amplitudes vary.
+        x=np.array([[.8,1.,1.,0.],[1.2,1.,1.,0.],[.8,-1.,1.,0.],[1.2,-1.,1.,0.],[-1.,0.,1.,1.],[-1.,0.,0.,1.]]*12)
+        y=np.array([[1.,1.],[1.,1.],[1.,-1.],[1.,-1.],[0.,0.],[0.,0.]]*12)
+        hard=np.array([False,False,False,False,True,False]*12)
+        anchor=np.array([True,True,True,True,True,False]*12)
+        keys=np.array([[1.,0.,0.,0.],[0.,1.,0.,0.]])
+        alpha=8.;gain=1.;m=np.array([3.,2.,1.,.5]);d=np.array([.5,-1.,2.,.7])
+        const=np.array([[0.,0.,1.,0.],keys[1]])
+        coupled=coefficients(x,keys,alpha);decoupled=coefficients(x,keys,alpha,const)
+        self.assertLess(abs(decoupled[1,0]-1),abs(coupled[1,0]-1))
+        up=fit_product_up(x,y,keys,alpha,gain,.00001,hard)
+        out=coefficients(x,keys,alpha,up)
+        self.assertLess(np.abs(out[:4]-y[:4]).mean(),np.abs(coupled[:4]-y[:4]).mean())
+        built=program_rows(keys,m,d,alpha,gain,up)
+        np.testing.assert_allclose(predict_new(x,built),out@np.stack([m,d]),atol=1e-5)
+        with redirect_stdout(StringIO()):selected,r=decouple_up(x,y,hard,anchor,x,y,hard,keys,alpha,gain,.00001,{"capital":m+d,"largest":m-d})
+        self.assertEqual(selected.shape,keys.shape)
+        self.assertIn("fixed_sharp_coupled",r["candidates"])
+        self.assertNotEqual(r["selected_validation_geometry_only"],"fixed_sharp_coupled")
+    def test_replay_measured_local_vector(self):
+        rows=[("A","Ac","Al"),("B","Bc","Bl")]
+        vals={"capital":np.array([2.,0.]),"largest":np.array([0.,3.])}
+        deltas=np.array([[0.,4.],[1.,0.],[0.,1.5],[3.,0.]])
+        calls=[]
+        def fake_score(net,rows,texts,batch,edit):
+            calls.append(edit[1]);return np.array([[1.,0.]]),[]
+        with patch("compile_gated.score",side_effect=fake_score):r,t=replay_write(None,rows,15,4,vals,deltas)
+        np.testing.assert_allclose(calls[:4],[[4.,0.],[1.,0.],[0.,1.5],[0.,3.]])
+        np.testing.assert_allclose(calls[4:],deltas)
+        self.assertEqual(r["norm_matched_direct"]["n"],2)
+        self.assertEqual(len(t["exact_final_write_direct"]),2)
     def test_gate_fit(self):
         rng=np.random.default_rng(42)
         y=np.concatenate([np.tile([1.,1.],(16,1)),np.tile([1.,-1.],(16,1)),np.zeros((128,2))])

@@ -29,19 +29,24 @@ def fit_keys(x,y,ridge=.05,hard=None,off_target=0.):
     rhs=z.T@(weights[:,None]*targets)
     return (np.linalg.solve(gram,rhs)/sx[:,None]).T.astype(np.float32)
 
-def coefficients(x,keys,alpha=1.):
+def coefficients(x,keys,alpha=1.,up_keys=None):
     """Exact new-unit output coefficients; old replaced-unit output is separate."""
-    g,s=(np.asarray(x)@np.asarray(keys).T).T
-    k=silu(alpha*g)/silu(alpha)
-    return np.stack((k*g,k*s),axis=-1)
+    z=np.asarray(x);keys=np.asarray(keys)
+    read=z@keys.T;g=read[:,0];k=silu(alpha*g)/silu(alpha)
+    up=read if up_keys is None else z@np.asarray(up_keys).T
+    return k[:,None]*up
 
-def program_rows(keys,m,d,alpha=1.,gain=1.):
+def program_rows(keys,m,d,alpha=1.,gain=1.,up_keys=None):
     """Two SwiGLU units sharing the SAME context gate.
-    At g=1,s=+/-1, write gain*(m +/- d). At g=s=0, write zero."""
+    With coupled up rows, g=1,s=+/-1 writes gain*(m +/- d).
+    With decoupled rows, the same statement holds if the up reads are [1,+/-1].
+    At g=0 the shared gate writes zero."""
     keys=np.asarray(keys,dtype=np.float32);m=np.asarray(m,np.float32);d=np.asarray(d,np.float32)
     if keys.shape!=(2,len(m)) or d.shape!=m.shape:raise ValueError("key/value width mismatch")
+    up=keys.copy() if up_keys is None else np.asarray(up_keys,dtype=np.float32)
+    if up.shape!=keys.shape:raise ValueError("decoupled up rows must match detector width")
     return {"gate":np.stack((alpha*keys[0],alpha*keys[0])),
-            "up":keys.copy(),"down":gain*np.stack((m,d),axis=1)/silu(alpha)}
+            "up":up,"down":gain*np.stack((m,d),axis=1)/silu(alpha)}
 
 def predict_new(x,rows):
     return (silu(np.asarray(x)@rows["gate"].T)*(np.asarray(x)@rows["up"].T))@rows["down"].T
@@ -57,8 +62,23 @@ def write_geometry(c,y,hard,m,d):
     def lengths(a):return np.sqrt(np.maximum(np.einsum("ni,ij,nj->n",a,G,a),0.))
     target=lengths(y[pos]);scale=max(float(target.mean()),1e-10)
     error=lengths(c[pos]-y[pos])/np.maximum(target,1e-10)
+    ratio=lengths(c[pos])/np.maximum(target,1e-10)
     leak=lengths(c[neg])/scale
     hleak=lengths(c[hard])/scale
     return {"positive_relative_error_mean":float(error.mean()),
+            "positive_relative_error_max":float(error.max()),
+            "positive_norm_ratio_mean":float(ratio.mean()),"positive_norm_ratio_min":float(ratio.min()),
+            "positive_norm_ratio_max":float(ratio.max()),
             "hard_negative_max":float(hleak.max()) if len(hleak) else float(leak.max()),
             "negative_q95":float(np.quantile(leak,.95)),"negative_max":float(leak.max())}
+
+
+def fit_product_up(x,y,keys,alpha,gain,ridge=.05,hard=None):
+    """Closed-form up-row regression for the actual gated product, with gate fixed.
+    Let a(x)=gain*SiLU(alpha*g)/SiLU(alpha). Regress [1,s] or [0,0]
+    against a(x)*x. This decouples read amplitude from the switching detector.
+    No city answer labels, optimization steps or additional neurons.
+    """
+    x=np.asarray(x);g=x@np.asarray(keys)[0]
+    a=gain*silu(alpha*g)/silu(alpha)
+    return fit_keys(a[:,None]*x,y,ridge,hard=hard)

@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 from replicate import summarize,read,sample_hashes
 from contrast_duel import load_run,library,sharpen,components,norm,cos,file_hash
-from gated_math import fit_keys,coefficients,program_rows,write_geometry
+from gated_math import fit_keys,coefficients,program_rows,write_geometry,fit_product_up
 from duel import score,joint,icl,rank_validation
 from duel_data import OPS,blocked
 from tasks import prompt,clean_lines
@@ -114,7 +114,7 @@ def records(net,countries,prose,include_answers):
 
 def capture(net,mlp,rows,batch,return_hard=False):
     import torch
-    xx=[];yy=[];hh=[]
+    xx=[];yy=[];hh=[];aa=[]
     with torch.inference_mode():
         for i in range(0,len(rows),batch):
             sub=rows[i:i+batch];ids,mask,_,_=net.inputs([r[0] for r in sub]);captured=[]
@@ -126,24 +126,24 @@ def capture(net,mlp,rows,batch,return_hard=False):
             finally:h.remove()
             if len(captured)!=1:raise RuntimeError("expected one MLP input capture")
             target=np.zeros((sum(len(net.enc(r[0])) for r in sub),2),np.float32)
-            offset=0;hard=np.zeros(len(target),dtype=bool)
+            offset=0;hard=np.zeros(len(target),dtype=bool);anchor=np.zeros(len(target),dtype=bool)
             for t,idx,g,s,tag in sub:
                 n=len(net.enc(t))
                 if idx>=0:
                     if idx>=n:raise RuntimeError("cue anchor outside prompt")
-                    target[offset+idx]=[g,s]
+                    target[offset+idx]=[g,s];anchor[offset+idx]=True
                 # Explicit wrong/absent cue endpoints and post-answer positions
                 # get higher weight only in the new sharpened detector fit.
-                if tag=="uncued":hard[offset+n-1]=True
+                if tag=="uncued":hard[offset+n-1]=True;anchor[offset+n-1]=True
                 elif tag=="answer_suffix_negative" and idx>=0:hard[offset+idx+1:offset+n]=True
                 offset+=n
             if len(target)!=len(captured[0]):raise RuntimeError("state/label count mismatch")
-            xx.append(captured[0]);yy.append(target);hh.append(hard)
+            xx.append(captured[0]);yy.append(target);hh.append(hard);aa.append(anchor)
     result=(np.concatenate(xx),np.concatenate(yy))
-    return (*result,np.concatenate(hh)) if return_hard else result
+    return (*result,np.concatenate(hh),np.concatenate(aa)) if return_hard else result
 
-def detector_metrics(x,y,keys,alpha,gain=1.):
-    c=gain*coefficients(x,keys,alpha);pos=y[:,0]>0;neg=~pos
+def detector_metrics(x,y,keys,alpha,gain=1.,up_keys=None):
+    c=gain*coefficients(x,keys,alpha,up_keys);pos=y[:,0]>0;neg=~pos
     if not pos.any() or not neg.any():raise ValueError("invalid gate evaluation split")
     return {"positive_count":int(pos.sum()),"negative_count":int(neg.sum()),
             "common_mean_abs_error":float(abs(c[pos,0]-1).mean()),
@@ -183,6 +183,36 @@ def sharpen_gate(x,y,hard,xv,yv,hv,baseline,alpha,ridge,values):
     _,label,k,a,gain=best
     print("Selected sharpened gate:",label,summary[label]["geometry"],flush=True)
     return k,a,gain,{"selected_validation_geometry_only":label,"candidates":summary}
+
+
+def decouple_up(x,y,hard,anchor,xv,yv,hv,keys,alpha,gain,ridge,values):
+    """Same fixed gate and two weight slots; fit only anchor/product up reads.
+    Select decoupled arm using validation write geometry, never city scores.
+    The fixed sharp gate is kept and actually measured as the control.
+    """
+    cm=components(values);summary={};best=None
+    labels=np.column_stack([anchor.astype(float),np.zeros(len(anchor))])
+    const=fit_keys(x,labels,ridge)[0]
+    variants=[("fixed_sharp_coupled",keys.copy()),("anchor_constant_common",np.stack([const,keys[1]]))]
+    for r in (.01,.05,.2):
+        up=fit_product_up(x,y,keys,alpha,gain,r,hard)
+        variants.extend([(f"product_common_r{r:g}",np.stack([up[0],keys[1]])),(f"product_both_r{r:g}",up)])
+    for name,up in variants:
+        c=gain*coefficients(xv,keys,alpha,up)
+        geom=write_geometry(c,yv,hv,cm["m"],cm["d"])
+        dm=detector_metrics(xv,yv,keys,alpha,gain,up);passed=all(detector_checks(dm).values())
+        quiet=geom["hard_negative_max"]<=.09 and geom["negative_q95"]<=.05
+        amplitude=geom["positive_norm_ratio_max"]<=1.2
+        obj=max(geom["positive_relative_error_mean"]/.20,geom["positive_relative_error_max"]/.35,
+                geom["hard_negative_max"]/.09,geom["negative_q95"]/.05,geom["positive_norm_ratio_max"]/1.2)
+        summary[name]={"detector":dm,"geometry":geom,"detector_pass":passed,"quiet_predicted":quiet,
+                       "amplitude_cap_predicted":amplitude,"max_normalized_error":obj}
+        if name=="fixed_sharp_coupled":continue
+        key=(passed,quiet and amplitude,-geom["positive_relative_error_mean"] if quiet and amplitude else -obj,-geom["hard_negative_max"])
+        if best is None or key>best[0]:best=(key,name,up)
+    _,name,up=best
+    print("Selected decoupled up:",name,summary[name]["geometry"],flush=True)
+    return up,{"selected_validation_geometry_only":name,"candidates":summary}
 
 
 def quiet_units(net,mlp,x):
@@ -245,6 +275,9 @@ def paired_rows(net,rows,alternate=False):
 def eval_pairs(net,rows,block,batch,values=None,alternate=False):
     a=score(net,rows,[cue_prompt(r[0],CUES["capital"],alternate) for r in rows],batch,None if values is None else (block,values["capital"]))[0]
     b=score(net,rows,[cue_prompt(r[0],CUES["largest"],alternate) for r in rows],batch,None if values is None else (block,values["largest"]))[0]
+    return pair_summary(a,b,rows)
+
+def pair_summary(a,b,rows):
     s=joint(a,b)
     t=[{"country":r[0],"capital":r[1],"largest":r[2],"capital_cue_logp":a[i].tolist(),"largest_cue_logp":b[i].tolist(),
          "capital_margin":float(a[i,0]-a[i,1]),"largest_margin":float(b[i,1]-b[i,0]),
@@ -298,7 +331,7 @@ def select_cue_candidate(net,fit,val,block,batch,old_values,seed):
     return pair,{"selected_validation_only":name,"passed":summary[name]["direct_gate"],"bare":bare,"candidates":summary},trials
 
 
-def fidelity(net,rows,block,batch,patch,values):
+def fidelity(net,rows,block,batch,patch,values,return_deltas=False):
     prompts=[cue_prompt(r[0],CUES[op]) for op in OPS for r in rows]
     negatives=[p for r in rows for p in (prompt(r[0]),cue_prompt(r[0],NULL_CUE),cue_prompt(r[0],EXTRA_CUE))]
     texts=prompts+negatives
@@ -307,13 +340,37 @@ def fidelity(net,rows,block,batch,patch,values):
     diff=new[block]-old[block];want=[values[op] for op in OPS for _ in rows]
     n=len(want);c=[cos(x,y) for x,y in zip(diff[:n],want)]
     scale=float(np.mean([norm(v) for v in want]))
-    return {"cosine_mean":float(np.mean([v if v is not None else 0 for v in c])),
-            "relative_error_mean":float(np.mean([norm(x-y)/max(norm(y),1e-10) for x,y in zip(diff[:n],want)])),
-            "positive_norm_ratio_mean":float(np.mean([norm(x)/max(norm(y),1e-10) for x,y in zip(diff[:n],want)])),
+    ratios=[norm(x)/max(norm(y),1e-10) for x,y in zip(diff[:n],want)]
+    errors=[norm(x-y)/max(norm(y),1e-10) for x,y in zip(diff[:n],want)]
+    result={"cosine_mean":float(np.mean([v if v is not None else 0 for v in c])),
+            "relative_error_mean":float(np.mean(errors)),"relative_error_max":float(max(errors)),
+            "positive_norm_ratio_mean":float(np.mean(ratios)),"positive_norm_ratio_min":float(min(ratios)),"positive_norm_ratio_max":float(max(ratios)),
+            "positive_cases":[{"country":r[0],"op":op,"ratio":float(ratios[i]),"cosine":c[i],"relative_error":float(errors[i])}
+                              for i,(op,r) in enumerate((op,r) for op in OPS for r in rows)],
             "negative_norm_ratio_mean":float(np.mean(np.linalg.norm(diff[n:],axis=1))/max(scale,1e-10)),
             "negative_norm_ratio_max":float(np.max(np.linalg.norm(diff[n:],axis=1))/max(scale,1e-10)),
             "negative_cases":[{"country":r[0],"cue":cue,"ratio":float(norm(diff[n+i*3+j])/max(scale,1e-10))}
                               for i,r in enumerate(rows) for j,cue in enumerate(("absent",NULL_CUE,EXTRA_CUE))]}
+    return (result,diff[:n].copy()) if return_deltas else result
+
+
+def replay_write(net,rows,block,batch,values,deltas):
+    """With patch OFF, replay either the local measured delta's norm in the
+    intended direction or its exact measured vector. Per-item oracle diagnostic;
+    it is not an available autonomous program or selection criterion."""
+    diagnostics={};trials={}
+    for mode in ("norm_matched_direct","exact_final_write_direct"):
+        preds={op:[] for op in OPS}
+        for j,op in enumerate(OPS):
+            for i,r in enumerate(rows):
+                delta=deltas[j*len(rows)+i]
+                value=delta if mode=="exact_final_write_direct" else values[op]*(norm(delta)/max(norm(values[op]),1e-10))
+                p=cue_prompt(r[0],CUES[op])
+                a,_=score(net,[r],[p],batch,(block,value))
+                preds[op].append(a[0])
+        diagnostics[mode],trials[mode]=pair_summary(np.stack(preds["capital"]),np.stack(preds["largest"]),rows)
+    return diagnostics,trials
+
 
 def prose_kl(net,patch,prose,batch):
     """All next-token positions of held-out prose, not only the final token."""
@@ -361,7 +418,7 @@ def main(args):
             "gate_type":"two SwiGLU units with common gate and signed selector","cues":CUES,
             "beta":None if args.native_only else cr["selected_beta_validation_only"],
             "scope":"native_only_no_transport_claim" if args.native_only else "native_then_foreign",
-            "cue_adaptation_exploratory":args.adapt_cue,"gate_sharpening_exploratory":args.sharpen_gate,
+            "cue_adaptation_exploratory":args.adapt_cue,"gate_sharpening_exploratory":args.sharpen_gate,"decoupled_up_exploratory":args.decouple_up,
             "replication_gate":manifest["summary"],"config":vars(args)}
     trials={}
     def save():
@@ -396,10 +453,10 @@ def main(args):
         if min(len(val),len(test))<5:raise ValueError("too few paired cued cases")
         report["eligible"]={"val":[r[0] for r in val],"test":[r[0] for r in test]}
         report["prose_sha256"]={k:__import__("hashlib").sha256("\n".join(v).encode()).hexdigest() for k,v in prose.items()}
-        x,y,hard=capture(net,mlp,records(net,fr,prose["fit"],True),batch,True)
-        xv,yv,hv=capture(net,mlp,records(net,val,prose["val"],args.sharpen_gate),batch,True)
+        x,y,hard,anchor=capture(net,mlp,records(net,fr,prose["fit"],True),batch,True)
+        xv,yv,hv,av=capture(net,mlp,records(net,val,prose["val"],args.sharpen_gate),batch,True)
         keys=fit_keys(x,y,args.ridge)
-        baseline_keys=keys.copy();effective_alpha=args.alpha;gain=1.
+        baseline_keys=keys.copy();effective_alpha=args.alpha;gain=1.;up_keys=None
         report["gate_fit"]=detector_metrics(x,y,keys,args.alpha)
         report["gate_validation"]=detector_metrics(xv,yv,keys,args.alpha)
         indices,write=quiet_units(net,mlp,x)
@@ -416,20 +473,25 @@ def main(args):
             report["baseline_detector"]={"fit":report["gate_fit"],"val":report["gate_validation"],"checks":report["gate_checks"]}
             print("Scanning sharp off-state gates on validation geometry only",flush=True)
             keys,effective_alpha,gain,report["gate_sharpening"]=sharpen_gate(x,y,hard,xv,yv,hv,baseline_keys,args.alpha,args.ridge,B)
-            report["gate_fit"]=detector_metrics(x,y,keys,effective_alpha,gain)
-            report["gate_validation"]=detector_metrics(xv,yv,keys,effective_alpha,gain)
+            if args.decouple_up:
+                print("Fitting constant anchor and exact gated-product up rows; fixed sharp gate",flush=True)
+                up_keys,report["up_decoupling"]=decouple_up(x,y,hard,anchor,xv,yv,hv,keys,effective_alpha,gain,args.ridge,B)
+            report["gate_fit"]=detector_metrics(x,y,keys,effective_alpha,gain,up_keys)
+            report["gate_validation"]=detector_metrics(xv,yv,keys,effective_alpha,gain,up_keys)
             report["gate_checks"]=detector_checks(report["gate_validation"])
             report["effective_gate"]={"alpha":effective_alpha,"gain":gain}
             save()
             if not all(report["gate_checks"].values()):
-                report["status"]="sharpened_detector_gate_failed";save();print("NO WEIGHT EDIT: sharpened detector failed",out);return out
-        del x,y,hard,xv,yv,hv
+                if not args.decouple_up:
+                    report["status"]="sharpened_detector_gate_failed";save();print("NO WEIGHT EDIT: sharpened detector failed",out);return out
+                print("Decoupled detector failed: reversible diagnostic only, no patch can be saved",flush=True)
+        del x,y,hard,anchor,xv,yv,hv,av
         # First prove that the correct native values are usable in the cued socket,
         # then that the weight program reproduces the actual residual write.
         arms=[("native",B)] if args.native_only else [("native",B),("foreign",foreign)]
         for mode,values in arms:
             s=report.setdefault(mode,{})
-            cm=components(values);patch=Patch(mlp,indices,program_rows(keys,cm["m"],cm["d"],effective_alpha,gain))
+            cm=components(values);patch=Patch(mlp,indices,program_rows(keys,cm["m"],cm["d"],effective_alpha,gain,up_keys))
             s["validation"]={};trials[mode]={"val":{},"test":{}}
             v=s["validation"]
             for name,p in (("bare",None),("direct",values)):
@@ -442,9 +504,15 @@ def main(args):
                 print("Direct cue task failed; measuring temporary weight-write mechanism ONLY. No skill or patch claim.",flush=True)
             if mode=="foreign" and v["direct"]["selectivity"]<=0:
                 report["status"]="foreign_cued_direct_gate_failed";save();print("NO FOREIGN WEIGHT EDIT: no positive cued selectivity",out);return out
-            v["fidelity"]=fidelity(net,val,b,batch,patch,values)
+            v["fidelity"],vdeltas=fidelity(net,val,b,batch,patch,values,True)
             with patch:v["compiled"],trials[mode]["val"]["compiled"]=eval_pairs(net,val,b,batch)
             v["prose"]=prose_kl(net,patch,prose["val"],batch)
+            if args.decouple_up:
+                fixed_sharp=Patch(mlp,indices,program_rows(keys,cm["m"],cm["d"],effective_alpha,gain))
+                with fixed_sharp:v["fixed_sharp_compiled"],trials[mode]["val"]["fixed_sharp_compiled"]=eval_pairs(net,val,b,batch)
+                v["fixed_sharp_fidelity"],sdeltas=fidelity(net,val,b,batch,fixed_sharp,values,True)
+                v["replay"],trials[mode]["val"]["replay"]=replay_write(net,val,b,batch,values,vdeltas)
+                v["fixed_sharp_replay"],trials[mode]["val"]["fixed_sharp_replay"]=replay_write(net,val,b,batch,values,sdeltas)
             f=v["fidelity"];p=v["prose"]
             s["checks"]={"write_cosine":f["cosine_mean"]>=.8,"write_relative_error":f["relative_error_mean"]<=.5,
                          "quiet_wrong_or_absent_cue":f["negative_norm_ratio_max"]<=.1,
@@ -452,6 +520,7 @@ def main(args):
                          "selectivity_fidelity":v["compiled"]["selectivity"]>=v["direct"]["selectivity"]-.75,
                          "joint_fidelity":v["compiled"]["both"]>=v["direct"]["both"]-1/len(val)-1e-8}
             if mode=="native":
+                if args.decouple_up:s["checks"]["detector_pass"]=all(report["gate_checks"].values())
                 s["checks"]["native_competence"]=native_competent(v["compiled"])
                 s["checks"]["native_direct_competence"]=direct_ok
                 if args.adapt_cue:s["checks"]["compiled_gain_vs_cued_bare"]=v["compiled"]["selectivity"]-v["bare"]["selectivity"]>=.5
@@ -468,8 +537,14 @@ def main(args):
             for name,p in (("bare",None),("direct",values)):
                 s["test"][name],trials[mode]["test"][name]=eval_pairs(net,test,b,batch,p)
             with patch:s["test"]["compiled"],trials[mode]["test"]["compiled"]=eval_pairs(net,test,b,batch)
-            s["test"]["fidelity"]=fidelity(net,test,b,batch,patch,values)
+            s["test"]["fidelity"],tdeltas=fidelity(net,test,b,batch,patch,values,True)
             s["test"]["prose"]=prose_kl(net,patch,prose["test"],batch)
+            if args.decouple_up:
+                with fixed_sharp:s["test"]["fixed_sharp_compiled"],trials[mode]["test"]["fixed_sharp_compiled"]=eval_pairs(net,test,b,batch)
+                s["test"]["fixed_sharp_fidelity"],sdeltas=fidelity(net,test,b,batch,fixed_sharp,values,True)
+                s["test"]["fixed_sharp_prose"]=prose_kl(net,fixed_sharp,prose["test"],batch)
+                s["test"]["replay"],trials[mode]["test"]["replay"]=replay_write(net,test,b,batch,values,tdeltas)
+                s["test"]["fixed_sharp_replay"],trials[mode]["test"]["fixed_sharp_replay"]=replay_write(net,test,b,batch,values,sdeltas)
             if args.sharpen_gate:
                 # Fixed previous gate as a comparator, after selection is finished.
                 baseline_patch=Patch(mlp,indices,program_rows(baseline_keys,cm["m"],cm["d"],args.alpha))
@@ -495,9 +570,11 @@ def parse(argv=None):
     p.add_argument("--status",action="store_true",help="print per-seed receipts and gate status, without loading a model")
     p.add_argument("--adapt-cue",action="store_true",help="native-only fit-context compensation/re-extraction; validate all candidate directions first")
     p.add_argument("--sharpen-gate",action="store_true",help="fit signed off-state gates and select by validation write geometry; run held-out diagnostics even on failed compiler gate")
+    p.add_argument("--decouple-up",action="store_true",help="fixed sharp gate; compare constant-anchor and closed-form product-fit up rows, with per-item write replay")
     p.add_argument("--batch",type=int);p.add_argument("--ridge",type=float,default=.05)
     p.add_argument("--alpha",type=float,default=1.);p.add_argument("--seed",type=int,default=395)
     a=p.parse_args(argv)
+    if a.decouple_up and not a.sharpen_gate:p.error("--decouple-up requires --sharpen-gate --native-only --adapt-cue")
     if a.sharpen_gate and not (a.native_only and a.adapt_cue):p.error("--sharpen-gate requires --native-only --adapt-cue")
     if a.adapt_cue and not a.native_only:p.error("--adapt-cue is an exploratory native-only experiment; use --native-only")
     if not a.status and not a.calib_file:p.error("--calib-file required unless --status")
