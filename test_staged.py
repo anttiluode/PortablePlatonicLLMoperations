@@ -7,6 +7,8 @@ from compile_gated import gate_manifest,GateRefusal,describe_manifest,cue_candid
 from unittest.mock import patch
 from contrast_duel import file_hash
 from contextlib import redirect_stdout
+from frozen_state_eval import STATES,load_frozen,evaluate as frozen_evaluate
+from gated_math import silu
 from io import StringIO
 
 class StagedTests(unittest.TestCase):
@@ -80,6 +82,33 @@ class StagedTests(unittest.TestCase):
         np.testing.assert_allclose(calls[4:],deltas)
         self.assertEqual(r["norm_matched_direct"]["n"],2)
         self.assertEqual(len(t["exact_final_write_direct"]),2)
+    def test_frozen_patch_receipt_and_dataset(self):
+        self.assertEqual(len(STATES),33)
+        self.assertEqual(len({r[0] for r in STATES}),33)
+        self.assertTrue(all(c!=l for _,c,l in STATES))
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);m=np.array([2.,3.]);v=np.array([1.,-.5]);a=8.;gain=1.1
+            r={"status":"complete","native":{"gate":True,"checks":{"mock":True}},"scope":"native_only_no_transport_claim",
+               "decoupled_up_exploratory":True,"selected_neurons":{"indices":[2,3],"block":15},
+               "effective_gate":{"alpha":a,"gain":gain},"cue_adaptation":{"selected_validation_only":"mock",
+               "candidates":{"mock":{"norms":{"capital":float(np.linalg.norm(m+v)),"largest":float(np.linalg.norm(m-v))}}}}}
+            meta={"mode":"native","validated":True,"block":15,"cues":{"capital":"blick","largest":"vurn"}}
+            (root/"compile_report.json").write_text(json.dumps(r))
+            mat=np.stack([m,v],axis=1)*gain/silu(a)
+            np.savez(root/"native_patch.npz",meta=np.array(json.dumps(meta)),indices=[2,3],gate=mat,up=mat,down=mat,old_gate=mat,old_up=mat,old_down=mat)
+            actual=load_frozen(root)[5]
+            np.testing.assert_allclose(actual["capital"],m+v,rtol=1e-6)
+            np.testing.assert_allclose(actual["largest"],m-v,rtol=1e-6)
+            r["native"]["gate"]=False;(root/"compile_report.json").write_text(json.dumps(r))
+            with self.assertRaises(ValueError):load_frozen(root)
+    def test_frozen_eval_reports_first_token(self):
+        rows=[("AA","capital","largest")]
+        def fake_score(net,rows,texts,batch,edit):
+            return np.array([[2.,1.]]),[{"first_top_id":1,"first_id":1,"first_top":"cap"},{"first_top_id":1,"first_id":2,"first_top":"cap"}]
+        with patch("frozen_state_eval.score",side_effect=fake_score):r,t=frozen_evaluate(None,rows,15,4,"bare")
+        self.assertEqual(r["capital_first_token_top1"],1.)
+        self.assertEqual(r["largest_first_token_top1"],0.)
+        self.assertEqual(len(t),1)
     def test_gate_fit(self):
         rng=np.random.default_rng(42)
         y=np.concatenate([np.tile([1.,1.],(16,1)),np.tile([1.,-1.],(16,1)),np.zeros((128,2))])

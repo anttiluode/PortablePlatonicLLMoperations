@@ -87,6 +87,30 @@ Compare the constant format-anchor common up read (anchor=1 for all query endpoi
 
 Each validation/test country and operation now reports actual positive residual norm ratio, relative error and cosine. With the patch off, two oracle diagnostics replay (1) the intended direction scaled to the measured actual write norm, and (2) the exact measured B15 final-token write. If norm-only replay explains the compiled degradation, amplitude is a supported cause; if exact replay differs from compiled behavior, other positions/answer suffix writes may matter. These are diagnostic interventions, not a deployable method and not used for selection. Earlier states and KV are not recreated by a final-token replay. Report failed gates and test results even when no patch can be saved. All original acceptance thresholds remain. These countries have already been inspected in the earlier runs, so further comparisons on them are exploratory; an independent fresh test set is still needed. The experiment is native-only: adding the same context offset to a foreign pulse is mathematically possible but foreign-operation competence remains to be demonstrated.
 
+### First validation-passing native weight program — frozen receipt
+
+`compile_native_only_20261219-185728` selected `product_both_r0.2` with the fixed sharp gate. **All original validation gates passed**, and a local `native_patch.npz` was saved. No foreign values were compiled.
+
+| Arm | Validation crossover | Validation selectivity | Inspected test crossover | Inspected test selectivity |
+|---|---:|---:|---:|---:|
+| Cued bare | 0/7 | −0.046 | 1/9 | −0.622 |
+| Corrected direct | 5/7 | +5.586 | 2/9 | +4.698 |
+| Sharp coupled gate | 4/7 | +4.167 | 3/9 | +3.488 |
+| Decoupled product-fit weights | 4/7 | +5.321 | 5/9 | +4.027 |
+| Exact local write replay | 4/7 | +5.247 | 5/9 | +4.127 |
+
+Validation write cosine 0.99937, relative error 0.1011, max wrong/absent-cue residual 0.08769. Previously inspected test write cosine 0.99881, relative error 0.1184, max wrong/absent-cue residual **0.1451** (exceeding the validation threshold), prose KL 0.000940 nats/token, perplexity 44.5646 → 44.6239. Alternate wording still gives only 1/9 paired crossovers compared with 5/9 direct: the module is format-specific. The paired score compares two candidate names; it is not free-generation accuracy.
+
+The amplitude mechanism now has causal evidence: sharp-gate Canada/China capital write ratios were 1.288/1.257, versus 1.069/1.059 after decoupling. For Canada the correct full-string log-probability was −0.037 direct, −13.589 coupled, −13.762 norm-only replay, −1.082 decoupled. For China the same values were −0.720, −11.258, −12.381 and −3.571. The norm-matched direct interventions reproduce the earlier collapse, and exact final-token replay nearly reproduces compiled outcomes. These effects support amplitude as a major driver, not a proof that direction and other positions never matter.
+
+**Freeze this patch before a new test:** `frozen_state_eval.py` reads the existing local NPZ (no refitting, recalibration, gate/dose choices, or new patch), verifies saved original weight rows against the actual loaded checkpoint and restores them after each temporary edit. The fresh operand family is all 33 US states with differing capital and largest city/town/village in the 2020 Census, sourced from the [Census Bureau largest-place table](https://www2.census.gov/programs-surveys/sis/resources/slide-rule.pdf#page=3) and [capital table](https://www2.census.gov/govs/pubs/cffr/cffr87.pdf#page=102). Report plain state names and explicitly typed `US state of ...` operands separately; neither is selected after outcomes. This is cross-domain generalization, not a new random sample of countries. Explicit natural-language baseline, cued bare, direct injection, frozen compiled pairs and desired first-token top-1 are scored; known and unseen wrong cues and 64 previously unused prose lines are checked. Do not select or refit based on these results and then call them held out.
+
+```bat
+python3.13 frozen_state_eval.py "runs\20261219-172249_city_duel_s0\contrast_angular_20261219-175800\compile_native_only_20261219-185728" --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+This test is native-only and uses a different operand family, so neither its success nor failure decides cross-model operation transport. Keep the saved native patch local. After recording this fixed evaluation, revisit the earlier cross-model diagnostic candidates (seeds 1 and 4) without silently reclassifying the failed original replication as a pass.
+
 ### Replication receipts, 19 Dec 2026
 
 | Seed | Qwen ICL | Qwen pulse joint | SmolLM ICL | SmolLM pulse joint | Original protocol |

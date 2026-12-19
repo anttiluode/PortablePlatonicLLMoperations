@@ -61,6 +61,18 @@ This records each positive write amplitude and direct replays of its norm and
 exact local vector to test the amplitude-cliff hypothesis. Previously observed
 held-out countries are exploratory; no foreign patch and no failed-gate patch.
 
+**First real validation-passing native patch:** `compile_native_only_20261219-185728`
+passed every validation gate, +5.321 selectivity vs +5.586 direct. The inspected
+test yielded 5/9 crossovers vs 2/9 direct, but wrong-cue max leakage 14.5% and poor
+alternate wording remain limitations. Freeze the saved local patch; no refitting:
+
+```bat
+python3.13 frozen_state_eval.py "runs\20261219-172249_city_duel_s0\contrast_angular_20261219-175800\compile_native_only_20261219-185728" --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+New operands: 33 US states with differing capital and largest 2020 Census place.
+This is a fixed cross-domain test and unseen-cue check, not foreign compilation.
+
 ## New: contrast survival diagnostic (no recalibration)
 
 ```bat
