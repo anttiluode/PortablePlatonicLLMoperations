@@ -28,7 +28,19 @@ The manifest includes every attempt, both before/after scores, gain, native ceil
 python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt"
 ```
 
-The script recomputes the replication gate, checks matched artifact/receipt hashes, and refuses to edit any weights if it fails. It compiles the original seed 0's validated native SmolLM pulse pair first; it attempts the foreign corrected pulse pair only after native validation. The source and frozen bridge are exactly those used in the pilot. No city answers enter the gate labels. Both operations are present **at the same time** in one patch, distinguished only by two arbitrary cues:
+The script recomputes the replication gate, checks matched artifact/receipt hashes, and refuses **foreign** weight compilation if it fails. A failed gate is shown as a controlled stop with per-seed receipts, not a traceback. Inspect the receipt without loading any model:
+
+```bat
+python3.13 compile_gated.py runs\replication.json --status
+```
+
+The native mechanism is an independent question. If foreign replication fails, explicitly run the native-only control using the original clean pilot (the original model and artifact checks and all native validation gates still apply):
+
+```bat
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt" --native-only
+```
+
+This produces only native receipts and no foreign patch, even if replication passes. It makes no claim about cross-model portability. The default full experiment remains unchanged. It compiles the original seed 0's validated native SmolLM pulse pair first; it attempts the foreign corrected pulse pair only after native validation. The source and frozen bridge are exactly those used in the pilot. No city answers enter the gate labels. Both operations are present **at the same time** in one patch, distinguished only by two arbitrary cues:
 
 ```text
 Operation: blick          Operation: vurn
@@ -59,4 +71,4 @@ The compiler produces `compile_report.json`, `compile_trials.json` and (only aft
 
 ## 3. What comes after
 
-If native and foreign compiled readouts both survive the controls, the natural next experiment is rank and ablate pre-existing contrast neurons in the execution window, measuring whether the same suppression kills native and transported operation selectivity (while leaving shared city pressure). This experiment is not yet implemented and should not be run as evidence for a mechanism until the above receipts exist. If the replication gate fails, study the geometry and sampling instead of compiling weights.
+If native and foreign compiled readouts both survive the controls, the natural next experiment is rank and ablate pre-existing contrast neurons in the execution window, measuring whether the same suppression kills native and transported operation selectivity (while leaving shared city pressure). This experiment is not yet implemented and should not be run as evidence for a mechanism until the above receipts exist. If the replication gate fails, study the geometry and sampling instead of compiling foreign weights. The native-only test independently checks the weight-programming mechanism.

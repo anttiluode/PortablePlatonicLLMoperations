@@ -1,6 +1,7 @@
 """Compile one validated native, then foreign city-contrast pair into two SwiGLU units.
 
-Refuses to edit weights unless the real five-seed replication manifest passes.
+Foreign compilation requires real five-seed replication. Explicit native-only
+compilation tests the weight mechanism independently of foreign replication.
 Only temporary in-memory replacements; checkpoint weights are never overwritten.
 """
 import argparse,json,math,random,time
@@ -22,16 +23,65 @@ def cue_prompt(country,cue,alternate=False):
     return (f"Task: {cue}\nQuery: {country}\nAnswer:" if alternate else
             f"Operation: {cue}\nInput: {country}\nResult:")
 
-def gate_manifest(path):
+class GateRefusal(ValueError):
+    """An expected experimental stop, not a software crash."""
+
+
+def describe_manifest(path):
+    r=read(path);cfg=r["config"]
+    summary=summarize(r["entries"],cfg["seeds"],cfg["toy"])
+    print("\nREPLICATION RECEIPTS")
+    for e in r["entries"]:
+        msg=f"  seed {e['seed']}: {e.get('status','unknown')}"
+        if e.get("status")=="complete":
+            msg+=f" | clean={e.get('clean')} | all contrast flags={e.get('all_flags')} | gain={e.get('selectivity_gain',0):+.3f} nats"
+        for k in ("gates","error","exit_code","missing"):
+            if e.get(k):msg+=f" | {k}: {e[k]}"
+        print(msg)
+        for k in ("duel_path","contrast_path"):
+            if e.get(k):print(f"      {k}: {e[k]}")
+        # Distinguish failing the prompted task from failing the extracted pulse.
+        if e.get("duel_path"):
+            dp=Path(e["duel_path"])/"report.json"
+            if dp.is_file():
+                d=read(dp);dc=d.get("config",{})
+                for role in ("source","recipient"):
+                    v=d.get(role,{}).get("validation",{})
+                    if not v:continue
+                    print(f"      {role} native gate: {v.get('gate')}; n={v.get('eligible_val')}")
+                    if v.get("reason"):print("        reason:",v["reason"])
+                    for arm in ("icl","selected"):
+                        j=v.get(arm)
+                        if not j:continue
+                        passed=(j["n"]>=dc.get("min_val",5) and j["both"]>=dc.get("joint_gate",.5) and
+                                min(j["capital"],j["largest"])>=dc.get("arm_gate",.65))
+                        print(f"        {arm}: {'PASS' if passed else 'FAIL'}, both={j['both']:.3f}, cap={j['capital']:.3f}, largest={j['largest']:.3f}, selectivity={j['selectivity']:+.3f}")
+            else:print("      native report not present locally")
+    print(f"Fresh clean runs: {summary['new_clean']}; fresh all-flags passes: {summary['new_all_flags']}")
+    print(f"Fresh median gain: {summary['new_median_gain']}; country-macro gain: {summary['new_country_macro_gain']}")
+    print("Foreign compiler gate:","PASS" if summary["can_attempt_compiler"] else "NOT MET")
+    for k,v in summary["gate_flags"].items():
+        if not v:print("  not met:",k)
+    return summary
+
+
+def gate_manifest(path,native_only=False):
     r=read(path);cfg=r["config"]
     # Recompute the decision, rather than trusting a convenient saved boolean.
     s=summarize(r["entries"],cfg["seeds"],cfg["toy"])
-    if not s["can_attempt_compiler"] or cfg["toy"] or cfg["random_draws"]<3:
-        raise ValueError(f"Replication gate not met: {s['gate_flags']}")
+    # Native compilation tests the recipient's own operation values. It cannot
+    # establish portability and has no scientific dependency on foreign success.
+    # The explicit native-only path still requires the original real clean pilot.
+    if cfg["toy"] or cfg["random_draws"]<3:
+        raise GateRefusal("Real pilot with the original controls required")
+    if not native_only and not s["can_attempt_compiler"]:
+        raise GateRefusal("Foreign replication gate not met; foreign weights will not be edited.")
+    if not s["gate_flags"]["pilot_all_flags"]:
+        raise GateRefusal("Original real pilot did not pass; cannot test native compiler from its saved receipts.")
     if (cfg["rank"],cfg["fit_anchors"],cfg["held_anchors"])!=(256,16384,4096):
         raise ValueError("compiler requires the predeclared default replication map configuration")
     for e in r["entries"]:
-        if e.get("status")!="complete":continue
+        if e.get("status")!="complete" or (native_only and e["seed"]!=0):continue
         dr=Path(e["duel_path"])/"report.json"
         crp=Path(e["contrast_path"])/"contrast_report.json"
         if (file_hash(dr)!=e.get("duel_report_sha256") or file_hash(crp)!=e.get("contrast_report_sha256") or
@@ -200,7 +250,7 @@ def prose_kl(net,patch,prose,batch):
             "ppl_ratio":math.exp((nll1-nll0)/n),"top_token_unchanged":same/n}
 
 def main(args):
-    manifest,entry,cr=gate_manifest(args.manifest)
+    manifest,entry,cr=gate_manifest(args.manifest,args.native_only)
     run=Path(entry["duel_path"]);contrast=Path(entry["contrast_path"])
     orig,A,M,W,errors=load_run(run)
     c=orig["config"];cal=orig["calibration"]
@@ -214,15 +264,17 @@ def main(args):
         raise ValueError("reconstructed native library metadata mismatch")
     for op in OPS:
         if not np.isclose(norm(B[op]),cr["native_reconstruction"][op]["reconstructed_norm"],rtol=2e-5):raise ValueError("native pulse norm mismatch")
-    foreign=sharpen(M,float(cr["selected_beta_validation_only"]),cr["config"]["mode"])
+    foreign=None if args.native_only else sharpen(M,float(cr["selected_beta_validation_only"]),cr["config"]["mode"])
     from model import HF
     import torch
     cfg=orig["config"]
-    out=contrast/f"compile_{time.strftime('%Y%m%d-%H%M%S')}";out.mkdir(exist_ok=False)
+    out=contrast/f"compile_{'native_only_' if args.native_only else ''}{time.strftime('%Y%m%d-%H%M%S')}";out.mkdir(exist_ok=False)
     report={"status":"partial","pilot_path":str(run),"contrast_path":str(contrast),"manifest":args.manifest,
             "manifest_sha256":file_hash(Path(args.manifest)),"contrast_report_sha256":file_hash(contrast/"contrast_report.json"),
             "gate_type":"two SwiGLU units with common gate and signed selector","cues":CUES,
-            "beta":cr["selected_beta_validation_only"],"replication_gate":manifest["summary"],"config":vars(args)}
+            "beta":None if args.native_only else cr["selected_beta_validation_only"],
+            "scope":"native_only_no_transport_claim" if args.native_only else "native_then_foreign",
+            "replication_gate":manifest["summary"],"config":vars(args)}
     trials={}
     def save():
         serialize(out/"compile_report.json",report);serialize(out/"compile_trials.json",trials)
@@ -273,7 +325,8 @@ def main(args):
         report["native"]={};save()
         # First prove that the correct native values are usable in the cued socket,
         # then that the weight program reproduces the actual residual write.
-        for mode,values in (("native",B),("foreign",foreign)):
+        arms=[("native",B)] if args.native_only else [("native",B),("foreign",foreign)]
+        for mode,values in arms:
             s=report.setdefault(mode,{})
             cm=components(values);patch=Patch(mlp,indices,program_rows(keys,cm["m"],cm["d"],args.alpha))
             s["validation"]={};trials[mode]={"val":{},"test":{}}
@@ -318,10 +371,24 @@ def main(args):
 
 def parse(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("manifest");p.add_argument("--calib-file",required=True)
+    p.add_argument("manifest");p.add_argument("--calib-file")
+    p.add_argument("--native-only",action="store_true",help="test native SmolLM weight programming only; no foreign transport or patch")
+    p.add_argument("--status",action="store_true",help="print per-seed receipts and gate status, without loading a model")
     p.add_argument("--batch",type=int);p.add_argument("--ridge",type=float,default=.05)
     p.add_argument("--alpha",type=float,default=1.);p.add_argument("--seed",type=int,default=395)
     a=p.parse_args(argv)
+    if not a.status and not a.calib_file:p.error("--calib-file required unless --status")
     if a.ridge<=0 or a.alpha<=0 or a.batch is not None and a.batch<1:p.error("positive ridge/alpha/batch required")
     return a
-if __name__=="__main__":main(parse())
+if __name__=="__main__":
+    args=parse()
+    if args.status:
+        describe_manifest(args.manifest)
+    else:
+        try:main(args)
+        except GateRefusal as exc:
+            print("STOP:",exc)
+            describe_manifest(args.manifest)
+            if not args.native_only:
+                print("Independent native weight test: rerun this command with --native-only. This does not claim transfer.")
+            raise SystemExit(2)
