@@ -1,0 +1,368 @@
+{
+  "status": "native_compilation_gate_failed",
+  "pilot_path": "runs\\20261219-172249_city_duel_s0",
+  "contrast_path": "runs\\20261219-172249_city_duel_s0\\contrast_angular_20261219-175800",
+  "manifest": "runs\\replication.json",
+  "manifest_sha256": "318f6970500e8614eb71a956588359fb14faa3143139ea42bb89334b88aac503",
+  "contrast_report_sha256": "a856f320dd1eea76b039ed4f17c865927f314014b32bb2b3db7af293d9b68443",
+  "gate_type": "two SwiGLU units with common gate and signed selector",
+  "cues": {
+    "capital": "blick",
+    "largest": "vurn"
+  },
+  "beta": null,
+  "scope": "native_only_no_transport_claim",
+  "cue_adaptation_exploratory": true,
+  "replication_gate": {
+    "planned": 5,
+    "completed": 1,
+    "clean_completed": 1,
+    "new_clean": 0,
+    "new_all_flags": 0,
+    "new_mean_gain": null,
+    "new_median_gain": null,
+    "distinct_new_countries": 0,
+    "new_country_macro_gain": null,
+    "new_country_mean_gains": {},
+    "gate_flags": {
+      "fixed_five_seed_protocol": true,
+      "pilot_all_flags": true,
+      "at_least_three_new_clean": false,
+      "at_least_two_new_all_flags": false,
+      "new_median_gain_at_least_half_nat": false,
+      "new_country_macro_gain_positive": false,
+      "all_planned_attempts_recorded": true,
+      "real_not_synthetic": true
+    },
+    "can_attempt_compiler": false,
+    "note": "Exploratory replication using overlapping countries; gate authorizes a compiler experiment, not a confirmed discovery."
+  },
+  "config": {
+    "manifest": "runs\\replication.json",
+    "calib_file": "D:\\anttiluode\\NotARepo\\calib.txt",
+    "native_only": true,
+    "status": false,
+    "adapt_cue": true,
+    "batch": null,
+    "ridge": 0.05,
+    "alpha": 1.0,
+    "seed": 395
+  },
+  "eligible": {
+    "val": [
+      "Burundi",
+      "Australia",
+      "San Marino",
+      "Canada",
+      "China",
+      "New Zealand",
+      "Myanmar"
+    ],
+    "test": [
+      "Turkey",
+      "Belize",
+      "United States",
+      "United Arab Emirates",
+      "Liechtenstein",
+      "Switzerland",
+      "Ivory Coast",
+      "Morocco",
+      "Ecuador"
+    ]
+  },
+  "prose_sha256": {
+    "fit": "4928c2a770476d92452fb408d7aa2a6adaace26bf7098a1b0d1ac910f736cce9",
+    "val": "664255f825597b9dc165939d2228a665665e32772ef092fbb53fdbeda95d9f46",
+    "test": "841092f9c4adb696268be6d7eb6539d8dcc9215dae6d4f494ae9ad041df695ce"
+  },
+  "gate_fit": {
+    "positive_count": 48,
+    "negative_count": 2591,
+    "common_mean_abs_error": 0.011214839010723739,
+    "signed_mean_abs_error": 0.018122382683225215,
+    "signed_correct": 1.0,
+    "negative_abs_q95": 0.0027272365130188328,
+    "negative_abs_max": 0.21353619596325624
+  },
+  "gate_validation": {
+    "positive_count": 14,
+    "negative_count": 1024,
+    "common_mean_abs_error": 0.16116052862414718,
+    "signed_mean_abs_error": 0.17951836221756182,
+    "signed_correct": 1.0,
+    "negative_abs_q95": 0.029384367043750248,
+    "negative_abs_max": 0.22304972381021568
+  },
+  "selected_neurons": {
+    "indices": [
+      2488,
+      3465
+    ],
+    "fit_max_old_write_norm": [
+      1.3924540281295776,
+      1.5971180200576782
+    ],
+    "block": 15,
+    "parameters_replaced": 12288
+  },
+  "gate_checks": {
+    "signed_accuracy": true,
+    "common_error": true,
+    "signed_error": true,
+    "negative_q95": true
+  },
+  "native": {
+    "validation": {
+      "bare": {
+        "n": 7,
+        "capital": 0.2857142857142857,
+        "largest": 0.7142857142857143,
+        "both": 0.0,
+        "capital_margin": 0.5957216535295758,
+        "largest_margin": -0.641326870237078,
+        "selectivity": -0.045605216707502096
+      },
+      "direct": {
+        "n": 7,
+        "capital": 0.8571428571428571,
+        "largest": 0.7142857142857143,
+        "both": 0.7142857142857143,
+        "capital_margin": 4.316666201289211,
+        "largest_margin": 1.2696667462587357,
+        "selectivity": 5.586332947547946
+      },
+      "fidelity": {
+        "cosine_mean": 0.9994512924126217,
+        "relative_error_mean": 0.16496394075150386,
+        "positive_norm_ratio_mean": 0.9088735669546161,
+        "negative_norm_ratio_mean": 0.10262911021709442,
+        "negative_norm_ratio_max": 0.22146378457546234
+      },
+      "compiled": {
+        "n": 7,
+        "capital": 0.8571428571428571,
+        "largest": 0.8571428571428571,
+        "both": 0.7142857142857143,
+        "capital_margin": 3.35658327330436,
+        "largest_margin": 1.1957478863852364,
+        "selectivity": 4.552331159689596
+      },
+      "prose": {
+        "tokens": 640,
+        "kl_per_token": 0.0010874729545321316,
+        "ppl_before": 52.72694094377615,
+        "ppl_after": 52.61154418716012,
+        "ppl_ratio": 0.997811427051323,
+        "top_token_unchanged": 0.9796875
+      }
+    },
+    "checks": {
+      "write_cosine": true,
+      "write_relative_error": true,
+      "quiet_wrong_or_absent_cue": false,
+      "prose_kl": true,
+      "prose_ppl": true,
+      "selectivity_fidelity": false,
+      "joint_fidelity": true,
+      "native_competence": true,
+      "native_direct_competence": true,
+      "compiled_gain_vs_cued_bare": true
+    },
+    "gate": false
+  },
+  "cue_adaptation": {
+    "selected_validation_only": "context_compensated_x1",
+    "passed": true,
+    "bare": {
+      "n": 7,
+      "capital": 0.2857142857142857,
+      "largest": 0.7142857142857143,
+      "both": 0.0,
+      "capital_margin": 0.5957216535295758,
+      "largest_margin": -0.641326870237078,
+      "selectivity": -0.045605216707502096
+    },
+    "candidates": {
+      "original_x0.5": {
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.5714285714285714,
+        "both": 0.2857142857142857,
+        "capital_margin": 0.9330893797533852,
+        "largest_margin": -0.017693523849759783,
+        "selectivity": 0.9153958559036255,
+        "selectivity_gain_vs_cued_bare": 0.9610010726111275,
+        "direct_gate": false,
+        "norms": {
+          "capital": 159.78717041015625,
+          "largest": 157.49464416503906
+        }
+      },
+      "context_compensated_x0.5": {
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.7142857142857143,
+        "both": 0.42857142857142855,
+        "capital_margin": 0.8163813948631287,
+        "largest_margin": -0.013878873416355677,
+        "selectivity": 0.802502521446773,
+        "selectivity_gain_vs_cued_bare": 0.8481077381542751,
+        "direct_gate": false,
+        "norms": {
+          "capital": 154.61322021484375,
+          "largest": 153.83120727539062
+        }
+      },
+      "cued_icl_x0.5": {
+        "n": 7,
+        "capital": 0.2857142857142857,
+        "largest": 0.7142857142857143,
+        "both": 0.0,
+        "capital_margin": 0.14711972645350865,
+        "largest_margin": -0.3173807007925851,
+        "selectivity": -0.17026097433907644,
+        "selectivity_gain_vs_cued_bare": -0.12465575763157435,
+        "direct_gate": false,
+        "norms": {
+          "capital": 71.095703125,
+          "largest": 69.68226623535156
+        }
+      },
+      "original_x1": {
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.7142857142857143,
+        "both": 0.42857142857142855,
+        "capital_margin": 1.2200456176485335,
+        "largest_margin": 0.7726114818028041,
+        "selectivity": 1.9926570994513375,
+        "selectivity_gain_vs_cued_bare": 2.0382623161588396,
+        "direct_gate": false,
+        "norms": {
+          "capital": 319.5743408203125,
+          "largest": 314.9892883300781
+        }
+      },
+      "context_compensated_x1": {
+        "n": 7,
+        "capital": 0.8571428571428571,
+        "largest": 0.7142857142857143,
+        "both": 0.7142857142857143,
+        "capital_margin": 4.316666201289211,
+        "largest_margin": 1.2696667462587357,
+        "selectivity": 5.586332947547946,
+        "selectivity_gain_vs_cued_bare": 5.631938164255448,
+        "direct_gate": true,
+        "norms": {
+          "capital": 296.5673522949219,
+          "largest": 290.1434020996094
+        }
+      },
+      "cued_icl_x1": {
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.2857142857142857,
+        "both": 0.0,
+        "capital_margin": 0.54657039472035,
+        "largest_margin": -0.10742783546447754,
+        "selectivity": 0.4391425592558725,
+        "selectivity_gain_vs_cued_bare": 0.4847477759633746,
+        "direct_gate": false,
+        "norms": {
+          "capital": 142.19140625,
+          "largest": 139.36453247070312
+        }
+      },
+      "original_x1.5": {
+        "n": 7,
+        "capital": 0.5714285714285714,
+        "largest": 0.14285714285714285,
+        "both": 0.14285714285714285,
+        "capital_margin": -0.15811497824532644,
+        "largest_margin": -2.402909142630441,
+        "selectivity": -2.5610241208757674,
+        "selectivity_gain_vs_cued_bare": -2.515418904168265,
+        "direct_gate": false,
+        "norms": {
+          "capital": 479.3614807128906,
+          "largest": 472.48388671875
+        }
+      },
+      "context_compensated_x1.5": {
+        "n": 7,
+        "capital": 0.5714285714285714,
+        "largest": 0.5714285714285714,
+        "both": 0.2857142857142857,
+        "capital_margin": 0.6085280009678432,
+        "largest_margin": 0.10706836836678642,
+        "selectivity": 0.7155963693346296,
+        "selectivity_gain_vs_cued_bare": 0.7612015860421316,
+        "direct_gate": false,
+        "norms": {
+          "capital": 450.6251220703125,
+          "largest": 440.8077392578125
+        }
+      },
+      "cued_icl_x1.5": {
+        "n": 7,
+        "capital": 0.8571428571428571,
+        "largest": 0.42857142857142855,
+        "both": 0.2857142857142857,
+        "capital_margin": 1.357303845030921,
+        "largest_margin": -0.0856325456074306,
+        "selectivity": 1.2716712994234902,
+        "selectivity_gain_vs_cued_bare": 1.3172765161309923,
+        "direct_gate": false,
+        "norms": {
+          "capital": 213.287109375,
+          "largest": 209.0467987060547
+        }
+      },
+      "original_x2": {
+        "n": 7,
+        "capital": 1.0,
+        "largest": 0.2857142857142857,
+        "both": 0.2857142857142857,
+        "capital_margin": 1.188138689313616,
+        "largest_margin": -2.0053067888532365,
+        "selectivity": -0.8171680995396206,
+        "selectivity_gain_vs_cued_bare": -0.7715628828321185,
+        "direct_gate": false,
+        "norms": {
+          "capital": 639.148681640625,
+          "largest": 629.9785766601562
+        }
+      },
+      "context_compensated_x2": {
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.42857142857142855,
+        "both": 0.2857142857142857,
+        "capital_margin": -0.06452887398856026,
+        "largest_margin": -0.9030070986066546,
+        "selectivity": -0.9675359725952148,
+        "selectivity_gain_vs_cued_bare": -0.9219307558877128,
+        "direct_gate": false,
+        "norms": {
+          "capital": 607.6492919921875,
+          "largest": 595.0200805664062
+        }
+      },
+      "cued_icl_x2": {
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.5714285714285714,
+        "both": 0.42857142857142855,
+        "capital_margin": 1.1151485102517265,
+        "largest_margin": 0.31641859667641775,
+        "selectivity": 1.4315671069281442,
+        "selectivity_gain_vs_cued_bare": 1.4771723236356462,
+        "direct_gate": false,
+        "norms": {
+          "capital": 284.3828125,
+          "largest": 278.72906494140625
+        }
+      }
+    }
+  }
+}

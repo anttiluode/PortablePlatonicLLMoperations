@@ -1,0 +1,134 @@
+{
+  "status": "native_cued_direct_gate_failed",
+  "pilot_path": "runs\\20261219-172249_city_duel_s0",
+  "contrast_path": "runs\\20261219-172249_city_duel_s0\\contrast_angular_20261219-175800",
+  "manifest": "runs\\replication.json",
+  "manifest_sha256": "318f6970500e8614eb71a956588359fb14faa3143139ea42bb89334b88aac503",
+  "contrast_report_sha256": "a856f320dd1eea76b039ed4f17c865927f314014b32bb2b3db7af293d9b68443",
+  "gate_type": "two SwiGLU units with common gate and signed selector",
+  "cues": {
+    "capital": "blick",
+    "largest": "vurn"
+  },
+  "beta": null,
+  "scope": "native_only_no_transport_claim",
+  "replication_gate": {
+    "planned": 5,
+    "completed": 1,
+    "clean_completed": 1,
+    "new_clean": 0,
+    "new_all_flags": 0,
+    "new_mean_gain": null,
+    "new_median_gain": null,
+    "distinct_new_countries": 0,
+    "new_country_macro_gain": null,
+    "new_country_mean_gains": {},
+    "gate_flags": {
+      "fixed_five_seed_protocol": true,
+      "pilot_all_flags": true,
+      "at_least_three_new_clean": false,
+      "at_least_two_new_all_flags": false,
+      "new_median_gain_at_least_half_nat": false,
+      "new_country_macro_gain_positive": false,
+      "all_planned_attempts_recorded": true,
+      "real_not_synthetic": true
+    },
+    "can_attempt_compiler": false,
+    "note": "Exploratory replication using overlapping countries; gate authorizes a compiler experiment, not a confirmed discovery."
+  },
+  "config": {
+    "manifest": "runs\\replication.json",
+    "calib_file": "D:\\anttiluode\\NotARepo\\calib.txt",
+    "native_only": true,
+    "status": false,
+    "batch": null,
+    "ridge": 0.05,
+    "alpha": 1.0,
+    "seed": 395
+  },
+  "eligible": {
+    "val": [
+      "Burundi",
+      "Australia",
+      "San Marino",
+      "Canada",
+      "China",
+      "New Zealand",
+      "Myanmar"
+    ],
+    "test": [
+      "Turkey",
+      "Belize",
+      "United States",
+      "United Arab Emirates",
+      "Liechtenstein",
+      "Switzerland",
+      "Ivory Coast",
+      "Morocco",
+      "Ecuador"
+    ]
+  },
+  "prose_sha256": {
+    "fit": "4928c2a770476d92452fb408d7aa2a6adaace26bf7098a1b0d1ac910f736cce9",
+    "val": "664255f825597b9dc165939d2228a665665e32772ef092fbb53fdbeda95d9f46",
+    "test": "841092f9c4adb696268be6d7eb6539d8dcc9215dae6d4f494ae9ad041df695ce"
+  },
+  "gate_fit": {
+    "positive_count": 48,
+    "negative_count": 2591,
+    "common_mean_abs_error": 0.011214839010723739,
+    "signed_mean_abs_error": 0.018122382683225215,
+    "signed_correct": 1.0,
+    "negative_abs_q95": 0.0027272365130188328,
+    "negative_abs_max": 0.21353619596325624
+  },
+  "gate_validation": {
+    "positive_count": 14,
+    "negative_count": 1024,
+    "common_mean_abs_error": 0.16116052862414718,
+    "signed_mean_abs_error": 0.17951836221756182,
+    "signed_correct": 1.0,
+    "negative_abs_q95": 0.029384367043750248,
+    "negative_abs_max": 0.22304972381021568
+  },
+  "selected_neurons": {
+    "indices": [
+      2488,
+      3465
+    ],
+    "fit_max_old_write_norm": [
+      1.3924540281295776,
+      1.5971180200576782
+    ],
+    "block": 15,
+    "parameters_replaced": 12288
+  },
+  "gate_checks": {
+    "signed_accuracy": true,
+    "common_error": true,
+    "signed_error": true,
+    "negative_q95": true
+  },
+  "native": {
+    "validation": {
+      "bare": {
+        "n": 7,
+        "capital": 0.2857142857142857,
+        "largest": 0.7142857142857143,
+        "both": 0.0,
+        "capital_margin": 0.5957216535295758,
+        "largest_margin": -0.641326870237078,
+        "selectivity": -0.045605216707502096
+      },
+      "direct": {
+        "n": 7,
+        "capital": 0.7142857142857143,
+        "largest": 0.7142857142857143,
+        "both": 0.42857142857142855,
+        "capital_margin": 1.2200456176485335,
+        "largest_margin": 0.7726114818028041,
+        "selectivity": 1.9926570994513375
+      }
+    }
+  }
+}
