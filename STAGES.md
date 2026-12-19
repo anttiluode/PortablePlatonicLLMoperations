@@ -40,7 +40,32 @@ The native mechanism is an independent question. If foreign replication fails, e
 python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt" --native-only
 ```
 
-This produces only native receipts and no foreign patch, even if replication passes. It makes no claim about cross-model portability. The default full experiment remains unchanged. It compiles the original seed 0's validated native SmolLM pulse pair first; it attempts the foreign corrected pulse pair only after native validation. The source and frozen bridge are exactly those used in the pilot. No city answers enter the gate labels. Both operations are present **at the same time** in one patch, distinguished only by two arbitrary cues:
+This produces only native receipts and no foreign patch, even if replication passes. It makes no claim about cross-model portability. The default full experiment remains unchanged.
+
+### Native cue-context follow-up (exploratory)
+
+The first native-only attempt passed detector validation but failed direct native pulse competency after the arbitrary cue prefix was added. This is a new socket, not the original bare prompt. Run:
+
+```bat
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt" --native-only --adapt-cue
+```
+
+This keeps the pilot block fixed at B15, and compares 12 directions at that socket: the original pulses at four doses, context-compensated pulses (`dose * original + mean(h_bare − h_cued)`), and fit-only ICL pulses re-extracted against the exact cued baseline. Both state differences use fit countries only. All candidates are scored on validation, recorded, and selected by the original joint/arm competence rule plus at least +0.5 nats gain over the cued bare baseline; no test score is used for selection. Earlier KV/context routes are not guaranteed equivalent, so geometry alone is not proof.
+
+If no candidate passes, the best validation candidate is used only for a temporary, reversible structural diagnostic (actual write fidelity, compiled margins, wrong-cue leakage and prose effects). No patch receipt is saved, no skill is claimed, and foreign compilation is never attempted. This separates failure of cue-conditioned task competency from failure of the weight-writing mechanism. If the detector itself fails, no weight edit is made. The existing strict default and native-only experiment are unchanged.
+
+### Replication receipts, 19 Dec 2026
+
+| Seed | Qwen ICL | Qwen pulse joint | SmolLM ICL | SmolLM pulse joint | Original protocol |
+|---|---|---:|---|---:|---|
+| 0 | pass | 4/7 | pass | 6/7 | complete |
+| 1 | fail | 4/7 (pass) | fail | 6/7 (pass) | stopped before map |
+| 2 | fail | 2/7 (fail) | pass | 4/7 (pass) | stopped before map |
+| 3 | pass | 3/7 (fail) | fail | 4/7 (pass) | stopped before map |
+| 4 | fail | 4/7 (pass) | pass | 5/7 (pass) | stopped before map |
+
+The original gate requires BOTH prompted ICL and native pulses to pass. Thus the four fresh stopped seeds are not failed *transport* measurements, and SmolLM's extracted native pulse actually passes 5/5 validation splits. Seeds 1 and 4 have useful pulse pairs on both sides despite ICL gate failures. Optional exploratory transport on these seeds can use the existing `duel.py --diagnostic --seed 1` or `--seed 4` followed by `contrast_duel.py` on each resulting folder; their original failures remain marked, and these diagnostic runs cannot qualify the original replication or unlock foreign weights. They are chosen on validation evidence, but after inspection of the original runs, not a predeclared replication.
+ It compiles the original seed 0's validated native SmolLM pulse pair first; it attempts the foreign corrected pulse pair only after native validation. The source and frozen bridge are exactly those used in the pilot. No city answers enter the gate labels. Both operations are present **at the same time** in one patch, distinguished only by two arbitrary cues:
 
 ```text
 Operation: blick          Operation: vurn

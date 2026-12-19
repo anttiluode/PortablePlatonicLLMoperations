@@ -25,6 +25,17 @@ python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\No
 
 The latter tests only SmolLM's own measured operations; it never compiles foreign weights or claims portability.
 
+If the native pulse fails after adding the arbitrary cue prefix, run the exploratory
+cue-context correction (fit-only re-extraction or context offset, validation-only
+choice; original foreign gate unchanged):
+
+```bat
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt" --native-only --adapt-cue
+```
+
+A failed direct task now has a separately labeled temporary weight-write diagnostic
+in this exploratory mode; no deployable patch is saved if the direct task fails.
+
 ## New: contrast survival diagnostic (no recalibration)
 
 ```bat

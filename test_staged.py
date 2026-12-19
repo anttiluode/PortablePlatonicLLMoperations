@@ -3,7 +3,8 @@ from pathlib import Path
 import numpy as np
 from gated_math import fit_keys,coefficients,program_rows,predict_new
 from replicate import main,parse,summarize
-from compile_gated import gate_manifest,GateRefusal,describe_manifest
+from compile_gated import gate_manifest,GateRefusal,describe_manifest,cue_candidates,select_cue_candidate,parse as compile_parse
+from unittest.mock import patch
 from contrast_duel import file_hash
 from contextlib import redirect_stdout
 from io import StringIO
@@ -30,6 +31,42 @@ class StagedTests(unittest.TestCase):
         r=summarize(entries,[0,1,2,3,4],False)
         self.assertFalse(r["can_attempt_compiler"])
         self.assertEqual(r["new_clean"],0)
+    def test_cue_candidate_geometry(self):
+        rows=[("FitA","A-cap","A-largest"),("FitB","B-cap","B-largest")]
+        old={"capital":np.array([10.,20.]),"largest":np.array([30.,40.])}
+        def fake_batches(net,texts,blocks,batch):
+            v=[]
+            for t in texts:
+                self.assertIn("Fit",t)
+                if "Operation: blick" in t:
+                    val=[5.,7.] if t.startswith("Return the capital") else [2.,3.]
+                elif "Operation: vurn" in t:
+                    val=[7.,10.] if t.startswith("Return the largest") else [3.,4.]
+                else:val=[1.,2.]
+                v.append(val)
+            return {blocks[0]:np.asarray(v)},None
+        with patch("compile_gated.batches",side_effect=fake_batches):
+            candidates=dict(cue_candidates(None,rows,15,4,old,0))
+        self.assertEqual(len(candidates),12)
+        np.testing.assert_allclose(candidates["context_compensated_x1"]["capital"],[9.,19.])
+        np.testing.assert_allclose(candidates["context_compensated_x1"]["largest"],[28.,38.])
+        np.testing.assert_allclose(candidates["cued_icl_x1"]["capital"],[3.,4.])
+        np.testing.assert_allclose(candidates["cued_icl_x1"]["largest"],[4.,6.])
+    def test_cue_candidate_must_pass_task_and_gain(self):
+        bad={"capital":np.array([1.]),"largest":np.array([1.])}
+        good={"capital":np.array([2.]),"largest":np.array([2.])}
+        def fake_eval(net,rows,block,batch,values=None):
+            v=0 if values is None else float(values["capital"][0])
+            # The higher selectivity arm fails balanced competence.
+            return {"n":7,"both":.571 if v==2 else .429,"capital":.70,"largest":.70 if v==2 else .57,
+                    "selectivity":6. if v==1 else 2. if v==2 else 1.},[]
+        with patch("compile_gated.cue_candidates",return_value=iter([("bad",bad),("good",good)])),patch("compile_gated.eval_pairs",side_effect=fake_eval):
+            pair,report,trials=select_cue_candidate(None,[],[],15,4,bad,0)
+        self.assertEqual(report["selected_validation_only"],"good")
+        self.assertTrue(report["passed"])
+        self.assertEqual(len(report["candidates"]),2)
+        self.assertIs(pair,good)
+        with self.assertRaises(SystemExit),redirect_stdout(StringIO()):compile_parse(["runs/replication.json","--calib-file","calib.txt","--adapt-cue"])
     def test_native_only_does_not_depend_on_foreign_results(self):
         # Mock receipts test control flow only, not a real model or native competence.
         with tempfile.TemporaryDirectory() as d:

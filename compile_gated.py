@@ -10,7 +10,7 @@ import numpy as np
 from replicate import summarize,read,sample_hashes
 from contrast_duel import load_run,library,sharpen,components,norm,cos,file_hash
 from gated_math import fit_keys,coefficients,program_rows
-from duel import score,joint
+from duel import score,joint,icl,rank_validation
 from duel_data import OPS,blocked
 from tasks import prompt,clean_lines
 from portable import batches,serialize
@@ -213,6 +213,53 @@ def eval_pairs(net,rows,block,batch,values=None,alternate=False):
          "crossover":bool((a[i,0]>a[i,1]) and (b[i,1]>b[i,0]))} for i,r in enumerate(rows)]
     return s,t
 
+def native_competent(s):
+    return s["n"]>=5 and s["both"]>=.5 and min(s["capital"],s["largest"])>=.65
+
+
+def cue_candidates(net,fit,block,batch,old_values,seed):
+    """All estimated directions use fit countries only, at the exact cued socket.
+    Compensation tries to reproduce the bare + original-pulse state. Re-extraction
+    instead uses an operation-conditioned ICL state with the same cued query suffix.
+    Neither makes earlier context/KV identical; direct validation decides usefulness.
+    """
+    bare,_=batches(net,[prompt(r[0]) for r in fit],(block,),batch=batch)
+    offset={};fresh={}
+    for op in OPS:
+        cued=[cue_prompt(r[0],CUES[op]) for r in fit]
+        demonstration=icl(net,fit,fit,op,seed+100)
+        prefixes=[]
+        for r,p,c in zip(fit,demonstration,cued):
+            end=prompt(r[0])
+            if not p.endswith(end):raise ValueError("unexpected ICL query suffix")
+            prefixes.append(p[:-len(end)]+c)
+        h,_=batches(net,cued,(block,),batch=batch)
+        ref,_=batches(net,prefixes,(block,),batch=batch)
+        offset[op]=(bare[block]-h[block]).mean(0)
+        fresh[op]=(ref[block]-h[block]).mean(0)
+    for scale in (.5,1.,1.5,2.):
+        yield f"original_x{scale:g}",{op:old_values[op]*scale for op in OPS}
+        yield f"context_compensated_x{scale:g}",{op:old_values[op]*scale+offset[op] for op in OPS}
+        yield f"cued_icl_x{scale:g}",{op:fresh[op]*scale for op in OPS}
+
+
+def select_cue_candidate(net,fit,val,block,batch,old_values,seed):
+    bare,rows=eval_pairs(net,val,block,batch)
+    summary={};trials={"bare":rows};best=None
+    for name,pair in cue_candidates(net,fit,block,batch,old_values,seed):
+        m,rows=eval_pairs(net,val,block,batch,pair)
+        gain=m["selectivity"]-bare["selectivity"]
+        passed=native_competent(m) and gain>=.5
+        summary[name]={**m,"selectivity_gain_vs_cued_bare":gain,"direct_gate":passed,
+                       "norms":{op:norm(pair[op]) for op in OPS}}
+        trials[name]=rows
+        key=(passed,*rank_validation(m))
+        if best is None or key>best[0]:best=(key,name,pair)
+        print("cued direct",name,"both",round(m["both"],3),"selectivity",round(m["selectivity"],3),"pass",passed,flush=True)
+    _,name,pair=best
+    return pair,{"selected_validation_only":name,"passed":summary[name]["direct_gate"],"bare":bare,"candidates":summary},trials
+
+
 def fidelity(net,rows,block,batch,patch,values):
     prompts=[cue_prompt(r[0],CUES[op]) for op in OPS for r in rows]
     negatives=[p for r in rows for p in (prompt(r[0]),cue_prompt(r[0],NULL_CUE),cue_prompt(r[0],EXTRA_CUE))]
@@ -274,6 +321,7 @@ def main(args):
             "gate_type":"two SwiGLU units with common gate and signed selector","cues":CUES,
             "beta":None if args.native_only else cr["selected_beta_validation_only"],
             "scope":"native_only_no_transport_claim" if args.native_only else "native_then_foreign",
+            "cue_adaptation_exploratory":args.adapt_cue,
             "replication_gate":manifest["summary"],"config":vars(args)}
     trials={}
     def save():
@@ -323,6 +371,10 @@ def main(args):
         if not all(report["gate_checks"].values()):
             report["status"]="detector_gate_failed";save();print("NO WEIGHT EDIT: detector validation failed",out);return out
         report["native"]={};save()
+        if args.adapt_cue:
+            print("Scanning native cue-context compensation/re-extraction on validation only",flush=True)
+            B,report["cue_adaptation"],trials["cue_adaptation"]=select_cue_candidate(net,fr,val,b,batch,B,cfg["seed"])
+            save()
         # First prove that the correct native values are usable in the cued socket,
         # then that the weight program reproduces the actual residual write.
         arms=[("native",B)] if args.native_only else [("native",B),("foreign",foreign)]
@@ -333,8 +385,12 @@ def main(args):
             v=s["validation"]
             for name,p in (("bare",None),("direct",values)):
                 v[name],trials[mode]["val"][name]=eval_pairs(net,val,b,batch,p)
-            if mode=="native" and (v["direct"]["both"]<.5 or min(v["direct"]["capital"],v["direct"]["largest"])<.65):
+            direct_ok=native_competent(v["direct"])
+            if args.adapt_cue and mode=="native":direct_ok=direct_ok and v["direct"]["selectivity"]-v["bare"]["selectivity"]>=.5
+            if mode=="native" and not direct_ok and not args.adapt_cue:
                 report["status"]="native_cued_direct_gate_failed";save();print("NO WEIGHT EDIT: native direct cued ceiling failed",out);return out
+            if mode=="native" and not direct_ok:
+                print("Direct cue task failed; measuring temporary weight-write mechanism ONLY. No skill or patch claim.",flush=True)
             if mode=="foreign" and v["direct"]["selectivity"]<=0:
                 report["status"]="foreign_cued_direct_gate_failed";save();print("NO FOREIGN WEIGHT EDIT: no positive cued selectivity",out);return out
             v["fidelity"]=fidelity(net,val,b,batch,patch,values)
@@ -346,8 +402,14 @@ def main(args):
                          "prose_kl":p["kl_per_token"]<=.05,"prose_ppl":p["ppl_ratio"]<=1.05,
                          "selectivity_fidelity":v["compiled"]["selectivity"]>=v["direct"]["selectivity"]-.75,
                          "joint_fidelity":v["compiled"]["both"]>=v["direct"]["both"]-1/len(val)-1e-8}
-            if mode=="native":s["checks"]["native_competence"]=v["compiled"]["both"]>=.5 and min(v["compiled"]["capital"],v["compiled"]["largest"])>=.65
+            if mode=="native":
+                s["checks"]["native_competence"]=native_competent(v["compiled"])
+                s["checks"]["native_direct_competence"]=direct_ok
+                if args.adapt_cue:s["checks"]["compiled_gain_vs_cued_bare"]=v["compiled"]["selectivity"]-v["bare"]["selectivity"]>=.5
             s["gate"]=all(s["checks"].values());save()
+            if mode=="native" and not direct_ok:
+                report["status"]="native_mechanism_diagnostic_cued_task_failed";save()
+                print("Saved temporary weight mechanism diagnostic, no patch:",out,flush=True);return out
             if not s["gate"]:
                 report["status"]=mode+"_compilation_gate_failed";save();print("STOP: failed "+mode+" validation",out);return out
             patch.save(out/f"{mode}_patch.npz",{"model":net.name,"revision":net.revision,"block":b,"cues":CUES,"mode":mode,
@@ -374,9 +436,11 @@ def parse(argv=None):
     p.add_argument("manifest");p.add_argument("--calib-file")
     p.add_argument("--native-only",action="store_true",help="test native SmolLM weight programming only; no foreign transport or patch")
     p.add_argument("--status",action="store_true",help="print per-seed receipts and gate status, without loading a model")
+    p.add_argument("--adapt-cue",action="store_true",help="native-only fit-context compensation/re-extraction; validate all candidate directions first")
     p.add_argument("--batch",type=int);p.add_argument("--ridge",type=float,default=.05)
     p.add_argument("--alpha",type=float,default=1.);p.add_argument("--seed",type=int,default=395)
     a=p.parse_args(argv)
+    if a.adapt_cue and not a.native_only:p.error("--adapt-cue is an exploratory native-only experiment; use --native-only")
     if not a.status and not a.calib_file:p.error("--calib-file required unless --status")
     if a.ridge<=0 or a.alpha<=0 or a.batch is not None and a.batch<1:p.error("positive ridge/alpha/batch required")
     return a
