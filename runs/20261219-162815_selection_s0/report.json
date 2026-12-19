@@ -1,0 +1,1513 @@
+{
+  "config": {
+    "task": "selection",
+    "donor": "Qwen/Qwen3-1.7B",
+    "recipient": "HuggingFaceTB/SmolLM2-1.7B",
+    "calib_file": "D:\\anttiluode\\NotARepo\\calib.txt",
+    "out": "runs",
+    "seed": 0,
+    "items": 24,
+    "source": null,
+    "recipient_block": null,
+    "late_source": null,
+    "late_recipient": null,
+    "rank": 256,
+    "ridge": 0.05,
+    "fit_anchors": 16384,
+    "held_anchors": 4096,
+    "max_lines": 20000,
+    "batch": 4,
+    "dose": 1.0,
+    "map_gate": 0.1,
+    "selection_gate": 0.65,
+    "skill_gate": 0.4,
+    "device": "auto",
+    "dtype": "auto",
+    "toy": false
+  },
+  "status": "complete",
+  "synthetic": false,
+  "calibration": {
+    "available_fit_lines": 15000,
+    "available_held_lines": 5000,
+    "available_fit_anchors": 373710,
+    "available_held_anchors": 124607,
+    "fit_lines": 654,
+    "held_lines": 157,
+    "grid_lines": 0,
+    "anchors": 16384,
+    "held_anchors": 4096,
+    "grid_anchors": 0,
+    "clean_lines": 51514,
+    "fit_sha256": "92225bb82635312023054f404b3726ed27b654734ab428829ec5939f05580080",
+    "held_sha256": "dca98e60dfa2e6df8534aa2e5f31ec41aed3d3c7456c977d3de6995ae07fb223"
+  },
+  "splits": {
+    "first": {
+      "demos": [
+        [
+          "purple, silver, red",
+          "purple",
+          "selection"
+        ],
+        [
+          "red, silver, purple",
+          "red",
+          "selection"
+        ],
+        [
+          "white, gray, yellow",
+          "white",
+          "selection"
+        ],
+        [
+          "yellow, gray, white",
+          "yellow",
+          "selection"
+        ],
+        [
+          "purple, white, yellow",
+          "purple",
+          "selection"
+        ],
+        [
+          "yellow, white, purple",
+          "yellow",
+          "selection"
+        ],
+        [
+          "orange, pink, black",
+          "orange",
+          "selection"
+        ],
+        [
+          "black, pink, orange",
+          "black",
+          "selection"
+        ]
+      ],
+      "fit": [
+        [
+          "gray, green, white",
+          "gray",
+          "selection"
+        ],
+        [
+          "white, green, gray",
+          "white",
+          "selection"
+        ],
+        [
+          "green, blue, pink",
+          "green",
+          "selection"
+        ],
+        [
+          "pink, blue, green",
+          "pink",
+          "selection"
+        ],
+        [
+          "silver, white, gray",
+          "silver",
+          "selection"
+        ],
+        [
+          "gray, white, silver",
+          "gray",
+          "selection"
+        ],
+        [
+          "gold, pink, green",
+          "gold",
+          "selection"
+        ],
+        [
+          "green, pink, gold",
+          "green",
+          "selection"
+        ],
+        [
+          "white, blue, gold",
+          "white",
+          "selection"
+        ],
+        [
+          "gold, blue, white",
+          "gold",
+          "selection"
+        ],
+        [
+          "brown, orange, yellow",
+          "brown",
+          "selection"
+        ],
+        [
+          "yellow, orange, brown",
+          "yellow",
+          "selection"
+        ],
+        [
+          "gray, blue, orange",
+          "gray",
+          "selection"
+        ],
+        [
+          "orange, blue, gray",
+          "orange",
+          "selection"
+        ],
+        [
+          "purple, orange, pink",
+          "purple",
+          "selection"
+        ],
+        [
+          "pink, orange, purple",
+          "pink",
+          "selection"
+        ]
+      ],
+      "val": [
+        [
+          "tiger, bird, duck",
+          "tiger",
+          "selection"
+        ],
+        [
+          "duck, bird, tiger",
+          "duck",
+          "selection"
+        ],
+        [
+          "rabbit, goat, duck",
+          "rabbit",
+          "selection"
+        ],
+        [
+          "duck, goat, rabbit",
+          "duck",
+          "selection"
+        ],
+        [
+          "fish, cat, duck",
+          "fish",
+          "selection"
+        ],
+        [
+          "duck, cat, fish",
+          "duck",
+          "selection"
+        ],
+        [
+          "cat, dog, sheep",
+          "cat",
+          "selection"
+        ],
+        [
+          "sheep, dog, cat",
+          "sheep",
+          "selection"
+        ],
+        [
+          "goat, tiger, cat",
+          "goat",
+          "selection"
+        ],
+        [
+          "cat, tiger, goat",
+          "cat",
+          "selection"
+        ],
+        [
+          "lion, rabbit, mouse",
+          "lion",
+          "selection"
+        ],
+        [
+          "mouse, rabbit, lion",
+          "mouse",
+          "selection"
+        ]
+      ],
+      "test": [
+        [
+          "lamp, door, table",
+          "lamp",
+          "selection"
+        ],
+        [
+          "table, door, lamp",
+          "table",
+          "selection"
+        ],
+        [
+          "lamp, phone, pencil",
+          "lamp",
+          "selection"
+        ],
+        [
+          "pencil, phone, lamp",
+          "pencil",
+          "selection"
+        ],
+        [
+          "lamp, shelf, clock",
+          "lamp",
+          "selection"
+        ],
+        [
+          "clock, shelf, lamp",
+          "clock",
+          "selection"
+        ],
+        [
+          "bed, table, book",
+          "bed",
+          "selection"
+        ],
+        [
+          "book, table, bed",
+          "book",
+          "selection"
+        ],
+        [
+          "door, clock, bed",
+          "door",
+          "selection"
+        ],
+        [
+          "bed, clock, door",
+          "bed",
+          "selection"
+        ],
+        [
+          "table, desk, clock",
+          "table",
+          "selection"
+        ],
+        [
+          "clock, desk, table",
+          "clock",
+          "selection"
+        ],
+        [
+          "desk, table, clock",
+          "desk",
+          "selection"
+        ],
+        [
+          "clock, table, desk",
+          "clock",
+          "selection"
+        ],
+        [
+          "door, clock, lamp",
+          "door",
+          "selection"
+        ],
+        [
+          "lamp, clock, door",
+          "lamp",
+          "selection"
+        ],
+        [
+          "phone, clock, pencil",
+          "phone",
+          "selection"
+        ],
+        [
+          "pencil, clock, phone",
+          "pencil",
+          "selection"
+        ],
+        [
+          "desk, bed, table",
+          "desk",
+          "selection"
+        ],
+        [
+          "table, bed, desk",
+          "table",
+          "selection"
+        ],
+        [
+          "phone, wall, door",
+          "phone",
+          "selection"
+        ],
+        [
+          "door, wall, phone",
+          "door",
+          "selection"
+        ],
+        [
+          "phone, lamp, desk",
+          "phone",
+          "selection"
+        ],
+        [
+          "desk, lamp, phone",
+          "desk",
+          "selection"
+        ]
+      ]
+    },
+    "last": {
+      "demos": [
+        [
+          "purple, silver, red",
+          "red",
+          "selection"
+        ],
+        [
+          "red, silver, purple",
+          "purple",
+          "selection"
+        ],
+        [
+          "white, gray, yellow",
+          "yellow",
+          "selection"
+        ],
+        [
+          "yellow, gray, white",
+          "white",
+          "selection"
+        ],
+        [
+          "purple, white, yellow",
+          "yellow",
+          "selection"
+        ],
+        [
+          "yellow, white, purple",
+          "purple",
+          "selection"
+        ],
+        [
+          "orange, pink, black",
+          "black",
+          "selection"
+        ],
+        [
+          "black, pink, orange",
+          "orange",
+          "selection"
+        ]
+      ],
+      "fit": [
+        [
+          "gray, green, white",
+          "white",
+          "selection"
+        ],
+        [
+          "white, green, gray",
+          "gray",
+          "selection"
+        ],
+        [
+          "green, blue, pink",
+          "pink",
+          "selection"
+        ],
+        [
+          "pink, blue, green",
+          "green",
+          "selection"
+        ],
+        [
+          "silver, white, gray",
+          "gray",
+          "selection"
+        ],
+        [
+          "gray, white, silver",
+          "silver",
+          "selection"
+        ],
+        [
+          "gold, pink, green",
+          "green",
+          "selection"
+        ],
+        [
+          "green, pink, gold",
+          "gold",
+          "selection"
+        ],
+        [
+          "white, blue, gold",
+          "gold",
+          "selection"
+        ],
+        [
+          "gold, blue, white",
+          "white",
+          "selection"
+        ],
+        [
+          "brown, orange, yellow",
+          "yellow",
+          "selection"
+        ],
+        [
+          "yellow, orange, brown",
+          "brown",
+          "selection"
+        ],
+        [
+          "gray, blue, orange",
+          "orange",
+          "selection"
+        ],
+        [
+          "orange, blue, gray",
+          "gray",
+          "selection"
+        ],
+        [
+          "purple, orange, pink",
+          "pink",
+          "selection"
+        ],
+        [
+          "pink, orange, purple",
+          "purple",
+          "selection"
+        ]
+      ],
+      "val": [
+        [
+          "tiger, bird, duck",
+          "duck",
+          "selection"
+        ],
+        [
+          "duck, bird, tiger",
+          "tiger",
+          "selection"
+        ],
+        [
+          "rabbit, goat, duck",
+          "duck",
+          "selection"
+        ],
+        [
+          "duck, goat, rabbit",
+          "rabbit",
+          "selection"
+        ],
+        [
+          "fish, cat, duck",
+          "duck",
+          "selection"
+        ],
+        [
+          "duck, cat, fish",
+          "fish",
+          "selection"
+        ],
+        [
+          "cat, dog, sheep",
+          "sheep",
+          "selection"
+        ],
+        [
+          "sheep, dog, cat",
+          "cat",
+          "selection"
+        ],
+        [
+          "goat, tiger, cat",
+          "cat",
+          "selection"
+        ],
+        [
+          "cat, tiger, goat",
+          "goat",
+          "selection"
+        ],
+        [
+          "lion, rabbit, mouse",
+          "mouse",
+          "selection"
+        ],
+        [
+          "mouse, rabbit, lion",
+          "lion",
+          "selection"
+        ]
+      ],
+      "test": [
+        [
+          "lamp, door, table",
+          "table",
+          "selection"
+        ],
+        [
+          "table, door, lamp",
+          "lamp",
+          "selection"
+        ],
+        [
+          "lamp, phone, pencil",
+          "pencil",
+          "selection"
+        ],
+        [
+          "pencil, phone, lamp",
+          "lamp",
+          "selection"
+        ],
+        [
+          "lamp, shelf, clock",
+          "clock",
+          "selection"
+        ],
+        [
+          "clock, shelf, lamp",
+          "lamp",
+          "selection"
+        ],
+        [
+          "bed, table, book",
+          "book",
+          "selection"
+        ],
+        [
+          "book, table, bed",
+          "bed",
+          "selection"
+        ],
+        [
+          "door, clock, bed",
+          "bed",
+          "selection"
+        ],
+        [
+          "bed, clock, door",
+          "door",
+          "selection"
+        ],
+        [
+          "table, desk, clock",
+          "clock",
+          "selection"
+        ],
+        [
+          "clock, desk, table",
+          "table",
+          "selection"
+        ],
+        [
+          "desk, table, clock",
+          "clock",
+          "selection"
+        ],
+        [
+          "clock, table, desk",
+          "desk",
+          "selection"
+        ],
+        [
+          "door, clock, lamp",
+          "lamp",
+          "selection"
+        ],
+        [
+          "lamp, clock, door",
+          "door",
+          "selection"
+        ],
+        [
+          "phone, clock, pencil",
+          "pencil",
+          "selection"
+        ],
+        [
+          "pencil, clock, phone",
+          "phone",
+          "selection"
+        ],
+        [
+          "desk, bed, table",
+          "table",
+          "selection"
+        ],
+        [
+          "table, bed, desk",
+          "desk",
+          "selection"
+        ],
+        [
+          "phone, wall, door",
+          "door",
+          "selection"
+        ],
+        [
+          "door, wall, phone",
+          "phone",
+          "selection"
+        ],
+        [
+          "phone, lamp, desk",
+          "desk",
+          "selection"
+        ],
+        [
+          "desk, lamp, phone",
+          "phone",
+          "selection"
+        ]
+      ]
+    }
+  },
+  "gates": [
+    "recipient first native validation failed (forced)",
+    "recipient last native validation failed (forced)"
+  ],
+  "completed_phase": "test",
+  "source": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": null,
+    "early": 17,
+    "late": 21,
+    "native_validation": {
+      "first": {
+        "n": 12,
+        "bare": {
+          "n": 12,
+          "top1": 0.16666666666666666,
+          "mean_lift": 0.0,
+          "forced": 0.8333333333333334,
+          "margin": 1.03125
+        },
+        "pulse": {
+          "n": 12,
+          "top1": 0.5833333333333334,
+          "mean_lift": 2.0725269615650177,
+          "forced": 0.6666666666666666,
+          "margin": 0.5520833631356558
+        },
+        "icl": {
+          "n": 12,
+          "top1": 1.0,
+          "mean_lift": 2.754872719446818,
+          "forced": 1.0,
+          "margin": 4.385416666666667
+        }
+      },
+      "last": {
+        "n": 12,
+        "bare": {
+          "n": 12,
+          "top1": 0.0,
+          "mean_lift": 0.0,
+          "forced": 0.16666666666666666,
+          "margin": -1.03125
+        },
+        "pulse": {
+          "n": 12,
+          "top1": 0.9166666666666666,
+          "mean_lift": 3.639800508817037,
+          "forced": 1.0,
+          "margin": 5.21875
+        },
+        "icl": {
+          "n": 12,
+          "top1": 0.9166666666666666,
+          "mean_lift": 3.510022679964701,
+          "forced": 1.0,
+          "margin": 3.7708333333333335
+        }
+      }
+    }
+  },
+  "source_collisions": {
+    "first": [
+      {
+        "input": "tea, milk, tea",
+        "answer": "tea",
+        "match": {
+          "valid": true,
+          "target_lift": 1.3413891792297363,
+          "lexical_lift": 1.370232105255127,
+          "error": 0.028842926025390625,
+          "dose": 0.25,
+          "response_norm": 555.5088500976562
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "milk, coffee, milk",
+        "answer": "milk",
+        "match": {
+          "valid": true,
+          "target_lift": 1.346588134765625,
+          "lexical_lift": 1.2237725257873535,
+          "error": 0.12281560897827148,
+          "dose": 0.0625,
+          "response_norm": 594.8916625976562
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "coffee, juice, coffee",
+        "answer": "coffee",
+        "match": {
+          "valid": true,
+          "target_lift": 1.0598130226135254,
+          "lexical_lift": 1.0548521280288696,
+          "error": 0.004960894584655762,
+          "dose": 0.125,
+          "response_norm": 626.6085815429688
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "juice, water, juice",
+        "answer": "juice",
+        "match": {
+          "valid": true,
+          "target_lift": 3.1559126377105713,
+          "lexical_lift": 3.1563589572906494,
+          "error": 0.000446319580078125,
+          "dose": 0.5,
+          "response_norm": 607.1051635742188
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "water, bread, water",
+        "answer": "water",
+        "match": {
+          "valid": true,
+          "target_lift": 2.7850003242492676,
+          "lexical_lift": 2.7919814586639404,
+          "error": 0.0069811344146728516,
+          "dose": 0.5,
+          "response_norm": 624.4815063476562
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "bread, rice, bread",
+        "answer": "bread",
+        "match": {
+          "valid": true,
+          "target_lift": 1.7744579315185547,
+          "lexical_lift": 1.7796931266784668,
+          "error": 0.005235195159912109,
+          "dose": 0.25,
+          "response_norm": 625.1909790039062
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "rice, soup, rice",
+        "answer": "rice",
+        "match": {
+          "valid": true,
+          "target_lift": 2.758451461791992,
+          "lexical_lift": 2.7670726776123047,
+          "error": 0.0086212158203125,
+          "dose": 0.5,
+          "response_norm": 624.3275756835938
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "soup, cake, soup",
+        "answer": "soup",
+        "match": {
+          "valid": true,
+          "target_lift": 0.9403990507125854,
+          "lexical_lift": 0.8871893286705017,
+          "error": 0.05320972204208374,
+          "dose": 0.0625,
+          "response_norm": 597.7916259765625
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "cake, cheese, cake",
+        "answer": "cake",
+        "match": {
+          "valid": true,
+          "target_lift": 2.26709246635437,
+          "lexical_lift": 2.28122615814209,
+          "error": 0.014133691787719727,
+          "dose": 0.125,
+          "response_norm": 601.776611328125
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "cheese, butter, cheese",
+        "answer": "cheese",
+        "match": {
+          "valid": true,
+          "target_lift": 1.968846082687378,
+          "lexical_lift": 1.9838683605194092,
+          "error": 0.01502227783203125,
+          "dose": 0.125,
+          "response_norm": 650.6168823242188
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "butter, honey, butter",
+        "answer": "butter",
+        "match": {
+          "valid": true,
+          "target_lift": 1.923712134361267,
+          "lexical_lift": 1.923065423965454,
+          "error": 0.0006467103958129883,
+          "dose": 0.25,
+          "response_norm": 594.4701538085938
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "honey, tea, honey",
+        "answer": "honey",
+        "match": {
+          "valid": true,
+          "target_lift": 3.8762123584747314,
+          "lexical_lift": 3.883258581161499,
+          "error": 0.007046222686767578,
+          "dose": 2.0,
+          "response_norm": 568.6630249023438
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      }
+    ],
+    "last": [
+      {
+        "input": "tea, milk, tea",
+        "answer": "tea",
+        "match": {
+          "valid": true,
+          "target_lift": 1.2158266305923462,
+          "lexical_lift": 1.2635852098464966,
+          "error": 0.04775857925415039,
+          "dose": 0.125,
+          "response_norm": 584.6138916015625
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "milk, coffee, milk",
+        "answer": "milk",
+        "match": {
+          "valid": false,
+          "target_lift": 0.1745673418045044,
+          "lexical_lift": -0.14844775199890137,
+          "error": 0.32301509380340576,
+          "dose": 0.0,
+          "response_norm": 629.5098876953125
+        },
+        "donor_hit": false,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "coffee, juice, coffee",
+        "answer": "coffee",
+        "match": {
+          "valid": true,
+          "target_lift": 0.965462327003479,
+          "lexical_lift": 0.9697677493095398,
+          "error": 0.004305422306060791,
+          "dose": 0.0625,
+          "response_norm": 667.8248901367188
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "juice, water, juice",
+        "answer": "juice",
+        "match": {
+          "valid": true,
+          "target_lift": 3.150517225265503,
+          "lexical_lift": 3.1488075256347656,
+          "error": 0.0017096996307373047,
+          "dose": 0.25,
+          "response_norm": 645.4505004882812
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "water, bread, water",
+        "answer": "water",
+        "match": {
+          "valid": false,
+          "target_lift": 0.7200398445129395,
+          "lexical_lift": -0.20401978492736816,
+          "error": 0.9240596294403076,
+          "dose": 0.0,
+          "response_norm": 661.2147827148438
+        },
+        "donor_hit": false,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "bread, rice, bread",
+        "answer": "bread",
+        "match": {
+          "valid": true,
+          "target_lift": 1.654992938041687,
+          "lexical_lift": 1.584453821182251,
+          "error": 0.07053911685943604,
+          "dose": 0.0625,
+          "response_norm": 666.943603515625
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "rice, soup, rice",
+        "answer": "rice",
+        "match": {
+          "valid": true,
+          "target_lift": 2.6821165084838867,
+          "lexical_lift": 2.7531402111053467,
+          "error": 0.07102370262145996,
+          "dose": 0.25,
+          "response_norm": 664.3364868164062
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "soup, cake, soup",
+        "answer": "soup",
+        "match": {
+          "valid": false,
+          "target_lift": 0.335914671421051,
+          "lexical_lift": -0.018495798110961914,
+          "error": 0.35441046953201294,
+          "dose": 0.0,
+          "response_norm": 635.4794921875
+        },
+        "donor_hit": false,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "cake, cheese, cake",
+        "answer": "cake",
+        "match": {
+          "valid": true,
+          "target_lift": 1.8323400020599365,
+          "lexical_lift": 1.909106731414795,
+          "error": 0.0767667293548584,
+          "dose": 0.0625,
+          "response_norm": 642.9783325195312
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "cheese, butter, cheese",
+        "answer": "cheese",
+        "match": {
+          "valid": false,
+          "target_lift": 1.0180120468139648,
+          "lexical_lift": 0.22574293613433838,
+          "error": 0.7922691106796265,
+          "dose": 0.0,
+          "response_norm": 694.8087768554688
+        },
+        "donor_hit": false,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "butter, honey, butter",
+        "answer": "butter",
+        "match": {
+          "valid": true,
+          "target_lift": 1.8108185529708862,
+          "lexical_lift": 1.886278748512268,
+          "error": 0.07546019554138184,
+          "dose": 0.125,
+          "response_norm": 635.7908935546875
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      },
+      {
+        "input": "honey, tea, honey",
+        "answer": "honey",
+        "match": {
+          "valid": true,
+          "target_lift": 3.7216460704803467,
+          "lexical_lift": 3.5834479331970215,
+          "error": 0.1381981372833252,
+          "dose": 0.125,
+          "response_norm": 607.3920288085938
+        },
+        "donor_hit": true,
+        "reinjection_error": 0.0
+      }
+    ]
+  },
+  "recipient": {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "revision": null,
+    "early": 15,
+    "late": 18,
+    "native_validation": {
+      "first": {
+        "n": 12,
+        "bare": {
+          "n": 12,
+          "top1": 0.25,
+          "mean_lift": 0.0,
+          "forced": 0.75,
+          "margin": 0.5520833631356558
+        },
+        "pulse": {
+          "n": 12,
+          "top1": 0.16666666666666666,
+          "mean_lift": 0.44507590929667157,
+          "forced": 0.25,
+          "margin": -0.9374999850988388
+        },
+        "icl": {
+          "n": 12,
+          "top1": 1.0,
+          "mean_lift": 2.0127838452657065,
+          "forced": 1.0,
+          "margin": 1.8229166964689891
+        }
+      },
+      "last": {
+        "n": 12,
+        "bare": {
+          "n": 12,
+          "top1": 0.0,
+          "mean_lift": 0.0,
+          "forced": 0.25,
+          "margin": -0.5520833631356558
+        },
+        "pulse": {
+          "n": 12,
+          "top1": 0.75,
+          "mean_lift": 2.3700990974903107,
+          "forced": 1.0,
+          "margin": 1.635416641831398
+        },
+        "icl": {
+          "n": 12,
+          "top1": 0.5833333333333334,
+          "mean_lift": 2.1065592964490256,
+          "forced": 0.5833333333333334,
+          "margin": 0.4895833283662796
+        }
+      }
+    }
+  },
+  "map": {
+    "early": {
+      "quality_r2_standardized": 0.39220356941223145,
+      "source_block": 17,
+      "recipient_block": 15
+    },
+    "late": {
+      "quality_r2_standardized": 0.36775654554367065,
+      "source_block": 21,
+      "recipient_block": 18
+    }
+  },
+  "noun_control": {
+    "n": 9,
+    "native": 1.0,
+    "mapped": 0.6666666666666666,
+    "shuffled": 0.0
+  },
+  "results": {
+    "first": {
+      "test_total": 24,
+      "eligible": 24,
+      "arms": {
+        "bare": {
+          "n": 24,
+          "top1": 0.3333333333333333,
+          "mean_lift": 0.0,
+          "forced": 0.6666666666666666,
+          "margin": 0.4687499652306239
+        },
+        "native": {
+          "n": 24,
+          "top1": 0.125,
+          "mean_lift": 0.7386847734451294,
+          "forced": 0.20833333333333334,
+          "margin": -0.9322916766007742
+        },
+        "mapped": {
+          "n": 24,
+          "top1": 0.375,
+          "mean_lift": -0.08414230247338612,
+          "forced": 0.6666666666666666,
+          "margin": 0.3307291567325592
+        },
+        "wrong_operation": {
+          "n": 24,
+          "top1": 0.16666666666666666,
+          "mean_lift": -0.3771101137002309,
+          "forced": 0.7083333333333334,
+          "margin": 0.4687499950329463
+        },
+        "wrong_operation_raw": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -1.6128845661878586,
+          "forced": 0.7083333333333334,
+          "margin": 0.8958333134651184
+        },
+        "shuffled": {
+          "n": 24,
+          "top1": 0.041666666666666664,
+          "mean_lift": -1.4587627997001011,
+          "forced": 0.6666666666666666,
+          "margin": 0.7369791766007742
+        },
+        "random": {
+          "n": 24,
+          "top1": 0.16666666666666666,
+          "mean_lift": 0.2495238035917282,
+          "forced": 0.9583333333333334,
+          "margin": 2.760416696468989
+        },
+        "untransported": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -1.0905461758375168,
+          "forced": 1.0,
+          "margin": 1.5286458134651184
+        },
+        "late_mapped": {
+          "n": 24,
+          "top1": 0.08333333333333333,
+          "mean_lift": -2.8895725458860397,
+          "forced": 0.5,
+          "margin": 0.035156319538752236
+        },
+        "late_wrong_raw": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -5.935664693514506,
+          "forced": 0.5,
+          "margin": 0.05598956346511841
+        },
+        "late_wrong_equal_norm": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -3.023647651076317,
+          "forced": 0.5416666666666666,
+          "margin": 0.03906246026357015
+        },
+        "late_shuffled": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -2.0322598914305368,
+          "forced": 0.625,
+          "margin": 0.2786458233992259
+        },
+        "late_lexical_matched": {
+          "n": 24,
+          "top1": 0.375,
+          "mean_lift": -0.8202943950891495,
+          "forced": 0.5833333333333334,
+          "margin": 0.6435547222693762
+        }
+      },
+      "validated_lexical_subset": {
+        "n": 16,
+        "late_mapped": {
+          "n": 16,
+          "top1": 0.125,
+          "mean_lift": -3.4185564890503883,
+          "forced": 0.4375,
+          "margin": -0.13085928559303284
+        },
+        "late_wrong_raw": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": -6.585122346878052,
+          "forced": 0.4375,
+          "margin": -0.1777344048023224
+        },
+        "late_wrong_equal_norm": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": -3.5343737676739693,
+          "forced": 0.5,
+          "margin": -0.10937502980232239
+        },
+        "late_shuffled": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": -2.429509311914444,
+          "forced": 0.5625,
+          "margin": -0.08984375
+        },
+        "late_lexical_matched": {
+          "n": 16,
+          "top1": 0.375,
+          "mean_lift": -1.4349477663636208,
+          "forced": 0.625,
+          "margin": 0.664550818502903
+        }
+      },
+      "early_selectivity_margin": -0.13802083830038706,
+      "late_selectivity_margin": -0.0039061407248179116
+    },
+    "last": {
+      "test_total": 24,
+      "eligible": 24,
+      "arms": {
+        "bare": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": 0.0,
+          "forced": 0.2916666666666667,
+          "margin": -0.4687499652306239
+        },
+        "native": {
+          "n": 24,
+          "top1": 0.8333333333333334,
+          "mean_lift": 2.5134895592927933,
+          "forced": 0.9583333333333334,
+          "margin": 1.5260416691501935
+        },
+        "mapped": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -2.0399679144223533,
+          "forced": 0.2916666666666667,
+          "margin": -0.8958333134651184
+        },
+        "wrong_operation": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -1.4420644144217174,
+          "forced": 0.3333333333333333,
+          "margin": -0.8385416865348816
+        },
+        "wrong_operation_raw": {
+          "n": 24,
+          "top1": 0.041666666666666664,
+          "mean_lift": 0.05387850602467855,
+          "forced": 0.3333333333333333,
+          "margin": -0.3307291567325592
+        },
+        "shuffled": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -2.834963252147039,
+          "forced": 0.2916666666666667,
+          "margin": -1.6067708532015483
+        },
+        "random": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -2.0266896386941275,
+          "forced": 0.2916666666666667,
+          "margin": -1.2552083730697632
+        },
+        "untransported": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -4.958696375290553,
+          "forced": 0.20833333333333334,
+          "margin": -1.6861978769302368
+        },
+        "late_mapped": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -5.522904276847839,
+          "forced": 0.5,
+          "margin": -0.05598956346511841
+        },
+        "late_wrong_raw": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -2.4559788604577384,
+          "forced": 0.5,
+          "margin": -0.035156319538752236
+        },
+        "late_wrong_equal_norm": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -5.477555414040883,
+          "forced": 0.5416666666666666,
+          "margin": -0.09635426600774129
+        },
+        "late_shuffled": {
+          "n": 24,
+          "top1": 0.0,
+          "mean_lift": -3.816097299257914,
+          "forced": 0.2916666666666667,
+          "margin": -0.9908854166666666
+        },
+        "late_lexical_matched": {
+          "n": 24,
+          "top1": 0.041666666666666664,
+          "mean_lift": 0.1086651583512624,
+          "forced": 0.375,
+          "margin": -0.5156249850988388
+        }
+      },
+      "validated_lexical_subset": {
+        "n": 16,
+        "late_mapped": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": -5.794106721878052,
+          "forced": 0.5625,
+          "margin": 0.1777344048023224
+        },
+        "late_wrong_raw": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": -2.6744159311056137,
+          "forced": 0.5625,
+          "margin": 0.13085928559303284
+        },
+        "late_wrong_equal_norm": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": -5.735776364803314,
+          "forced": 0.625,
+          "margin": 0.20703116059303284
+        },
+        "late_shuffled": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": -3.7519271671772003,
+          "forced": 0.375,
+          "margin": -0.6132812798023224
+        },
+        "late_lexical_matched": {
+          "n": 16,
+          "top1": 0.0625,
+          "mean_lift": 0.16299773752689362,
+          "forced": 0.3125,
+          "margin": -0.6835937425494194
+        }
+      },
+      "early_selectivity_margin": -0.057291626930236816,
+      "late_selectivity_margin": 0.040364702542622886
+    },
+    "paired_selection": {
+      "bare": {
+        "n": 24,
+        "both_forced_correct": 0.0,
+        "both_top1": 0.0
+      },
+      "native": {
+        "n": 24,
+        "both_forced_correct": 0.16666666666666666,
+        "both_top1": 0.08333333333333333
+      },
+      "mapped": {
+        "n": 24,
+        "both_forced_correct": 0.125,
+        "both_top1": 0.0
+      },
+      "wrong_operation": {
+        "n": 24,
+        "both_forced_correct": 0.16666666666666666,
+        "both_top1": 0.0
+      },
+      "wrong_operation_raw": {
+        "n": 24,
+        "both_forced_correct": 0.16666666666666666,
+        "both_top1": 0.0
+      },
+      "shuffled": {
+        "n": 24,
+        "both_forced_correct": 0.25,
+        "both_top1": 0.0
+      },
+      "random": {
+        "n": 24,
+        "both_forced_correct": 0.25,
+        "both_top1": 0.0
+      },
+      "untransported": {
+        "n": 24,
+        "both_forced_correct": 0.20833333333333334,
+        "both_top1": 0.0
+      },
+      "late_mapped": {
+        "n": 24,
+        "both_forced_correct": 0.041666666666666664,
+        "both_top1": 0.0,
+        "validated_lexical_subset": {
+          "n": 16,
+          "both_forced_correct": 0.0625,
+          "both_top1": 0.0
+        }
+      },
+      "late_wrong_raw": {
+        "n": 24,
+        "both_forced_correct": 0.041666666666666664,
+        "both_top1": 0.0,
+        "validated_lexical_subset": {
+          "n": 16,
+          "both_forced_correct": 0.0625,
+          "both_top1": 0.0
+        }
+      },
+      "late_wrong_equal_norm": {
+        "n": 24,
+        "both_forced_correct": 0.125,
+        "both_top1": 0.0,
+        "validated_lexical_subset": {
+          "n": 16,
+          "both_forced_correct": 0.1875,
+          "both_top1": 0.0
+        }
+      },
+      "late_shuffled": {
+        "n": 24,
+        "both_forced_correct": 0.08333333333333333,
+        "both_top1": 0.0,
+        "validated_lexical_subset": {
+          "n": 16,
+          "both_forced_correct": 0.0625,
+          "both_top1": 0.0
+        }
+      },
+      "late_lexical_matched": {
+        "n": 24,
+        "both_forced_correct": 0.041666666666666664,
+        "both_top1": 0.0,
+        "validated_lexical_subset": {
+          "n": 16,
+          "both_forced_correct": 0.0,
+          "both_top1": 0.0
+        }
+      }
+    }
+  },
+  "gate_status": "checks_failed_or_synthetic"
+}

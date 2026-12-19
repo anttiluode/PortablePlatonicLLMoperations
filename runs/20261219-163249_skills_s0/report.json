@@ -1,0 +1,2360 @@
+{
+  "config": {
+    "task": "skills",
+    "donor": "Qwen/Qwen3-1.7B",
+    "recipient": "HuggingFaceTB/SmolLM2-1.7B",
+    "calib_file": "D:\\anttiluode\\NotARepo\\calib.txt",
+    "out": "runs",
+    "seed": 0,
+    "items": 24,
+    "source": null,
+    "recipient_block": null,
+    "late_source": null,
+    "late_recipient": null,
+    "rank": 256,
+    "ridge": 0.05,
+    "fit_anchors": 16384,
+    "held_anchors": 4096,
+    "max_lines": 20000,
+    "batch": 4,
+    "dose": 1.0,
+    "map_gate": 0.1,
+    "selection_gate": 0.65,
+    "skill_gate": 0.4,
+    "device": "auto",
+    "dtype": "auto",
+    "toy": false
+  },
+  "status": "complete",
+  "synthetic": false,
+  "calibration": {
+    "available_fit_lines": 15000,
+    "available_held_lines": 5000,
+    "available_fit_anchors": 342005,
+    "available_held_anchors": 114774,
+    "fit_lines": 720,
+    "held_lines": 170,
+    "grid_lines": 0,
+    "anchors": 16384,
+    "held_anchors": 4096,
+    "grid_anchors": 0,
+    "clean_lines": 30705,
+    "fit_sha256": "c04f9a9690d5190d43ceef57eb9fb79dd038d9e3528e90fed32f54155f0dcc28",
+    "held_sha256": "9728e197279a1bd296ada1efae638b2097b9e073d1986b1f4a0fe526398591f2"
+  },
+  "splits": {
+    "opposite": {
+      "demos": [
+        [
+          "big",
+          "small",
+          "size"
+        ],
+        [
+          "tall",
+          "short",
+          "size"
+        ],
+        [
+          "wide",
+          "narrow",
+          "size"
+        ],
+        [
+          "thick",
+          "thin",
+          "size"
+        ],
+        [
+          "heavy",
+          "light",
+          "size"
+        ],
+        [
+          "deep",
+          "shallow",
+          "size"
+        ],
+        [
+          "huge",
+          "tiny",
+          "size"
+        ],
+        [
+          "early",
+          "late",
+          "time"
+        ],
+        [
+          "young",
+          "old",
+          "time"
+        ],
+        [
+          "new",
+          "old",
+          "time"
+        ],
+        [
+          "first",
+          "last",
+          "time"
+        ],
+        [
+          "ancient",
+          "modern",
+          "time"
+        ],
+        [
+          "true",
+          "false",
+          "abstract"
+        ],
+        [
+          "right",
+          "wrong",
+          "abstract"
+        ],
+        [
+          "easy",
+          "difficult",
+          "abstract"
+        ],
+        [
+          "simple",
+          "complex",
+          "abstract"
+        ],
+        [
+          "possible",
+          "impossible",
+          "abstract"
+        ],
+        [
+          "safe",
+          "dangerous",
+          "abstract"
+        ],
+        [
+          "cheap",
+          "expensive",
+          "abstract"
+        ],
+        [
+          "open",
+          "closed",
+          "abstract"
+        ],
+        [
+          "alive",
+          "dead",
+          "abstract"
+        ],
+        [
+          "visible",
+          "invisible",
+          "abstract"
+        ]
+      ],
+      "fit": [
+        [
+          "big",
+          "small",
+          "size"
+        ],
+        [
+          "tall",
+          "short",
+          "size"
+        ],
+        [
+          "wide",
+          "narrow",
+          "size"
+        ],
+        [
+          "thick",
+          "thin",
+          "size"
+        ],
+        [
+          "heavy",
+          "light",
+          "size"
+        ],
+        [
+          "deep",
+          "shallow",
+          "size"
+        ],
+        [
+          "huge",
+          "tiny",
+          "size"
+        ],
+        [
+          "early",
+          "late",
+          "time"
+        ],
+        [
+          "young",
+          "old",
+          "time"
+        ],
+        [
+          "new",
+          "old",
+          "time"
+        ],
+        [
+          "first",
+          "last",
+          "time"
+        ],
+        [
+          "ancient",
+          "modern",
+          "time"
+        ],
+        [
+          "true",
+          "false",
+          "abstract"
+        ],
+        [
+          "right",
+          "wrong",
+          "abstract"
+        ],
+        [
+          "easy",
+          "difficult",
+          "abstract"
+        ],
+        [
+          "simple",
+          "complex",
+          "abstract"
+        ],
+        [
+          "possible",
+          "impossible",
+          "abstract"
+        ],
+        [
+          "safe",
+          "dangerous",
+          "abstract"
+        ],
+        [
+          "cheap",
+          "expensive",
+          "abstract"
+        ],
+        [
+          "open",
+          "closed",
+          "abstract"
+        ],
+        [
+          "alive",
+          "dead",
+          "abstract"
+        ],
+        [
+          "visible",
+          "invisible",
+          "abstract"
+        ]
+      ],
+      "val": [
+        [
+          "happy",
+          "sad",
+          "feeling"
+        ],
+        [
+          "good",
+          "bad",
+          "feeling"
+        ],
+        [
+          "kind",
+          "cruel",
+          "feeling"
+        ],
+        [
+          "rich",
+          "poor",
+          "feeling"
+        ],
+        [
+          "beautiful",
+          "ugly",
+          "feeling"
+        ],
+        [
+          "polite",
+          "rude",
+          "feeling"
+        ],
+        [
+          "honest",
+          "dishonest",
+          "feeling"
+        ],
+        [
+          "brave",
+          "cowardly",
+          "feeling"
+        ]
+      ],
+      "test": [
+        [
+          "hot",
+          "cold",
+          "physical"
+        ],
+        [
+          "warm",
+          "cool",
+          "physical"
+        ],
+        [
+          "wet",
+          "dry",
+          "physical"
+        ],
+        [
+          "hard",
+          "soft",
+          "physical"
+        ],
+        [
+          "rough",
+          "smooth",
+          "physical"
+        ],
+        [
+          "loud",
+          "quiet",
+          "physical"
+        ],
+        [
+          "bright",
+          "dark",
+          "physical"
+        ],
+        [
+          "fast",
+          "slow",
+          "physical"
+        ],
+        [
+          "full",
+          "empty",
+          "physical"
+        ],
+        [
+          "clean",
+          "dirty",
+          "physical"
+        ],
+        [
+          "sharp",
+          "dull",
+          "physical"
+        ],
+        [
+          "strong",
+          "weak",
+          "physical"
+        ]
+      ]
+    },
+    "capital": {
+      "demos": [
+        [
+          "France",
+          "Paris",
+          "europe"
+        ],
+        [
+          "Germany",
+          "Berlin",
+          "europe"
+        ],
+        [
+          "Italy",
+          "Rome",
+          "europe"
+        ],
+        [
+          "Spain",
+          "Madrid",
+          "europe"
+        ],
+        [
+          "Portugal",
+          "Lisbon",
+          "europe"
+        ],
+        [
+          "Finland",
+          "Helsinki",
+          "europe"
+        ],
+        [
+          "Sweden",
+          "Stockholm",
+          "europe"
+        ],
+        [
+          "Norway",
+          "Oslo",
+          "europe"
+        ],
+        [
+          "Denmark",
+          "Copenhagen",
+          "europe"
+        ],
+        [
+          "Poland",
+          "Warsaw",
+          "europe"
+        ],
+        [
+          "Austria",
+          "Vienna",
+          "europe"
+        ],
+        [
+          "Greece",
+          "Athens",
+          "europe"
+        ],
+        [
+          "Ireland",
+          "Dublin",
+          "europe"
+        ],
+        [
+          "Hungary",
+          "Budapest",
+          "europe"
+        ],
+        [
+          "Russia",
+          "Moscow",
+          "europe"
+        ],
+        [
+          "Belgium",
+          "Brussels",
+          "europe"
+        ],
+        [
+          "Netherlands",
+          "Amsterdam",
+          "europe"
+        ],
+        [
+          "Canada",
+          "Ottawa",
+          "americas"
+        ],
+        [
+          "Brazil",
+          "Brasilia",
+          "americas"
+        ],
+        [
+          "Argentina",
+          "Buenos Aires",
+          "americas"
+        ],
+        [
+          "Peru",
+          "Lima",
+          "americas"
+        ],
+        [
+          "Chile",
+          "Santiago",
+          "americas"
+        ],
+        [
+          "Colombia",
+          "Bogota",
+          "americas"
+        ],
+        [
+          "Venezuela",
+          "Caracas",
+          "americas"
+        ],
+        [
+          "Cuba",
+          "Havana",
+          "americas"
+        ],
+        [
+          "Ecuador",
+          "Quito",
+          "americas"
+        ]
+      ],
+      "fit": [
+        [
+          "France",
+          "Paris",
+          "europe"
+        ],
+        [
+          "Germany",
+          "Berlin",
+          "europe"
+        ],
+        [
+          "Italy",
+          "Rome",
+          "europe"
+        ],
+        [
+          "Spain",
+          "Madrid",
+          "europe"
+        ],
+        [
+          "Portugal",
+          "Lisbon",
+          "europe"
+        ],
+        [
+          "Finland",
+          "Helsinki",
+          "europe"
+        ],
+        [
+          "Sweden",
+          "Stockholm",
+          "europe"
+        ],
+        [
+          "Norway",
+          "Oslo",
+          "europe"
+        ],
+        [
+          "Denmark",
+          "Copenhagen",
+          "europe"
+        ],
+        [
+          "Poland",
+          "Warsaw",
+          "europe"
+        ],
+        [
+          "Austria",
+          "Vienna",
+          "europe"
+        ],
+        [
+          "Greece",
+          "Athens",
+          "europe"
+        ],
+        [
+          "Ireland",
+          "Dublin",
+          "europe"
+        ],
+        [
+          "Hungary",
+          "Budapest",
+          "europe"
+        ],
+        [
+          "Russia",
+          "Moscow",
+          "europe"
+        ],
+        [
+          "Belgium",
+          "Brussels",
+          "europe"
+        ],
+        [
+          "Netherlands",
+          "Amsterdam",
+          "europe"
+        ],
+        [
+          "Canada",
+          "Ottawa",
+          "americas"
+        ],
+        [
+          "Brazil",
+          "Brasilia",
+          "americas"
+        ],
+        [
+          "Argentina",
+          "Buenos Aires",
+          "americas"
+        ],
+        [
+          "Peru",
+          "Lima",
+          "americas"
+        ],
+        [
+          "Chile",
+          "Santiago",
+          "americas"
+        ],
+        [
+          "Colombia",
+          "Bogota",
+          "americas"
+        ],
+        [
+          "Venezuela",
+          "Caracas",
+          "americas"
+        ],
+        [
+          "Cuba",
+          "Havana",
+          "americas"
+        ],
+        [
+          "Ecuador",
+          "Quito",
+          "americas"
+        ]
+      ],
+      "val": [
+        [
+          "Egypt",
+          "Cairo",
+          "africa"
+        ],
+        [
+          "Kenya",
+          "Nairobi",
+          "africa"
+        ],
+        [
+          "Nigeria",
+          "Abuja",
+          "africa"
+        ],
+        [
+          "Morocco",
+          "Rabat",
+          "africa"
+        ],
+        [
+          "Ghana",
+          "Accra",
+          "africa"
+        ],
+        [
+          "Senegal",
+          "Dakar",
+          "africa"
+        ],
+        [
+          "Algeria",
+          "Algiers",
+          "africa"
+        ],
+        [
+          "Uganda",
+          "Kampala",
+          "africa"
+        ],
+        [
+          "Zimbabwe",
+          "Harare",
+          "africa"
+        ]
+      ],
+      "test": [
+        [
+          "Japan",
+          "Tokyo",
+          "asia"
+        ],
+        [
+          "China",
+          "Beijing",
+          "asia"
+        ],
+        [
+          "India",
+          "New Delhi",
+          "asia"
+        ],
+        [
+          "Thailand",
+          "Bangkok",
+          "asia"
+        ],
+        [
+          "Vietnam",
+          "Hanoi",
+          "asia"
+        ],
+        [
+          "Indonesia",
+          "Jakarta",
+          "asia"
+        ],
+        [
+          "Philippines",
+          "Manila",
+          "asia"
+        ],
+        [
+          "Iran",
+          "Tehran",
+          "asia"
+        ],
+        [
+          "Iraq",
+          "Baghdad",
+          "asia"
+        ],
+        [
+          "Afghanistan",
+          "Kabul",
+          "asia"
+        ],
+        [
+          "Nepal",
+          "Kathmandu",
+          "asia"
+        ],
+        [
+          "Australia",
+          "Canberra",
+          "asia"
+        ]
+      ]
+    },
+    "female": {
+      "demos": [
+        [
+          "father",
+          "mother",
+          "family"
+        ],
+        [
+          "son",
+          "daughter",
+          "family"
+        ],
+        [
+          "brother",
+          "sister",
+          "family"
+        ],
+        [
+          "husband",
+          "wife",
+          "family"
+        ],
+        [
+          "uncle",
+          "aunt",
+          "family"
+        ],
+        [
+          "nephew",
+          "niece",
+          "family"
+        ],
+        [
+          "grandfather",
+          "grandmother",
+          "family"
+        ],
+        [
+          "boyfriend",
+          "girlfriend",
+          "family"
+        ],
+        [
+          "king",
+          "queen",
+          "titles"
+        ],
+        [
+          "prince",
+          "princess",
+          "titles"
+        ],
+        [
+          "duke",
+          "duchess",
+          "titles"
+        ],
+        [
+          "emperor",
+          "empress",
+          "titles"
+        ],
+        [
+          "lord",
+          "lady",
+          "titles"
+        ],
+        [
+          "baron",
+          "baroness",
+          "titles"
+        ]
+      ],
+      "fit": [
+        [
+          "father",
+          "mother",
+          "family"
+        ],
+        [
+          "son",
+          "daughter",
+          "family"
+        ],
+        [
+          "brother",
+          "sister",
+          "family"
+        ],
+        [
+          "husband",
+          "wife",
+          "family"
+        ],
+        [
+          "uncle",
+          "aunt",
+          "family"
+        ],
+        [
+          "nephew",
+          "niece",
+          "family"
+        ],
+        [
+          "grandfather",
+          "grandmother",
+          "family"
+        ],
+        [
+          "boyfriend",
+          "girlfriend",
+          "family"
+        ],
+        [
+          "king",
+          "queen",
+          "titles"
+        ],
+        [
+          "prince",
+          "princess",
+          "titles"
+        ],
+        [
+          "duke",
+          "duchess",
+          "titles"
+        ],
+        [
+          "emperor",
+          "empress",
+          "titles"
+        ],
+        [
+          "lord",
+          "lady",
+          "titles"
+        ],
+        [
+          "baron",
+          "baroness",
+          "titles"
+        ]
+      ],
+      "val": [
+        [
+          "bull",
+          "cow",
+          "animals"
+        ],
+        [
+          "rooster",
+          "hen",
+          "animals"
+        ],
+        [
+          "stallion",
+          "mare",
+          "animals"
+        ],
+        [
+          "ram",
+          "ewe",
+          "animals"
+        ],
+        [
+          "buck",
+          "doe",
+          "animals"
+        ],
+        [
+          "lion",
+          "lioness",
+          "animals"
+        ],
+        [
+          "tiger",
+          "tigress",
+          "animals"
+        ]
+      ],
+      "test": [
+        [
+          "man",
+          "woman",
+          "roles"
+        ],
+        [
+          "boy",
+          "girl",
+          "roles"
+        ],
+        [
+          "gentleman",
+          "lady",
+          "roles"
+        ],
+        [
+          "monk",
+          "nun",
+          "roles"
+        ],
+        [
+          "wizard",
+          "witch",
+          "roles"
+        ],
+        [
+          "god",
+          "goddess",
+          "roles"
+        ],
+        [
+          "hero",
+          "heroine",
+          "roles"
+        ],
+        [
+          "actor",
+          "actress",
+          "roles"
+        ],
+        [
+          "waiter",
+          "waitress",
+          "roles"
+        ],
+        [
+          "host",
+          "hostess",
+          "roles"
+        ],
+        [
+          "steward",
+          "stewardess",
+          "roles"
+        ],
+        [
+          "landlord",
+          "landlady",
+          "roles"
+        ]
+      ]
+    },
+    "past": {
+      "demos": [
+        [
+          "walk",
+          "walked",
+          "regular"
+        ],
+        [
+          "play",
+          "played",
+          "regular"
+        ],
+        [
+          "jump",
+          "jumped",
+          "regular"
+        ],
+        [
+          "cook",
+          "cooked",
+          "regular"
+        ],
+        [
+          "open",
+          "opened",
+          "regular"
+        ],
+        [
+          "clean",
+          "cleaned",
+          "regular"
+        ],
+        [
+          "call",
+          "called",
+          "regular"
+        ],
+        [
+          "ask",
+          "asked",
+          "regular"
+        ],
+        [
+          "help",
+          "helped",
+          "regular"
+        ],
+        [
+          "look",
+          "looked",
+          "regular"
+        ]
+      ],
+      "fit": [
+        [
+          "walk",
+          "walked",
+          "regular"
+        ],
+        [
+          "play",
+          "played",
+          "regular"
+        ],
+        [
+          "jump",
+          "jumped",
+          "regular"
+        ],
+        [
+          "cook",
+          "cooked",
+          "regular"
+        ],
+        [
+          "open",
+          "opened",
+          "regular"
+        ],
+        [
+          "clean",
+          "cleaned",
+          "regular"
+        ],
+        [
+          "call",
+          "called",
+          "regular"
+        ],
+        [
+          "ask",
+          "asked",
+          "regular"
+        ],
+        [
+          "help",
+          "helped",
+          "regular"
+        ],
+        [
+          "look",
+          "looked",
+          "regular"
+        ]
+      ],
+      "val": [
+        [
+          "go",
+          "went",
+          "vowel"
+        ],
+        [
+          "eat",
+          "ate",
+          "vowel"
+        ],
+        [
+          "run",
+          "ran",
+          "vowel"
+        ],
+        [
+          "see",
+          "saw",
+          "vowel"
+        ],
+        [
+          "take",
+          "took",
+          "vowel"
+        ],
+        [
+          "give",
+          "gave",
+          "vowel"
+        ],
+        [
+          "come",
+          "came",
+          "vowel"
+        ],
+        [
+          "write",
+          "wrote",
+          "vowel"
+        ],
+        [
+          "drive",
+          "drove",
+          "vowel"
+        ],
+        [
+          "ride",
+          "rode",
+          "vowel"
+        ],
+        [
+          "rise",
+          "rose",
+          "vowel"
+        ],
+        [
+          "speak",
+          "spoke",
+          "vowel"
+        ],
+        [
+          "break",
+          "broke",
+          "vowel"
+        ],
+        [
+          "choose",
+          "chose",
+          "vowel"
+        ],
+        [
+          "freeze",
+          "froze",
+          "vowel"
+        ],
+        [
+          "wake",
+          "woke",
+          "vowel"
+        ]
+      ],
+      "test": [
+        [
+          "buy",
+          "bought",
+          "ght"
+        ],
+        [
+          "think",
+          "thought",
+          "ght"
+        ],
+        [
+          "bring",
+          "brought",
+          "ght"
+        ],
+        [
+          "catch",
+          "caught",
+          "ght"
+        ],
+        [
+          "teach",
+          "taught",
+          "ght"
+        ],
+        [
+          "fight",
+          "fought",
+          "ght"
+        ],
+        [
+          "seek",
+          "sought",
+          "ght"
+        ],
+        [
+          "sell",
+          "sold",
+          "ght"
+        ],
+        [
+          "tell",
+          "told",
+          "ght"
+        ],
+        [
+          "find",
+          "found",
+          "ght"
+        ],
+        [
+          "hold",
+          "held",
+          "ght"
+        ],
+        [
+          "stand",
+          "stood",
+          "ght"
+        ],
+        [
+          "sleep",
+          "slept",
+          "ght"
+        ],
+        [
+          "keep",
+          "kept",
+          "ght"
+        ],
+        [
+          "feel",
+          "felt",
+          "ght"
+        ],
+        [
+          "leave",
+          "left",
+          "ght"
+        ],
+        [
+          "meet",
+          "met",
+          "ght"
+        ],
+        [
+          "lose",
+          "lost",
+          "ght"
+        ],
+        [
+          "send",
+          "sent",
+          "ght"
+        ],
+        [
+          "build",
+          "built",
+          "ght"
+        ],
+        [
+          "spend",
+          "spent",
+          "ght"
+        ]
+      ]
+    },
+    "young": {
+      "demos": [
+        [
+          "frog",
+          "tadpole",
+          "water_air"
+        ],
+        [
+          "swan",
+          "cygnet",
+          "water_air"
+        ],
+        [
+          "owl",
+          "owlet",
+          "water_air"
+        ],
+        [
+          "eagle",
+          "eaglet",
+          "water_air"
+        ],
+        [
+          "seal",
+          "pup",
+          "water_air"
+        ],
+        [
+          "whale",
+          "calf",
+          "water_air"
+        ],
+        [
+          "butterfly",
+          "caterpillar",
+          "water_air"
+        ]
+      ],
+      "fit": [
+        [
+          "frog",
+          "tadpole",
+          "water_air"
+        ],
+        [
+          "swan",
+          "cygnet",
+          "water_air"
+        ],
+        [
+          "owl",
+          "owlet",
+          "water_air"
+        ],
+        [
+          "eagle",
+          "eaglet",
+          "water_air"
+        ],
+        [
+          "seal",
+          "pup",
+          "water_air"
+        ],
+        [
+          "whale",
+          "calf",
+          "water_air"
+        ],
+        [
+          "butterfly",
+          "caterpillar",
+          "water_air"
+        ]
+      ],
+      "val": [
+        [
+          "bear",
+          "cub",
+          "wild"
+        ],
+        [
+          "lion",
+          "cub",
+          "wild"
+        ],
+        [
+          "tiger",
+          "cub",
+          "wild"
+        ],
+        [
+          "fox",
+          "cub",
+          "wild"
+        ],
+        [
+          "wolf",
+          "pup",
+          "wild"
+        ],
+        [
+          "deer",
+          "fawn",
+          "wild"
+        ],
+        [
+          "kangaroo",
+          "joey",
+          "wild"
+        ],
+        [
+          "elephant",
+          "calf",
+          "wild"
+        ]
+      ],
+      "test": [
+        [
+          "cow",
+          "calf",
+          "farm"
+        ],
+        [
+          "horse",
+          "foal",
+          "farm"
+        ],
+        [
+          "sheep",
+          "lamb",
+          "farm"
+        ],
+        [
+          "goat",
+          "kid",
+          "farm"
+        ],
+        [
+          "pig",
+          "piglet",
+          "farm"
+        ],
+        [
+          "hen",
+          "chick",
+          "farm"
+        ],
+        [
+          "duck",
+          "duckling",
+          "farm"
+        ],
+        [
+          "goose",
+          "gosling",
+          "farm"
+        ],
+        [
+          "dog",
+          "puppy",
+          "farm"
+        ],
+        [
+          "cat",
+          "kitten",
+          "farm"
+        ],
+        [
+          "rabbit",
+          "bunny",
+          "farm"
+        ]
+      ]
+    },
+    "kind": {
+      "demos": [
+        [
+          "apple",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "banana",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "cherry",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "mango",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "grape",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "pear",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "peach",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "lemon",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "hammer",
+          "tool",
+          "tool"
+        ],
+        [
+          "screwdriver",
+          "tool",
+          "tool"
+        ],
+        [
+          "wrench",
+          "tool",
+          "tool"
+        ],
+        [
+          "drill",
+          "tool",
+          "tool"
+        ],
+        [
+          "pliers",
+          "tool",
+          "tool"
+        ],
+        [
+          "chisel",
+          "tool",
+          "tool"
+        ],
+        [
+          "car",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "bus",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "truck",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "bicycle",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "train",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "motorcycle",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "tram",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "red",
+          "color",
+          "color"
+        ],
+        [
+          "blue",
+          "color",
+          "color"
+        ],
+        [
+          "green",
+          "color",
+          "color"
+        ],
+        [
+          "yellow",
+          "color",
+          "color"
+        ],
+        [
+          "purple",
+          "color",
+          "color"
+        ],
+        [
+          "pink",
+          "color",
+          "color"
+        ],
+        [
+          "brown",
+          "color",
+          "color"
+        ]
+      ],
+      "fit": [
+        [
+          "apple",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "banana",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "cherry",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "mango",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "grape",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "pear",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "peach",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "lemon",
+          "fruit",
+          "fruit"
+        ],
+        [
+          "hammer",
+          "tool",
+          "tool"
+        ],
+        [
+          "screwdriver",
+          "tool",
+          "tool"
+        ],
+        [
+          "wrench",
+          "tool",
+          "tool"
+        ],
+        [
+          "drill",
+          "tool",
+          "tool"
+        ],
+        [
+          "pliers",
+          "tool",
+          "tool"
+        ],
+        [
+          "chisel",
+          "tool",
+          "tool"
+        ],
+        [
+          "car",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "bus",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "truck",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "bicycle",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "train",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "motorcycle",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "tram",
+          "vehicle",
+          "vehicle"
+        ],
+        [
+          "red",
+          "color",
+          "color"
+        ],
+        [
+          "blue",
+          "color",
+          "color"
+        ],
+        [
+          "green",
+          "color",
+          "color"
+        ],
+        [
+          "yellow",
+          "color",
+          "color"
+        ],
+        [
+          "purple",
+          "color",
+          "color"
+        ],
+        [
+          "pink",
+          "color",
+          "color"
+        ],
+        [
+          "brown",
+          "color",
+          "color"
+        ]
+      ],
+      "val": [
+        [
+          "guitar",
+          "instrument",
+          "instrument"
+        ],
+        [
+          "violin",
+          "instrument",
+          "instrument"
+        ],
+        [
+          "piano",
+          "instrument",
+          "instrument"
+        ],
+        [
+          "drum",
+          "instrument",
+          "instrument"
+        ],
+        [
+          "flute",
+          "instrument",
+          "instrument"
+        ],
+        [
+          "trumpet",
+          "instrument",
+          "instrument"
+        ],
+        [
+          "cello",
+          "instrument",
+          "instrument"
+        ]
+      ],
+      "test": [
+        [
+          "carrot",
+          "vegetable",
+          "vegetable"
+        ],
+        [
+          "potato",
+          "vegetable",
+          "vegetable"
+        ],
+        [
+          "onion",
+          "vegetable",
+          "vegetable"
+        ],
+        [
+          "cabbage",
+          "vegetable",
+          "vegetable"
+        ],
+        [
+          "spinach",
+          "vegetable",
+          "vegetable"
+        ],
+        [
+          "lettuce",
+          "vegetable",
+          "vegetable"
+        ],
+        [
+          "broccoli",
+          "vegetable",
+          "vegetable"
+        ]
+      ]
+    }
+  },
+  "gates": [
+    "source capital native validation failed (top1)",
+    "source past native validation failed (top1)",
+    "source young native validation failed (top1)",
+    "recipient capital native validation failed (top1)",
+    "recipient female native validation failed (top1)"
+  ],
+  "completed_phase": "test",
+  "source": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": null,
+    "early": 17,
+    "late": 21,
+    "native_validation": {
+      "opposite": {
+        "n": 7,
+        "bare": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 7,
+          "top1": 0.8571428571428571,
+          "mean_lift": 5.313655546733311
+        },
+        "icl": {
+          "n": 7,
+          "top1": 1.0,
+          "mean_lift": 6.880991731371198
+        }
+      },
+      "capital": {
+        "n": 2,
+        "bare": {
+          "n": 2,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 2,
+          "top1": 1.0,
+          "mean_lift": 6.46143651008606
+        },
+        "icl": {
+          "n": 2,
+          "top1": 1.0,
+          "mean_lift": 6.617628574371338
+        }
+      },
+      "female": {
+        "n": 4,
+        "bare": {
+          "n": 4,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 4,
+          "top1": 0.75,
+          "mean_lift": 8.286799550056458
+        },
+        "icl": {
+          "n": 4,
+          "top1": 0.5,
+          "mean_lift": 6.969572305679321
+        }
+      },
+      "past": {
+        "n": 16,
+        "bare": {
+          "n": 16,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 16,
+          "top1": 0.0625,
+          "mean_lift": 3.140029162168503
+        },
+        "icl": {
+          "n": 16,
+          "top1": 0.0625,
+          "mean_lift": 2.537681967020035
+        }
+      },
+      "young": {
+        "n": 6,
+        "bare": {
+          "n": 6,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 6,
+          "top1": 0.16666666666666666,
+          "mean_lift": 6.303908348083496
+        },
+        "icl": {
+          "n": 6,
+          "top1": 0.3333333333333333,
+          "mean_lift": 4.748174667358398
+        }
+      },
+      "kind": {
+        "n": 7,
+        "bare": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 7,
+          "top1": 0.8571428571428571,
+          "mean_lift": 6.097246510641916
+        },
+        "icl": {
+          "n": 7,
+          "top1": 0.7142857142857143,
+          "mean_lift": 5.866968223026821
+        }
+      }
+    }
+  },
+  "source_collisions": {},
+  "recipient": {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "revision": null,
+    "early": 15,
+    "late": 18,
+    "native_validation": {
+      "opposite": {
+        "n": 7,
+        "bare": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 7,
+          "top1": 0.7142857142857143,
+          "mean_lift": 3.3817571912493025
+        },
+        "icl": {
+          "n": 7,
+          "top1": 0.8571428571428571,
+          "mean_lift": 4.906267711094448
+        }
+      },
+      "capital": {
+        "n": 2,
+        "bare": {
+          "n": 2,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 2,
+          "top1": 1.0,
+          "mean_lift": 6.686086177825928
+        },
+        "icl": {
+          "n": 2,
+          "top1": 1.0,
+          "mean_lift": 6.719243288040161
+        }
+      },
+      "female": {
+        "n": 2,
+        "bare": {
+          "n": 2,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 2,
+          "top1": 1.0,
+          "mean_lift": 4.7239909172058105
+        },
+        "icl": {
+          "n": 2,
+          "top1": 1.0,
+          "mean_lift": 4.572463870048523
+        }
+      },
+      "past": {
+        "n": 15,
+        "bare": {
+          "n": 15,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 15,
+          "top1": 0.8666666666666667,
+          "mean_lift": 7.315934213002523
+        },
+        "icl": {
+          "n": 15,
+          "top1": 0.8666666666666667,
+          "mean_lift": 7.523511028289795
+        }
+      },
+      "young": {
+        "n": 6,
+        "bare": {
+          "n": 6,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 6,
+          "top1": 0.6666666666666666,
+          "mean_lift": 7.905391772588094
+        },
+        "icl": {
+          "n": 6,
+          "top1": 0.6666666666666666,
+          "mean_lift": 7.7844187418619795
+        }
+      },
+      "kind": {
+        "n": 7,
+        "bare": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "pulse": {
+          "n": 7,
+          "top1": 0.8571428571428571,
+          "mean_lift": 6.768297467912946
+        },
+        "icl": {
+          "n": 7,
+          "top1": 0.8571428571428571,
+          "mean_lift": 7.034196989876883
+        }
+      }
+    }
+  },
+  "map": {
+    "early": {
+      "quality_r2_standardized": 0.3989735245704651,
+      "source_block": 17,
+      "recipient_block": 15
+    }
+  },
+  "noun_control": {
+    "n": 9,
+    "native": 1.0,
+    "mapped": 0.6666666666666666,
+    "shuffled": 0.1111111111111111
+  },
+  "results": {
+    "opposite": {
+      "test_total": 12,
+      "eligible": 12,
+      "arms": {
+        "bare": {
+          "n": 12,
+          "top1": 0.08333333333333333,
+          "mean_lift": 0.0
+        },
+        "native": {
+          "n": 12,
+          "top1": 0.8333333333333334,
+          "mean_lift": 3.28728586435318
+        },
+        "mapped": {
+          "n": 12,
+          "top1": 0.25,
+          "mean_lift": 0.5658725301424662
+        },
+        "wrong_operation": {
+          "n": 12,
+          "top1": 0.0,
+          "mean_lift": -3.8726237614949546
+        },
+        "wrong_operation_raw": {
+          "n": 12,
+          "top1": 0.4166666666666667,
+          "mean_lift": 0.8759578466415405
+        },
+        "shuffled": {
+          "n": 12,
+          "top1": 0.0,
+          "mean_lift": -2.3106218576431274
+        },
+        "random": {
+          "n": 12,
+          "top1": 0.0,
+          "mean_lift": -2.59747185309728
+        },
+        "untransported": {
+          "n": 12,
+          "top1": 0.08333333333333333,
+          "mean_lift": -2.0415565570195517
+        }
+      }
+    },
+    "capital": {
+      "test_total": 12,
+      "eligible": 7,
+      "arms": {
+        "bare": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "native": {
+          "n": 7,
+          "top1": 1.0,
+          "mean_lift": 6.208218574523926
+        },
+        "mapped": {
+          "n": 7,
+          "top1": 0.14285714285714285,
+          "mean_lift": 2.8903895105634416
+        },
+        "wrong_operation": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -0.1967956679207938
+        },
+        "wrong_operation_raw": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -0.5474493844168526
+        },
+        "shuffled": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -0.36699260984148296
+        },
+        "random": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -0.03708737237112863
+        },
+        "untransported": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -0.0036292757306780133
+        }
+      }
+    },
+    "female": {
+      "test_total": 12,
+      "eligible": 8,
+      "arms": {
+        "bare": {
+          "n": 8,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "native": {
+          "n": 8,
+          "top1": 1.0,
+          "mean_lift": 5.137668699026108
+        },
+        "mapped": {
+          "n": 8,
+          "top1": 0.0,
+          "mean_lift": -6.837821424007416
+        },
+        "wrong_operation": {
+          "n": 8,
+          "top1": 0.0,
+          "mean_lift": -7.054534673690796
+        },
+        "wrong_operation_raw": {
+          "n": 8,
+          "top1": 0.125,
+          "mean_lift": -0.577085480093956
+        },
+        "shuffled": {
+          "n": 8,
+          "top1": 0.0,
+          "mean_lift": -6.015508055686951
+        },
+        "random": {
+          "n": 8,
+          "top1": 0.0,
+          "mean_lift": -7.6489481925964355
+        },
+        "untransported": {
+          "n": 8,
+          "top1": 0.0,
+          "mean_lift": -6.62691468000412
+        }
+      }
+    },
+    "past": {
+      "test_total": 21,
+      "eligible": 21,
+      "arms": {
+        "bare": {
+          "n": 21,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "native": {
+          "n": 21,
+          "top1": 1.0,
+          "mean_lift": 6.5151919183276945
+        },
+        "mapped": {
+          "n": 21,
+          "top1": 0.0,
+          "mean_lift": -1.1928324926467169
+        },
+        "wrong_operation": {
+          "n": 21,
+          "top1": 0.0,
+          "mean_lift": -1.9524621282305037
+        },
+        "wrong_operation_raw": {
+          "n": 21,
+          "top1": 0.0,
+          "mean_lift": -1.6865864254179455
+        },
+        "shuffled": {
+          "n": 21,
+          "top1": 0.0,
+          "mean_lift": -0.4189049857003348
+        },
+        "random": {
+          "n": 21,
+          "top1": 0.0,
+          "mean_lift": -1.1309703645252047
+        },
+        "untransported": {
+          "n": 21,
+          "top1": 0.0,
+          "mean_lift": -4.521260420481364
+        }
+      }
+    },
+    "young": {
+      "test_total": 11,
+      "eligible": 7,
+      "arms": {
+        "bare": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "native": {
+          "n": 7,
+          "top1": 1.0,
+          "mean_lift": 6.862263270786831
+        },
+        "mapped": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -6.212406158447266
+        },
+        "wrong_operation": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -8.11299535206386
+        },
+        "wrong_operation_raw": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -0.8714168412344796
+        },
+        "shuffled": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -3.0063718387058804
+        },
+        "random": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -2.3074377604893277
+        },
+        "untransported": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -6.890380110059466
+        }
+      }
+    },
+    "kind": {
+      "test_total": 7,
+      "eligible": 7,
+      "arms": {
+        "bare": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 0.0
+        },
+        "native": {
+          "n": 7,
+          "top1": 1.0,
+          "mean_lift": 6.782822063991001
+        },
+        "mapped": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 2.8688081332615445
+        },
+        "wrong_operation": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 1.428347383226667
+        },
+        "wrong_operation_raw": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": 1.0232868194580078
+        },
+        "shuffled": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -4.5838711602347235
+        },
+        "random": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -1.713911533355713
+        },
+        "untransported": {
+          "n": 7,
+          "top1": 0.0,
+          "mean_lift": -1.531398160117013
+        }
+      }
+    }
+  },
+  "gate_status": "checks_failed_or_synthetic"
+}
