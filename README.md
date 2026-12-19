@@ -1,5 +1,13 @@
 # Portable Platonic LLM Operations
 
+## [What we found — two invented words in SmolLM2’s weights](FINDINGS.md)
+
+We edited two SwiGLU units so `blick` asks for the capital and `vurn` asks for the largest city.
+After fitting on countries, we froze the edit. On **26 of 33** fresh US states, both cues
+put the right first token at the top when the input said “US state of …”. Plain state
+names gave **2 of 33**. The [full report](FINDINGS.md) includes actual predictions,
+controls, unintended activation and the separate exploratory Qwen transfer results.
+
 ## New: replicate, then compile
 
 ```bat
@@ -216,9 +224,9 @@ python3.13 -m unittest -v
 python3.13 portable.py --toy --rank 16 --fit-anchors 512 --held-anchors 128
 ```
 
-**The toy is a constructed positive-control backend, not a trained language model.** Its known rotation and operation code verify the pipeline, paired controls, artifact generation and the lexical-match bookkeeping; it cannot establish a scientific result. Synthetic exports cannot be invoked as real instructions. No real-weight cross-model result is claimed in this repository yet.
+**The toy is a constructed positive-control backend, not a trained language model.** Its known rotation and operation code verify the pipeline, paired controls, artifact generation and the lexical-match bookkeeping; it cannot establish a scientific result. Synthetic exports cannot be invoked as real instructions. The [city experiments](FINDINGS.md) separately tested a native weight edit and cross-model activation transfer. Cross-model weight compilation remains unverified.
 
-The real Hugging Face model path needs its first execution on the GPU. The benchmark includes a check against the public model forward to validate the selected-logit shortcut. To share real results, commit `report.json` and `trials.json` from your run (the run directory is ignored by default, so use `git add -f` for those two files). Keep the potentially large map files local unless you specifically intend to publish them.
+The benchmark includes a check against the public model forward to validate the selected-logit shortcut. To share real results, commit `report.json` and `trials.json` from your run (the run directory is ignored by default, so use `git add -f` for those two files). Keep the potentially large map files local unless you specifically intend to publish them.
 
 ## Research question
 
