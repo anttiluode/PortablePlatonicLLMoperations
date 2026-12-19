@@ -1,0 +1,113 @@
+# Portable Platonic LLM Operations
+
+**Can an instruction extracted from one frozen transformer make a different frozen transformer execute that instruction on new operands?**
+
+This is the next experiment in [PlatonicQwen](https://github.com/anttiluode/PlatonicQwen), following [ReusableThoughtCompiler](https://github.com/anttiluode/ReusableThoughtCompiler), [ComputationalContinuity](https://github.com/anttiluode/ComputationalContinuity) and [NotARepo](https://github.com/anttiluode/NotARepo). It tests portable **operations**, not just portable concepts or output-token steering. The prior past-tense result showed map-dependent transfer of answer pressure, but did not establish operand-independent computation transfer.
+
+## The decisive experiment
+
+The default experiment separates *which operation* from *which answer*.
+
+| Operation | Source collision (same input and answer) | New recipient input | Desired recipient answer |
+|---|---|---|---|
+| FIRST | tea, milk, tea → tea | chair, lamp, desk | chair |
+| LAST | tea, milk, tea → tea | chair, lamp, desk | desk |
+
+At the early socket, the donor gets different demonstrations of FIRST and LAST **on a separate vocabulary**, but the bare prompt on the recipient is identical for both operations. We extract a single mean demonstrations-minus-bare residual delta per operation. No test item is used to fit this pulse. At a later socket, we extract each source response delta on the same-answer collision list, after its early pulse has run. The two late donors have the same query and answer, but different instructions. Reversing the recipient lists counterbalances absolute word identity and position.
+
+A successful early **joint** result requires both operations to prefer their own endpoint on the very same recipient input. Merely preferring the first or the last word cannot win. Full-vocabulary exact next-token accuracy is separately reported; multi-token answers are excluded, with counts.
+
+The bridge is a reduced-rank ridge fit on separately sampled neutral prose. It is an affine residual-state map for states and a **linear** map (no intercept) for deltas. It is neither fitted on task examples nor a J-space rotation. Two independently calibrated maps keep early instruction transport and late response transport distinct.
+
+The schematic:
+
+```text
+source demonstrations ── difference ──> reusable pulse
+neutral prose, Qwen + SmolLM ───────────> frozen residual map
+                                           │
+bare recipient input + mapped pulse ─────> recipient's frozen weights ──> answer
+```
+
+## Run locally
+
+Use the Python/CUDA environment already working for your other Qwen experiments. Only one 1.7B model is resident at a time; calibration arrays and map fitting are on CPU. The defaults use 16,384 fit and 4,096 held-out word anchors (or fewer if the corpus is insufficient). Expect CPU RAM use during the matrix fit as well as GPU memory during inference. Avoid replacing a working CUDA PyTorch installation with a CPU wheel.
+
+```bat
+python3.13 -m pip install -r requirements.txt
+python3.13 portable.py --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+Or create a calibration corpus with `python3.13 makecalib.py`. The loader filters exact task words, nouns and cue words, deduplicates lines, and splits held-out lines **before** collecting matched word anchors. This is a task-neutral operational definition, not a guarantee of no semantic overlap.
+
+The donor defaults to Qwen/Qwen3-1.7B, recipient to HuggingFaceTB/SmolLM2-1.7B. Set `--donor`, `--recipient` to reverse or change models. The injection socket is after the given zero-indexed transformer block, before the next block (or final norm). Default early and late blocks are at 64% and 78% of depth respectively, not fitted on test outcomes. Override with `--source`, `--recipient-block`, `--late-source`, `--late-recipient`. If native validation fails, use validation data to select blocks, then freeze this choice before new held-out testing.
+
+For the six familiar compiler operations (opposite, capital, female, past, young, kind), with families held out:
+
+```bat
+python3.13 portable.py --calib-file calib.txt --task skills
+python3.13 portable.py --calib-file calib.txt --task past
+```
+
+Those runs test early reusable mean pulses; only FIRST/LAST has the paired same-answer late controls. This does **not** export the previous rank-4 parameter edits or learn new weights.
+
+For a fixed configuration across seeds (Windows cmd.exe):
+
+```bat
+for %s in (0 1 2 3 4) do python3.13 portable.py --calib-file calib.txt --seed %s
+```
+
+Do not treat repeated vocabulary, reverse lists or seed repetitions as independent samples. Use paired analyses and account for reused operands and examples; report all seeds, including failed gates.
+
+## Controls and receipts
+
+| Arm | What it tests |
+|---|---|
+| Bare | Recipient bias with no operation cue |
+| Native | Same extraction method within recipient, validation ceiling |
+| Mapped | Source-only pulse, fixed dose, neutral-text bridge |
+| Wrong operation, raw and norm-matched | Whether the instruction, not merely a generic push or scale, determines the result |
+| Shuffled and random | Norm-matched geometry controls; untransported direction also included if widths match |
+| Late mapped / wrong raw / wrong equal norm | Response deltas from collision donors with identical source answer |
+| Late lexical matched | Actual donor-context log-prob gradient for the shared answer at the same socket, dose-matched to the response's measured donor log-prob lift |
+| Late shuffled | Equal-norm randomized mapped response |
+
+Lexical matching is checked on **both** collision arms, including reinjection fidelity. The report provides the validated subset; if matching is poor, comparison to the lexical control is not interpretable. One matched lexical direction excludes that particular lexical explanation, not every possible output-side explanation.
+
+The program records neutral held-out standardized R², an independent noun transfer diagnostic with shuffled and native controls, native source and recipient pulse / demonstrations validation, donor collision competence, and exact lexical matching fidelity. Failed gates stay in the report: they mean the corresponding interpretation is unresolved, not that the hypothesis is disproven. Passing gates is **not** a statistical verdict. For the primary result compare `paired_selection.mapped.both_forced_correct` and `both_top1` to the same fields for native, wrong-operation, shuffled and random. Late evidence is secondary; late transfer without early transfer is not proof of portable instruction. A positive first/last result is evidence for task-selective causal transport, not proof that the same circuit or algorithm has moved.
+
+## A library you can actually invoke
+
+Each complete run writes:
+
+- `source_library.npz` — extracted source-only directions, model identity, block, dose.
+- `mapped_library.npz` — directions ready to inject in the recipient, without demonstrations.
+- `map_early.npz` and, for selection, `map_late.npz` — neutral bridge coefficients.
+- `report.json` — design, split, gates, validation and summary.
+- `trials.json` — per-input per-arm results, answer token, prediction, lift, and selection margin.
+- During a run: `partial_report.json` records completed phases.
+
+After a real selection run, substitute the actual run directory:
+
+```bat
+python3.13 invoke.py runs\YOUR_RUN\mapped_library.npz first "chair, lamp, desk"
+python3.13 invoke.py runs\YOUR_RUN\mapped_library.npz last "chair, lamp, desk"
+```
+
+This performs one causal injection into the frozen model and prints next-token candidates. It is not yet a multi-step token-free machine. The exact model revision must match the saved library where a revision is available.
+
+## Verification so far
+
+```bat
+python3.13 -m unittest -v
+python3.13 portable.py --toy --rank 16 --fit-anchors 512 --held-anchors 128
+```
+
+**The toy is a constructed positive-control backend, not a trained language model.** Its known rotation and operation code verify the pipeline, paired controls, artifact generation and the lexical-match bookkeeping; it cannot establish a scientific result. Synthetic exports cannot be invoked as real instructions. No real-weight cross-model result is claimed in this repository yet.
+
+The real Hugging Face model path needs its first execution on the GPU. The benchmark includes a check against the public model forward to validate the selected-logit shortcut. To share real results, commit `report.json` and `trials.json` from your run (the run directory is ignored by default, so use `git add -f` for those two files). Keep the potentially large map files local unless you specifically intend to publish them.
+
+## Research question
+
+If a fixed source pulse transports under a map calibrated without the task, selects the requested computation on new operands, and beats the wrong-operation controls, we have a reusable cross-model instruction handle. If only late readout deltas survive, we know to look for earlier computational carriers rather than declaring the response to be the instruction.
+
+The longer-term goal is a library of small latent instructions that can be inspected, transported and composed — and eventually compared at the level of the implementing weights and circuits.
