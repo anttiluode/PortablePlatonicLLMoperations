@@ -1,5 +1,21 @@
 # Portable Platonic LLM Operations
 
+## New: replicate, then compile
+
+```bat
+python3.13 replicate.py --calib-file "D:\anttiluode\NotARepo\calib.txt" --manifest runs\replication.json
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+**Extract → transport → correct the contrast geometry → compile into gated weights.**
+The observed seed-0 pilot recovered +0.896 nats of city-operation selectivity with
+validation-selected beta=8, versus +0.179 uncorrected; paired crossovers rose from
+1/9 to 2/9. The runner records all five seeds, including failures. The compiler
+refuses to edit weights unless replication passes, then tests native before
+foreign values using two shared-gate SwiGLU units and reversible in-memory
+weight replacements. See [STAGES.md](STAGES.md) for gates, formulas and limits.
+
+
 ## New: contrast survival diagnostic (no recalibration)
 
 ```bat
@@ -23,7 +39,7 @@ python3.13 duel.py --calib-file "D:\anttiluode\NotARepo\calib.txt"
 ```
 
 [Protocol, gates, sources and interpretation](DUEL.md).
-The first real city-duel run is pending; the constructed integration test is not evidence.
+The first real city-duel and contrast reports are under `runs/20261219-172249_city_duel_s0/`. The constructed integration test is not evidence.
 
 
 **Can an instruction extracted from one frozen transformer make a different frozen transformer execute that instruction on new operands?**

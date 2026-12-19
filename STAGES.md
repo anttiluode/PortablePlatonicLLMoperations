@@ -1,0 +1,62 @@
+# From transported contrast to gated weights
+
+**Extract → transport → correct the contrast geometry → compile into gated weights.**
+
+The pilot (seed 0, `20261219-172249_city_duel_s0`, contrast run `175800`) is a reason to do this experiment, not its conclusion. The unchanged mapped pulse gave +0.179 nats city-operation selectivity; validation-selected angular beta=8 gave +0.896 on the nine held-out countries, and 2/9 paired crossovers rather than 1/9. Native SmolLM gave +4.102 nats and 2/9 crossovers. The donor difference aligned with the native difference (cosine +0.264), above the signed-permutation null, but mapped common/difference cosine was −0.937. The claim to test is recovery of a weak discriminating component, not transfer of a complete algorithm.
+
+## 1. Replicate first (Windows cmd.exe)
+
+```bat
+python3.13 replicate.py --calib-file "D:\anttiluode\NotARepo\calib.txt" --manifest runs\replication.json
+```
+
+This invokes the existing `duel.py` then `contrast_duel.py` for seeds 0–4 with the original protocol (seed 0 is the fixed pilot; seeds 1–4 are new). It reuses the earliest compatible local run, checking settings and sampled calibration-text hashes. Keep existing NPZs local. Do not copy just the GitHub JSONs over a complete local run. A missing artifact, process failure, native-gate failure, or interruption is recorded, not silently replaced by a nice seed. Repeat the command with the same manifest to continue pending seeds. Models are loaded sequentially as in the original experiment. It may take several times the previous run's GPU time.
+
+The contrast diagnostic's beta is chosen by validation only for **each** seed. Its original replay gates, signed alignment null, random angle-matched controls, held-out selectivity gain, crossover and equal-norm checks remain intact. The scalar gate is deliberately an exploratory go/no-go, not a significance threshold:
+
+- Fixed five-seed protocol and passing original pilot;
+- at least three new clean runs and at least two new runs passing **all six** contrast diagnostic flags;
+- new-seed median selectivity gain ≥ 0.5 nats;
+- positive mean gain after averaging repeated evaluations within each distinct country, then averaging countries;
+- every planned attempt accounted for, and no synthetic results.
+
+The manifest includes every attempt, both before/after scores, gain, native ceiling, count of distinct countries and each failure. Repeated splits of the same country pool are correlated; this is a robustness check, not independent confirmation on a new population. The fixed pilot and some countries have already been inspected. No best-seed selection for the compiler.
+
+## 2. Compile only after the gate passes
+
+```bat
+python3.13 compile_gated.py runs\replication.json --calib-file "D:\anttiluode\NotARepo\calib.txt"
+```
+
+The script recomputes the replication gate, checks matched artifact/receipt hashes, and refuses to edit any weights if it fails. It compiles the original seed 0's validated native SmolLM pulse pair first; it attempts the foreign corrected pulse pair only after native validation. The source and frozen bridge are exactly those used in the pilot. No city answers enter the gate labels. Both operations are present **at the same time** in one patch, distinguished only by two arbitrary cues:
+
+```text
+Operation: blick          Operation: vurn
+Input: Australia          Input: Australia
+Result:                   Result:
+```
+
+Conceptually, write `m + d` for capital and `m - d` for largest city, where `m,d` are the half-sum and half-difference of the actual pair after geometric correction. The MLP already has the required multiplication: a biasless SwiGLU unit produces `SiLU(Wgate x) * (Wup x) * Wdown`. The closed-form compiler fits two read directions on *fit-only* MLP inputs, balanced between cue endpoints and background positions. `g = kg·x`, `s = ks·x` approximate the format gate and signed selector. The two replacement units share the same gate:
+
+| Unit | Gate row | Up row | Down column |
+|---|---|---|---|
+| Common | α kg | kg | m / SiLU(α) |
+| Contrast | α kg | ks | d / SiLU(α) |
+
+Their exact joint contribution before weight quantization is `SiLU(α g)/SiLU(α) * (g m + s d)`. At g=1,s=±1 this is the desired pulse; at g=0 it is zero. This uses a closed-form ridge fit for detectors, not gradient training, and writes values using the actual extracted directions. Unlike inserting two independent operation vectors, the common term is written only once. This is a Moon/WSP-inspired experiment, not a claim that the two papers implement the same scheme.
+
+We replace two existing units at the validated block, ranked by the smallest measured maximum write norm on fit states. That removes their original contributions; therefore the algebra only proves the *new units' output*, not fidelity of the edit or absence of interference. Both are measured. No pretrained checkpoint is overwritten: each measurement restores the old rows and columns, checks exact equality, and saves validation-passing patch receipts with original and replacement arrays.
+
+### Kill tests
+
+1. Fit gate reads only fit countries plus neutral prose, negative cues, cue words in unrelated prose, all off-anchor positions, and answer suffixes. On validation, require sign accuracy ≥85%, mean coefficient errors ≤0.5, 95th percentile absolute negative coefficients ≤0.05. Otherwise stop before any replacement.
+2. Test the direct native pulse on the *new cued socket*; require at least half the pairs cross over and ≥65% correctness per arm. The cued format is a new condition, so the bare-prompt ceiling is not assumed to survive it.
+3. Native replacement: require actual residual-write cosine ≥0.8, relative error ≤0.5, max absent/wrong-cue write ≤10% of target norm, prose KL ≤0.05 nats/token, perplexity ratio ≤1.05, selectivity within 0.75 nats of direct injection and crossover within one validation item. Native competence gate still applies.
+4. Only then attempt foreign corrected values with the **same gate keys and same slots**. Direct foreign selectivity must be positive in the cued validation setting; the same fidelity and background criteria apply. Native and foreign are separate replacement experiments, each with both operations simultaneously installed.
+5. Report held-out countries, ordinary prose and an alternate cue template without tuning on them. A validation-pass patch is not necessarily a held-out pass. No broad claim about accumulation of arbitrary skills follows from a two-operation test.
+
+The compiler produces `compile_report.json`, `compile_trials.json` and (only after the relevant validation gate) `native_patch.npz` and `foreign_patch.npz` in a `compile_*` subdirectory of the original contrast run. A failure is an informative result: gate readings, direct-vs-compiled margins, leakage and fidelity identify the stage to fix. Tests cover the synthetic runner and structural formula. Actual models, CUDA, and patched HF weights still need to be tested on the local RTX 3060.
+
+## 3. What comes after
+
+If native and foreign compiled readouts both survive the controls, the natural next experiment is rank and ablate pre-existing contrast neurons in the execution window, measuring whether the same suppression kills native and transported operation selectivity (while leaving shared city pressure). This experiment is not yet implemented and should not be run as evidence for a mechanism until the above receipts exist. If the replication gate fails, study the geometry and sampling instead of compiling weights.
