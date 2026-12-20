@@ -28,8 +28,17 @@ Full account: [FINDINGS.md](FINDINGS.md#20-december-update).
 | `md_refit.py` | Does refitting the gate work? | [yes, as a hook](runs/20261220-160301_md_refit/RESULT.md) |
 | `md_memory.py` | Can one cue steer later questions? | [yes, with an engineered register](runs/20261220-160657_md_memory/RESULT.md) |
 
-The scripts need the 19 December patch folder, and `md_memory.py` also needs the refitted gate and a CorticalTransformer
-checkout alongside this one. The patch and gate files are not in the repository yet.
+The patch and gate files the scripts need are included under `runs/`. You also need a plain-text prose file for `calib.txt`
+(a different file gives slightly different numbers) and, for `md_memory.py`, a CorticalTransformer checkout alongside this one.
+
+```bat
+set PATCH=runs\20261219-172249_city_duel_s0\contrast_angular_20261219-175800\compile_native_only_20261219-185728
+python3.13 md_scale.py %PATCH%
+python3.13 md_leak.py %PATCH% calib.txt
+python3.13 md_threshold.py %PATCH% calib.txt
+python3.13 md_refit.py %PATCH% calib.txt 600
+python3.13 md_memory.py %PATCH% calib.txt
+```
 
 ## New: replicate, then compile
 

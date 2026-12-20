@@ -162,6 +162,6 @@ The controller never sees the content, so it should not care which model it driv
 - The bare-question read also fires on non-places such as `Input: canoe`.
 - The rescaling was tuned on the test states, and the new gate is not yet plain weights.
 - No Qwen-derived operation was tested here. The question under [The next test](#the-next-test) still stands.
-- The refitted gate and the 19 December patch are not in the repository, so these scripts cannot yet be rerun from a clone.
+- The patch and gate files are included under `runs/`. The prose file we used is not, so reruns with other text will differ slightly.
 
 **Proposed next:** [layer 6b](https://doi.org/10.1016/j.neuron.2025.11.024) suggests a memory of a different kind, where using a circuit makes it easier to recruit again after it has gone quiet. Nothing above does that. A fair test needs several competing operations: practise one, disengage it, do something else, then measure whether it returns faster or more reliably than with a fixed-gain controller or a plain latch. Facilitation should act on selection and leave $m$ bounded.
