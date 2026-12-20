@@ -1,6 +1,6 @@
 # Two invented words in SmolLM2’s weights
 
-**19 December 2026** · [Project README](README.md) · [State results](runs/20261219-190835_frozen_states/report.json) · [Individual predictions](runs/20261219-190835_frozen_states/trials.json)
+**19 December 2026** · [Update, 20 December](#20-december-update) · [Project README](README.md) · [State results](runs/20261219-190835_frozen_states/report.json) · [Individual predictions](runs/20261219-190835_frozen_states/trials.json)
 
 We gave two arbitrary cues a job. **`blick` asks for the capital. `vurn` asks for the largest city by population.** We fitted the edit on countries, froze it, and tried it on 33 US states where those cities differ.
 
@@ -88,3 +88,80 @@ Each completed seed tested nine countries. Seeds 2 and 3 failed the original pul
 Keep the native gate fixed and replace only the two output directions with the mapped Qwen directions. Compare the resulting edit with direct injection, the native patch and matched random directions on fresh examples. Include unfamiliar cues and alternate prompt formats from the start.
 
 That would answer a narrower question than whether two models think alike. **Can one model supply a pair of instructions that another model subsequently executes from its own weights?**
+
+<a id="20-december-update"></a>
+
+# 20 December: why it broke, a cleaner gate, and one cue that lasts
+
+Everything below starts from the frozen 19 December patch. $m$, $d$ and the two neurons were never refitted. "Both comparisons" is the paired-crossover score defined above, and "first token" is the share of single questions whose desired first token ranks highest. US states are the test set throughout.
+
+## The collapse comes from $m$
+
+We scaled the shared part $m$ and the contrast $d$ separately. Mean log-probability of the correct full answer under **direct injection**, where the amplitude is exact:
+
+| Change | Plain names | "US state of …" |
+|---|---:|---:|
+| none | −3.97 | −1.40 |
+| $m$ × 1.3 | **−11.88** | **−9.54** |
+| $d$ × 1.3 | −4.13 | −1.36 |
+| $m$ × 0.75 | **−0.59** | **−0.41** |
+| $m$ removed | −6.96 | −6.44 |
+
+$m$ is needed, but only within a narrow range. $d$ tolerates much more. The vector $m$ is 5.6 times longer than $d$, but that is not the whole reason: $m$ × 1.15 and $d$ × 1.7 add similar norm and cost 5.5 and 0.7 nats on plain names.
+
+This explains most of the gap between wordings. The patch happened to write $m$ at about 0.75 strength with "US state of …" and at about 1.07 with plain names. In the edited weights, $m$ × 0.75 and $d$ × 1.3 moved plain names from 19/33 to 29/33 on both comparisons, and left the explicit wording at 27/33. **We chose those two numbers on these same states**, so the improvement is not held out. [Scaling result](runs/20261220-154810_md_scale/RESULT.md)
+
+## The gate needed more wrong words, not only a cutoff
+
+Turning $m$ down reduced the effect of wrong cues but left the gate equally unselective ([leakage](runs/20261220-155253_md_leak/RESULT.md)). A hard cutoff on the old gate failed: most new nonsense words still fired on plain names ([threshold](runs/20261220-155546_md_threshold/RESULT.md)).
+
+We then refitted **only the gate**, in closed form, on countries with 54 wrong words, three wordings and 600 lines of prose. The cutoff came from separate validation data.
+
+| | Old gate, rescaled weights | New gate, hard cutoff |
+|---|---:|---:|
+| Both comparisons, plain names | 29/33 | 31/33 |
+| Both comparisons, "US state of …" | 27/33 | 31/33 |
+| Next word changed by new nonsense cues, plain names | 77% | 3% |
+| Prose KL, nats per token | 0.00098 | 0.00096 |
+
+It fired on 1 of 4,224 wrong-cue prompts, for `vurt`. A first attempt with 64 prose lines fired on about 0.5% of ordinary tokens, so the prose set was enlarged after seeing that. [Refit result](runs/20261220-160301_md_refit/RESULT.md)
+
+**This gate runs as a hook, not as plain weights.** Compiled into two ordinary SwiGLU units, it still ignores wrong words, but plain names drop to 23/33.
+
+## One cue, then memory
+
+Each question is a separate prompt, so the context window carries nothing. A cue sets one number $s$, and a second fitted read recognises a bare `Input: … / Result:` question and acts on $s$. Streams mixed uncued questions with wrong words and prose.
+
+| Uncued questions | First token |
+|---|---:|
+| Memory with the new gate | 79.7% |
+| Operation supplied every time (ceiling) | 82.0% |
+| Memory with the old gate | 61.7% |
+| Another stream's memory | 41.0% |
+| Memory wiped | 1.6% |
+
+With the old gate, 22% of wrong-word prompts overwrote the memory. With the new gate, none of 2,112 did. We built the register that holds $s$, so persistence itself is not a finding. The streams look up saved model outputs; a live run of 120 events gave the same top token on 51 of 53 questions.
+
+## A controller from another project can choose the operation
+
+We connected the frozen Phase 4A controllers from [CorticalTransformer](https://github.com/anttiluode/CorticalTransformer), trained on a small NumPy lattice, without retraining. There is no cue. The controller sees only its own choice and a success signal that is wrong 18% of the time, while the required operation switches without warning. This test also uses saved model outputs.
+
+| Controller | Right operation | First token |
+|---|---:|---:|
+| Adaptive | 81.5% | 67.7% |
+| Fixed | 80.6% | 67.1% |
+| Last result only | 72.3% | 60.1% |
+| Bayesian reference | 83.2% | 68.2% |
+| State reset | 50.0% | 40.9% |
+
+The controller never sees the content, so it should not care which model it drives. That makes this transfer useful rather than surprising. [Memory and controller result](runs/20261220-160657_md_memory/RESULT.md)
+
+## What remains open
+
+- One model, one block, two operations and one prompt format. Under `Task: / Query: / Answer:` the gate never fires.
+- The bare-question read also fires on non-places such as `Input: canoe`.
+- The rescaling was tuned on the test states, and the new gate is not yet plain weights.
+- No Qwen-derived operation was tested here. The question under [The next test](#the-next-test) still stands.
+- The refitted gate and the 19 December patch are not in the repository, so these scripts cannot yet be rerun from a clone.
+
+**Proposed next:** [layer 6b](https://doi.org/10.1016/j.neuron.2025.11.024) suggests a memory of a different kind, where using a circuit makes it easier to recruit again after it has gone quiet. Nothing above does that. A fair test needs several competing operations: practise one, disengage it, do something else, then measure whether it returns faster or more reliably than with a fixed-gain controller or a plain latch. Facilitation should act on selection and leave $m$ bounded.

@@ -8,6 +8,29 @@ put the right first token at the top when the input said “US state of …”. 
 names gave **2 of 33**. The [full report](FINDINGS.md) includes actual predictions,
 controls, unintended activation and the separate exploratory Qwen transfer results.
 
+## New, 20 December: one cue that lasts
+
+Full account: [FINDINGS.md](FINDINGS.md#20-december-update).
+
+- **What broke the patch:** overshooting the shared part `m`. The contrast `d` is much more tolerant.
+- **A cleaner gate:** refitted with many wrong words, it fired on 1 of 4,224 wrong-cue prompts and got 31/33 states
+  right on both two-city comparisons, in both wordings. It runs as a hook, not yet as plain weights.
+- **One cue, then memory:** later uncued questions get the right first token 79.7% of the time, against an 82.0% ceiling
+  and 1.6% with the memory wiped. The memory register is engineered.
+- **A borrowed controller:** frozen [CorticalTransformer](https://github.com/anttiluode/CorticalTransformer) controllers
+  choose the right operation 81.5% of the time from noisy success feedback alone.
+
+| Script | Question | Result |
+|---|---|---|
+| `md_scale.py` | Does `m` or `d` cause the collapse? | [m](runs/20261220-154810_md_scale/RESULT.md) |
+| `md_leak.py` | Does rescaling fix wrong-cue leakage? | [smaller, not fixed](runs/20261220-155253_md_leak/RESULT.md) |
+| `md_threshold.py` | Is a hard cutoff enough? | [no](runs/20261220-155546_md_threshold/RESULT.md) |
+| `md_refit.py` | Does refitting the gate work? | [yes, as a hook](runs/20261220-160301_md_refit/RESULT.md) |
+| `md_memory.py` | Can one cue steer later questions? | [yes, with an engineered register](runs/20261220-160657_md_memory/RESULT.md) |
+
+The scripts need the 19 December patch folder, and `md_memory.py` also needs the refitted gate and a CorticalTransformer
+checkout alongside this one. The patch and gate files are not in the repository yet.
+
 ## New: replicate, then compile
 
 ```bat
